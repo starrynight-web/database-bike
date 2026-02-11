@@ -1,0 +1,3093 @@
+[
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-r15-v4-standard",
+            "bike_name": "R15 V4",
+            "page_title": "MrBike | Yamaha R15 V4 - Detailed Information",
+            "brand": "Yamaha",
+            "model": "R15 V4",
+            "category": "sports",
+            "subcategory": "naked",
+            "year": 2024,
+            "status": "active",
+            "default_variant_key": "std",
+            "current_variant_key": "std"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "",
+                "average": 42.5
+            },
+            "top_speed": {
+                "company": "140 km/h",
+                "user": "",
+                "average": 142.5
+            },
+            "transmission": "6 Speed (with Assist & Slipper Clutch)",
+            "max_power": "18.4 HP @ 10,000 rpm",
+            "max_torque": "14.2 Nm @ 7,500 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "142 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_performance": {
+                "engine": {
+                    "engine_type": "Liquid-cooled, 4-stroke, SOHC, 4-valve, VVA",
+                    "displacement": "155 cc",
+                    "max_power": "18.4 HP @ 10,000 rpm",
+                    "max_torque": "14.2 Nm @ 7,500 rpm",
+                    "bore_stroke": "58.0 mm x 58.7 mm",
+                    "compression_ratio": "11.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "SOHC with Variable Valve Actuation (VVA)",
+                    "emission_standard": "BS6 / Euro 5"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.5 seconds",
+                    "acceleration_0_100": "10.1 seconds",
+                    "fuel_type": "Petrol",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "1.9 L",
+                    "range_per_tank": "440 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Assist & Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc Brake",
+                    "rear": "220 mm Disc Brake",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Dual Channel ABS",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "725 mm",
+                    "height": "1135 mm",
+                    "wheelbase": "1325 mm",
+                    "ground_clearance": "170 mm",
+                    "seat_height": "815 mm"
+                },
+                "chassis": {
+                    "frame_type": "Deltabox Frame",
+                    "suspension_front": "Telescopic Upside Down Fork (USD Fork)",
+                    "suspension_rear": "Linked-Type Monocross Suspension",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "142 kg",
+                    "dry_weight": "134 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/70-17 M/C 66H (Radial)",
+                    "type": "Tubeless Radial",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Bi-Functional LED (Class D)",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb (LED Optional/M Variant)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Digital LCD (Y-Connect Enabled)",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "Clock",
+                        "VVA Indicator",
+                        "Traction Control Indicator",
+                        "Smartphone Notifications"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah ETZ5V",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Traction Control System",
+                    "Quick Shifter (Up-shift only)",
+                    "Variable Valve Actuation (VVA)",
+                    "Side Stand Engine Cut-off",
+                    "Dual Horn"
+                ]
+            },
+            "launch_date": "2021-09-21",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "4,000 km or 4 months",
+            "availability": "In Stock"
+        },
+        
+        "pricing_financial": {
+            "official": "৳6,07,000 - ৳6,60,000",
+            "unofficial": "৳5,85,000 - ৳6,10,000",
+            "discounted": "",
+            "review_summary": {
+                "pros": [
+                    "Class-leading handling due to the Deltabox frame and USD forks",
+                    "High-tech features: Traction Control, Quick Shifter, and VVA",
+                    "Exceptional fuel efficiency for a high-performance 155cc engine",
+                    "Stunning R1-inspired aesthetics with premium build finish"
+                ],
+                "cons": [
+                    "Aggressive riding posture causes wrist and back strain in city traffic",
+                    "Pillion seat is extremely uncomfortable and high for passengers",
+                    "LED projector headlight has a narrow throw for night highway riding",
+                    "Premium pricing makes it one of the most expensive bikes in its CC class"
+                ]
+            }
+        },
+        "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+        "metadata": {
+            "popularity_score": 85,
+            "search_keywords": [
+                "Honda CB150R",
+                "150cc sports bike",
+                "Honda sports bike",
+                "CB150R price",
+                "Honda bike Bangladesh"
+            ],
+            "tags": [
+                "sports",
+                "150cc",
+                "Honda",
+                "premium",
+                "ABS"
+            ],
+            "created_at": "2026-01-01T00:00:00Z",
+            "updated_at": "2026-02-01T00:00:00Z",
+            "is_featured": true,
+            "is_new_launch": false
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-r15m-v4-premium",
+            "bike_name": "R15M",
+            "page_title": "MrBike | Yamaha R15M - Premium Sportbike Detailed Information",
+            "brand": "Yamaha",
+            "model": "R15M",
+            "category": "sports",
+            "subcategory": "supersport",
+            "year": 2024,
+            "status": "active",
+            "default_variant_key": "m-variant",
+            "current_variant_key": "m-variant"
+        },
+
+    
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "40 kmpl",
+                "average": 42.5
+            },
+            "top_speed": {
+                "company": "140 km/h",
+                "user": "145 km/h",
+                "average": 142.5
+            },
+            "transmission": "6 Speed (with Assist, Slipper Clutch & Quick Shifter)",
+            "max_power": "18.4 HP @ 10,000 rpm",
+            "max_torque": "14.2 Nm @ 7,500 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "141 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_performance": {
+                "engine": {
+                    "engine_type": "Liquid-cooled, 4-stroke, SOHC, 4-valve, VVA",
+                    "displacement": "155 cc",
+                    "max_power": "18.4 HP @ 10,000 rpm",
+                    "max_torque": "14.2 Nm @ 7,500 rpm",
+                    "bore_stroke": "58.0 mm x 58.7 mm",
+                    "compression_ratio": "11.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "SOHC with Variable Valve Actuation (VVA)",
+                    "emission_standard": "BS7 / Euro 5"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.5 seconds",
+                    "acceleration_0_100": "10.1 seconds",
+                    "fuel_type": "Petrol",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "1.9 L",
+                    "range_per_tank": "440 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Assist & Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc (Golden Caliper)",
+                    "rear": "220 mm Disc",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Dual Channel ABS",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "725 mm",
+                    "height": "1135 mm",
+                    "wheelbase": "1325 mm",
+                    "ground_clearance": "170 mm",
+                    "seat_height": "815 mm"
+                },
+                "chassis": {
+                    "frame_type": "Deltabox Frame",
+                    "suspension_front": "Telescopic Upside Down Fork (USD Fork)",
+                    "suspension_rear": "Linked-Type Monocross Suspension",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "141 kg",
+                    "dry_weight": "133 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/70-17 M/C 66H (Radial)",
+                    "type": "Tubeless Radial",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Bi-Functional LED (Class D)",
+                    "tail_light": "LED",
+                    "turn_signals": "LED (Standard on M)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Full-Color TFT (Y-Connect & Navigation)",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "Clock",
+                        "VVA Indicator",
+                        "Traction Control Indicator",
+                        "Smartphone Notifications",
+                        "Track Mode / Lap Timer",
+                        "Turn-by-Turn Navigation"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah ETZ5V",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Traction Control System",
+                    "Quick Shifter (Standard)",
+                    "Variable Valve Actuation (VVA)",
+                    "Side Stand Engine Cut-off",
+                    "Dual Horn",
+                    "Riding Modes (Track/Street)"
+                ]
+            },
+            "launch_date": "2021-09-21",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "4,000 km or 4 months",
+            "availability": "In Stock"
+        },
+        
+        "pricing_financial": {
+            "official": "৳6,25,000 - ৳6,78,000",
+            "unofficial": "৳5,90,000 - ৳6,15,000",
+            "discounted": "৳10,000 - ৳15,000 Seasonal Cashback",
+            "review_summary": {
+                "pros": [
+                    "Premium R1-inspired aesthetics with high-quality Silver/Carbon finish",
+                    "Advanced Full-Color TFT display with Track/Street modes (BS7 version)",
+                    "Standard Quick Shifter and Traction Control for superior track performance",
+                    "Best-in-class braking confidence with Golden Brembo-style calipers and Dual ABS"
+                ],
+                "cons": [
+                    "Significant price premium over the standard V4 for mostly cosmetic/digital upgrades",
+                    "Very committed riding triangle leads to fatigue during long city commutes",
+                    "Pillion comfort is nearly non-existent due to the high, narrow rear seat",
+                    "Firm suspension setup is great for corners but harsh on broken city roads"
+                ]
+            }
+        },
+        "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+        "metadata": {
+            "popularity_score": 85,
+            "search_keywords": [
+                "Honda CB150R",
+                "150cc sports bike",
+                "Honda sports bike",
+                "CB150R price",
+                "Honda bike Bangladesh"
+            ],
+            "tags": [
+                "sports",
+                "150cc",
+                "Honda",
+                "premium",
+                "ABS"
+            ],
+            "created_at": "2026-01-01T00:00:00Z",
+            "updated_at": "2026-02-01T00:00:00Z",
+            "is_featured": true,
+            "is_new_launch": false
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-r15-v3-bs6",
+            "bike_name": "R15 V3",
+            "page_title": "MrBike | Yamaha R15 V3 - Performance Sportbike Detailed Information",
+            "brand": "Yamaha",
+            "model": "R15 V3",
+            "category": "sports",
+            "subcategory": "supersport",
+            "year": 2021,
+            "status": "discontinued",
+            "default_variant_key": "dual-abs-variant",
+            "current_variant_key": "dual-abs-variant"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "48 kmpl",
+                "user": "",
+                "average": null
+            },
+            "top_speed": {
+                "company": "136 km/h",
+                "user": "",
+                "average": null
+            },
+            "transmission": "6 Speed (with Assist & Slipper Clutch)",
+            "max_power": "18.6 HP @ 10,000 rpm",
+            "max_torque": "14.1 Nm @ 8,500 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "142 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_performance": {
+                "engine": {
+                    "engine_type": "Liquid-cooled, 4-stroke, SOHC, 4-valve, VVA",
+                    "displacement": "155 cc",
+                    "max_power": "18.6 HP @ 10,000 rpm",
+                    "max_torque": "14.1 Nm @ 8,500 rpm",
+                    "bore_stroke": "58.0 mm x 58.7 mm",
+                    "compression_ratio": "11.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "SOHC with Variable Valve Actuation (VVA)",
+                    "emission_standard": "BS6 / Euro 5"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.4 seconds",
+                    "acceleration_0_100": "10.1 seconds",
+                    "fuel_type": "Petrol",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "1.9 L",
+                    "range_per_tank": "440 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Assist & Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc",
+                    "rear": "220 mm Disc",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Dual Channel ABS",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "725 mm",
+                    "height": "1135 mm",
+                    "wheelbase": "1325 mm",
+                    "ground_clearance": "170 mm",
+                    "seat_height": "815 mm"
+                },
+                "chassis": {
+                    "frame_type": "Deltabox Frame",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Linked-Type Monocross Suspension",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "142 kg",
+                    "dry_weight": "134 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/70-17 M/C 66H (Radial)",
+                    "type": "Tubeless Radial",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Twin LED Headlamps",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb (Standard)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Digital LCD Display (White Backlight)",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "Clock",
+                        "VVA Indicator",
+                        "Shift Timing Light",
+                        "Average Fuel Economy"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah ETZ5V",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Variable Valve Actuation (VVA)",
+                    "Assist & Slipper Clutch",
+                    "Side Stand Engine Cut-off",
+                    "Dual Horn",
+                    "Dual Channel ABS"
+                ]
+            },
+            "launch_date": "2018-02-07",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "4,000 km or 4 months",
+            "availability": "Discontinued (Available in Used Market)"
+        },
+        
+        "pricing_financial": {
+            "official": "৳5,22,000 - ৳5,25,000",
+            "unofficial": "৳4,85,000 - ৳5,10,000",
+            "discounted": "৳5,000 - ৳10,000 Seasonal Cashback",
+            "review_summary": {
+                "pros": [
+                    "Class-leading performance with 19.3 HP (Indo) / 18.6 HP (Indian) engine",
+                    "Aggressive supersport styling that still turns heads years after launch",
+                    "Variable Valve Actuation (VVA) provides excellent punch in high RPMs",
+                    "Legendary handling and cornering stability thanks to the Deltabox frame",
+                    "Better value for money compared to the significantly more expensive V4/M"
+                ],
+                "cons": [
+                    "Aggressive riding posture causes significant wrist and back pain on long rides",
+                    "Pillion seat is very high and uncomfortable for passengers",
+                    "Lacks modern features like Traction Control and Quick Shifter found in newer models",
+                    "Stock LED headlight throw is relatively weak for night highway riding",
+                    "Firm suspension can feel quite harsh on typical broken city roads"
+                ]
+            }
+        },
+        "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+        "metadata": {
+            "popularity_score": 85,
+            "search_keywords": [
+                "Honda CB150R",
+                "150cc sports bike",
+                "Honda sports bike",
+                "CB150R price",
+                "Honda bike Bangladesh"
+            ],
+            "tags": [
+                "sports",
+                "150cc",
+                "Honda",
+                "premium",
+                "ABS"
+            ],
+            "created_at": "2026-01-01T00:00:00Z",
+            "updated_at": "2026-02-01T00:00:00Z",
+            "is_featured": true,
+            "is_new_launch": false
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-mt-15-v2-deluxe",
+            "bike_name": "MT-15 V2",
+            "page_title": "MrBike | Yamaha MT-15 V2 - The Dark Side of Japan | Detailed Specs",
+            "brand": "Yamaha",
+            "model": "MT-15",
+            "category": "sports",
+            "subcategory": "naked-streetfighter",
+            "year": 2026,
+            "status": "active",
+            "default_variant_key": "v2-standard",
+            "current_variant_key": "v2-deluxe"
+        },
+
+    
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "48 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "130 km/h",
+                "user": "122-125 km/h",
+                "average": "124 km/h"
+            },
+            "transmission": "6 Speed (with Assist & Slipper Clutch)",
+            "max_power": "18.4 HP @ 10,000 rpm",
+            "max_torque": "14.1 Nm @ 7,500 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "141 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Liquid-cooled, 4-stroke, SOHC, 4-valve, VVA",
+                    "displacement": "155 cc",
+                    "max_power": "18.4 HP @ 10,000 rpm",
+                    "max_torque": "14.1 Nm @ 7,500 rpm",
+                    "bore_stroke": "58.0 mm x 58.7 mm",
+                    "compression_ratio": "11.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "SOHC with Variable Valve Actuation (VVA)",
+                    "emission_standard": "BS6 Phase 2 (OBD-2)"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.7 seconds",
+                    "acceleration_0_100": "11.2 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.6 L",
+                    "range_per_tank": "420 - 450 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Assist & Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc",
+                    "rear": "220 mm Disc",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Dual Channel ABS (Deluxe Variant)",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2015 mm",
+                    "width": "800 mm",
+                    "height": "1070 mm",
+                    "wheelbase": "1325 mm",
+                    "ground_clearance": "170 mm",
+                    "seat_height": "810 mm"
+                },
+                "chassis": {
+                    "frame_type": "Deltabox Frame",
+                    "suspension_front": "37mm Upside Down (USD) Forks",
+                    "suspension_rear": "Linked-Type Monocross Suspension",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "141 kg",
+                    "dry_weight": "133 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/70R-17 M/C 66H (Radial)",
+                    "type": "Tubeless Radial",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Bi-functional LED Projector (Class D)",
+                    "tail_light": "LED",
+                    "turn_signals": "LED (Deluxe) / Bulb (Standard)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Full-Color TFT Display (Deluxe) / Negative LCD (Standard)",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "Traction Control Status",
+                        "Y-Connect (Bluetooth Notifications)",
+                        "VVA Indicator",
+                        "Clock"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah (Maintenance Free)",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Traction Control System (TCS)",
+                    "Variable Valve Actuation (VVA)",
+                    "Assist & Slipper Clutch",
+                    "Side Stand Engine Cut-off",
+                    "Bluetooth Connectivity (Y-Connect)"
+                ]
+            },
+            "launch_date": "2022-04-11",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "4,000 km or 4 months",
+            "availability": "Available (Official & Unofficial)"
+        },
+        
+        "pricing_financial": {
+            "official": "৳5,25,000 - ৳5,33,000",
+            "unofficial": "৳4,90,000 - ৳5,15,000",
+            "discounted": "",
+            "review_summary": {
+                "pros": [
+                    "Exceptional city agility and flickability due to its lightweight (141 kg) chassis",
+                    "Torque-heavy low-to-mid range performance, perfect for quick overtakes in traffic",
+                    "Upright and comfortable riding ergonomics compared to the aggressive R15 series",
+                    "Premium look with Gold-finished USD forks and Bi-functional LED projector",
+                    "High fuel efficiency for a performance bike, averaging 42-45 kmpl in real-world use"
+                ],
+                "cons": [
+                    "The pillion seat is extremely small and narrow, making it impractical for passengers",
+                    "Small 10-liter fuel tank limits the range for long-distance touring",
+                    "The stock LED headlight has a limited throw, which can be an issue on dark highways",
+                    "The suspension is tuned for sporty handling and can feel stiff on bumpy city roads",
+                    "High price point for a 155cc bike, placing it near more powerful competitors"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-mt-15-v1-abs",
+            "bike_name": "MT-15 V1",
+            "page_title": "MrBike | Yamaha MT-15 V1 - The Master of Torque Original Streetfighter",
+            "brand": "Yamaha",
+            "model": "MT-15",
+            "category": "sports",
+            "subcategory": "naked-streetfighter",
+            "year": 2019,
+            "status": "discontinued",
+            "default_variant_key": "v1-abs-indian",
+            "current_variant_key": "v1-abs-indian"
+        },
+
+    
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "130 km/h",
+                "user": "125-130 km/h",
+                "average": "128 km/h"
+            },
+            "transmission": "6 Speed (with Assist & Slipper Clutch)",
+            "max_power": "19.3 HP @ 10,000 rpm",
+            "max_torque": "14.7 Nm @ 8,500 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "138 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Liquid-cooled, 4-stroke, SOHC, 4-valve, VVA",
+                    "displacement": "155 cc",
+                    "max_power": "19.3 HP @ 10,000 rpm",
+                    "max_torque": "14.7 Nm @ 8,500 rpm",
+                    "bore_stroke": "58.0 mm x 58.7 mm",
+                    "compression_ratio": "11.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "SOHC with Variable Valve Actuation (VVA)",
+                    "emission_standard": "BS4 / BS6 (Early Versions)"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.5 seconds",
+                    "acceleration_0_100": "11.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.6 L",
+                    "range_per_tank": "400 - 430 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Assist & Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc",
+                    "rear": "220 mm Disc",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Single Channel ABS",
+                    "abs_front": true,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2020 mm",
+                    "width": "800 mm",
+                    "height": "1070 mm",
+                    "wheelbase": "1335 mm",
+                    "ground_clearance": "170 mm",
+                    "seat_height": "810 mm"
+                },
+                "chassis": {
+                    "frame_type": "Deltabox Frame",
+                    "suspension_front": "Telescopic Fork (Conventional)",
+                    "suspension_rear": "Linked-Type Monocross Suspension",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "138 kg",
+                    "dry_weight": "130 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/70-17 M/C 66H (Radial)",
+                    "type": "Tubeless",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Bi-functional LED Projector",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb (Standard)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Negative LCD Display",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter (1 & 2)",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "VVA Indicator",
+                        "Clock",
+                        "Shift Timing Light"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah (Maintenance Free)",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Variable Valve Actuation (VVA)",
+                    "Assist & Slipper Clutch",
+                    "Side Stand Engine Cut-off",
+                    "Single Channel ABS"
+                ]
+            },
+            "launch_date": "2019-03-15",
+            "warranty": "2 Years or 30,000 km (Original)",
+            "service_interval": "4,000 km or 4 months",
+            "availability": "Discontinued (Available in Used Market)"
+        },
+        
+        "pricing_financial": {
+            "official": "৳4,45,000 - ৳4,60,000",
+            "unofficial": "৳4,10,000 - ৳4,35,000",
+            "used_market": "৳2,70,000 - ৳3,50,000 (Based on Condition)",
+            "review_summary": {
+                "pros": [
+                    "Higher peak power (19.3 HP) compared to the newer V2/BS6 models",
+                    "Extremely lightweight (138 kg) with a class-leading power-to-weight ratio",
+                    "Aggressive 'Transformers-style' LED projector headlamp with massive road presence",
+                    "Variable Valve Actuation (VVA) ensures the bike never feels breathless at high RPMs",
+                    "Lower maintenance costs due to the simpler telescopic front fork setup"
+                ],
+                "cons": [
+                    "Only equipped with Single-Channel ABS, which is a safety drawback for its speed",
+                    "The rear 'Box-type' swingarm looks dated compared to the V2's Aluminum unit",
+                    "Pillion seat height and size make it nearly impossible for long-distance two-up riding",
+                    "Stiff rear suspension can feel punishing on the broken roads of Bangladesh",
+                    "Standard halogen turn signals feel cheap for a premium Yamaha product"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fzs-fi-v4-hybrid",
+            "bike_name": "FZS-Fi Hybrid",
+            "page_title": "MrBike | Yamaha FZS-Fi V4 Hybrid - The Lord of the Streets with Smart Assist",
+            "brand": "Yamaha",
+            "model": "FZS-Fi",
+            "category": "sports",
+            "subcategory": "commuter-streetfighter",
+            "year": 2024,
+            "status": "available",
+            "default_variant_key": "v4-deluxe-hybrid",
+            "current_variant_key": "v4-deluxe-hybrid"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "50-55 kmpl",
+                "user": "45-50 kmpl",
+                "average": "48 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "108-112 km/h",
+                "average": "110 km/h"
+            },
+            "transmission": "5 Speed Constant Mesh",
+            "max_power": "12.4 HP @ 7,250 rpm",
+            "max_torque": "13.3 Nm @ 5,500 rpm",
+            "fuel_tank": "13 L",
+            "kerb_weight": "136 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air-cooled, 4-stroke, SOHC, 2-valve, BS6 Phase 2",
+                    "displacement": "149 cc",
+                    "max_power": "12.4 PS @ 7,250 rpm",
+                    "max_torque": "13.3 Nm @ 5,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6 (Phase 2) / OBD-2B"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.1 seconds",
+                    "acceleration_0_100": "15.2 seconds",
+                    "fuel_type": "Petrol/Octane (E20 Compatible)",
+                    "fuel_tank_capacity": "13 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "580 - 620 km"
+                }
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multiplate Clutch",
+                    "gearbox": "5-Speed Constant Mesh",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "282 mm Disc",
+                    "rear": "220 mm Disc",
+                    "system": "Hydraulic Disc",
+                    "abs": true,
+                    "abs_type": "Single Channel ABS",
+                    "abs_front": true,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2000 mm",
+                    "width": "780 mm",
+                    "height": "1080 mm",
+                    "wheelbase": "1330 mm",
+                    "ground_clearance": "165 mm",
+                    "seat_height": "790 mm"
+                },
+                "chassis": {
+                    "frame_type": "Diamond Frame",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "136 kg",
+                    "dry_weight": "128 kg",
+                    "payload_capacity": "170 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-17 M/C 52P",
+                    "rear": "140/60-R17 M/C 63P (Radial)",
+                    "type": "Tubeless",
+                    "brand": "MRF / CEAT"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED (Class D) with Position Lamp",
+                    "tail_light": "LED",
+                    "turn_signals": "LED (Deluxe Variant)",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Digital TFT Display (Hybrid Variant)",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Trip Meter (1 & 2)",
+                        "Fuel Gauge",
+                        "Gear Position Indicator",
+                        "Traction Control Indicator",
+                        "Eco Indicator",
+                        "Bluetooth Status (Y-Connect)",
+                        "Clock",
+                        "Call/SMS Alerts"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 4.0Ah (Maintenance Free)",
+                    "capacity": "4Ah"
+                },
+                "additional_features": [
+                    "Smart Motor Generator (SMG)",
+                    "Traction Control System (TCS)",
+                    "Side Stand Engine Cut-off",
+                    "Y-Connect (Bluetooth Connectivity)",
+                    "E20 Fuel Compatibility"
+                ]
+            },
+            "launch_date": "2024-09-28",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "3,000 - 4,000 km",
+            "availability": "Available"
+        },
+        
+        "pricing_financial": {
+            "official": "৳3,43,500 - ৳3,49,500",
+            "unofficial": "৳3,15,000 - ৳3,30,000",
+            "used_market": "৳2,60,000 - ৳2,90,000 (Based on Condition)",
+            "review_summary": {
+                "pros": [
+                    "Smart Motor Generator (SMG) provides a silent start and smooth torque assist in traffic",
+                    "Class-leading fuel efficiency, often delivering 48-52 kmpl even in city conditions",
+                    "Traction Control System (TCS) adds a significant layer of safety on slippery or sandy roads",
+                    "Premium 4.2-inch Color TFT display with Bluetooth and Turn-by-Turn navigation",
+                    "Very comfortable upright riding posture with a well-cushioned single-piece seat"
+                ],
+                "cons": [
+                    "Power output (12.4 PS) feels modest compared to rivals like the Apache 4V or Pulsar N160",
+                    "Still utilizes a Single-Channel ABS setup while many competitors have moved to Dual-Channel",
+                    "Top speed is limited (around 110-112 km/h), making it less ideal for aggressive highway cruising",
+                    "The 'Hybrid' tag is a mild assist only; it cannot run on purely electric power",
+                    "Relatively high price jump from the standard FZS V3/V4 for the electronic upgrades"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fz-25",
+            "bike_name": "FZ-25",
+            "page_title": "MrBike | Yamaha FZ-25 - The Ultimate Street Fighter with Torque-Heavy Performance",
+            "brand": "Yamaha",
+            "model": "FZ-25",
+            "category": "sports",
+            "subcategory": "streetfighter",
+            "year": 2024,
+            "status": "available",
+            "default_variant_key": "standard-abs",
+            "current_variant_key": "standard-abs"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "249 cc",
+            "mileage": {
+                "company": "40-42 kmpl",
+                "user": "35-38 kmpl",
+                "average": "37 kmpl"
+            },
+            "top_speed": {
+                "company": "134 km/h",
+                "user": "128-132 km/h",
+                "average": "130 km/h"
+            },
+            "transmission": "5 Speed Constant Mesh",
+            "max_power": "20.8 PS @ 8,000 rpm",
+            "max_torque": "20.1 Nm @ 6,000 rpm",
+            "fuel_tank": "14 L",
+            "kerb_weight": "153 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve, Oil-Cooled",
+                    "displacement": "249 cc",
+                    "max_power": "20.8 PS @ 8,000 rpm",
+                    "max_torque": "20.1 Nm @ 6,000 rpm",
+                    "bore_stroke": "74.0 mm x 58.0 mm",
+                    "compression_ratio": "9.8:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Oil Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6 (Phase 2) / OBD-2B"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.37 seconds",
+                    "acceleration_0_100": "8.9 seconds",
+                    "fuel_type": "Petrol/Octane (E20 Compatible)",
+                    "fuel_tank_capacity": "14 L",
+                    "reserve_fuel": "2.1 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "282 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Hydraulic Disc",
+                        "abs": true,
+                        "abs_type": "Dual Channel ABS",
+                        "abs_front": true,
+                        "abs_rear": true
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2015 mm",
+                        "width": "775 mm",
+                        "height": "1075 mm",
+                        "wheelbase": "1360 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "153 kg",
+                        "dry_weight": "144 kg",
+                        "payload_capacity": "165 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/70-17 M/C 66S",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED Bi-Functional (Class D) with LED Day Time Running Lamp",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb (LED Accessory available)",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Negative LCD Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter (1 & 2)",
+                            "Fuel Gauge",
+                            "Real-time Mileage",
+                            "Average Speed",
+                            "Clock"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 6.0Ah (Maintenance Free)",
+                        "capacity": "6Ah"
+                    },
+                    "additional_features": [
+                        "Side Stand Engine Cut-off",
+                        "Dual-Channel ABS",
+                        "Under-cowl (Engine Guard)",
+                        "E20 Fuel Compatibility",
+                        "Brush Guards (S variant only)"
+                    ]
+                },
+                "launch_date": "2024-05-15",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "4,000 - 5,000 km",
+                "availability": "Available"
+            },
+            
+            "pricing_financial": {
+                "official": "৳3,99,000 - ৳4,35,000",
+                "unofficial": "৳3,70,000 - ৳3,85,000",
+                "used_market": "৳3,10,000 - ৳3,60,000 (Based on Condition)",
+                "review_summary": {
+                    "pros": [
+                        "Strong low-end and mid-range torque, making it a king of quick city overtakes",
+                        "Extremely refined 249cc engine with a smooth, vibration-free riding experience",
+                        "Comes standard with Dual-Channel ABS for superior braking safety on highways",
+                        "Very comfortable upright riding ergonomics and a spacious seat for both rider and pillion",
+                        "Excellent build quality and relatively affordable maintenance for a 250cc motorcycle"
+                    ],
+                    "cons": [
+                        "Lacks a 6th gear, which limits its top-end performance and highway cruising comfort",
+                        "The digital instrument cluster is basic and lacks modern features like a gear position indicator",
+                        "LED headlight throw is relatively weak for high-speed night riding on highways",
+                        "Lacks modern assists like a Slipper Clutch or Traction Control found in newer rivals",
+                        "The design, while muscular, has remained largely unchanged for years and feels dated to some"
+                    ]
+                },
+                "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+                "metadata": {
+                    "popularity_score": 85,
+                    "search_keywords": [
+                        "Honda CB150R",
+                        "150cc sports bike",
+                        "Honda sports bike",
+                        "CB150R price",
+                        "Honda bike Bangladesh"
+                    ],
+                    "tags": [
+                        "sports",
+                        "150cc",
+                        "Honda",
+                        "premium",
+                        "ABS"
+                    ],
+                    "created_at": "2026-01-01T00:00:00Z",
+                    "updated_at": "2026-02-01T00:00:00Z",
+                    "is_featured": true,
+                    "is_new_launch": false
+                }
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fazer-fi-v2",
+            "bike_name": "Fazer FI V2",
+            "page_title": "MrBike | Yamaha Fazer FI V2 - The Sporty Tourer with Blue Core Efficiency",
+            "brand": "Yamaha",
+            "model": "Fazer FI",
+            "category": "sports",
+            "subcategory": "sport-tourer",
+            "year": 2024,
+            "status": "available",
+            "default_variant_key": "standard-fi",
+            "current_variant_key": "standard-fi"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "45-50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "43 kmpl"
+            },
+            "top_speed": {
+                "company": "118 km/h",
+                "user": "110-114 km/h",
+                "average": "112 km/h"
+            },
+            "transmission": "5 Speed Constant Mesh",
+            "max_power": "13.2 PS @ 8,000 rpm",
+            "max_torque": "12.8 Nm @ 6,000 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "137 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "149 cc",
+                    "max_power": "13.2 PS @ 8,000 rpm",
+                    "max_torque": "12.8 Nm @ 6,000 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.5:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS4 / BS6 (Depending on Import)"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.2 seconds",
+                    "acceleration_0_100": "16.8 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "480 - 540 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "267 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Hydraulic Disc / Mechanical Drum",
+                        "abs": false,
+                        "abs_type": "N/A",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1990 mm",
+                        "width": "760 mm",
+                        "height": "1115 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "790 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Monocross Suspension (7-Step Adjustable)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "137 kg",
+                        "dry_weight": "128 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/60-R17 M/C 63P",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Twin Halogen (35W/35W)",
+                        "tail_light": "Halogen",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "LCD Digital Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Eco Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Blue Core Technology",
+                        "Split Seat Design",
+                        "Aerodynamic Fairing",
+                        "Eco Indicator",
+                        "Engine Kill Switch"
+                    ]
+                },
+                "launch_date": "2014-09-15 (Global) / 2024-01-01 (Current BD Batch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "3,000 - 4,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,65,000 - ৳2,72,000",
+            "unofficial": "৳2,50,000 - ৳2,60,000",
+            "used_market": "৳1,50,000 - ৳2,00,000 (Based on Condition)",
+            "review_summary": {
+                "pros": [
+                    "Superior aerodynamic semi-fairing provides excellent wind protection for touring",
+                    "Fuel Injection (FI) combined with Blue Core technology offers class-leading mileage",
+                    "Extremely refined and vibration-free engine performance across the rev range",
+                    "Widest rear tyre in its class (140mm) provides exceptional grip and road presence",
+                    "Split seat design and upright ergonomics make it very comfortable for long rides"
+                ],
+                "cons": [
+                    "Lacks ABS (Anti-lock Braking System), making it less safe than modern 150cc rivals",
+                    "Rear drum brake feels dated and lacks the bite of a disc brake setup",
+                    "Twin halogen headlights are not as powerful or modern as the latest LED units",
+                    "Lower engine power (13.2 PS) compared to the original Fazer V1 (153cc)",
+                    "Instrument console lacks modern features like a gear position indicator or clock"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fzs-fi-v4",
+            "bike_name": "FZS FI V4",
+            "page_title": "MrBike | Yamaha FZS FI V4 - The Lord of the Streets with Traction Control",
+            "brand": "Yamaha",
+            "model": "FZS FI",
+            "category": "sports",
+            "subcategory": "streetfighter",
+            "year": 2024,
+            "status": "available",
+            "default_variant_key": "v4-deluxe",
+            "current_variant_key": "v4-deluxe"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "55-60 kmpl",
+                "user": "45-50 kmpl",
+                "average": "48 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "108-112 km/h",
+                "average": "110 km/h"
+            },
+            "transmission": "5 Speed Constant Mesh",
+            "max_power": "12.4 PS @ 7,250 rpm",
+            "max_torque": "13.3 Nm @ 5,500 rpm",
+            "fuel_tank": "13 L",
+            "kerb_weight": "136 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "149 cc",
+                    "max_power": "12.4 PS @ 7,250 rpm",
+                    "max_torque": "13.3 Nm @ 5,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6 / BS7 (E20 Compliant)"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.5 seconds",
+                    "acceleration_0_100": "17.2 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "13 L",
+                    "reserve_fuel": "2.1 L",
+                    "range_per_tank": "580 - 620 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "282 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Hydraulic Dual Disc",
+                        "abs": true,
+                        "abs_type": "Single Channel ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2000 mm",
+                        "width": "780 mm",
+                        "height": "1080 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "790 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "136 kg",
+                        "dry_weight": "127 kg",
+                        "payload_capacity": "165 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/60-R17 M/C 63P (Radial)",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy (Colored for Deluxe)"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Class-D LED (New Design)",
+                        "tail_light": "LED",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "LCD Digital Display with Y-Connect",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Eco Indicator",
+                            "Traction Control Status",
+                            "Phone Notifications"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (ETZ5V)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Traction Control System (TCS)",
+                        "Y-Connect (Bluetooth Connectivity)",
+                        "Side Stand Engine Cut-off",
+                        "Lower Engine Guard",
+                        "Tank Pads"
+                    ]
+                },
+                "launch_date": "2023-02-13 (Global) / 2024 (BD Market)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "3,000 - 4,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳3,15,000 - ৳3,25,000",
+            "unofficial": "৳2,60,000 - ৳2,85,000",
+            "used_market": null,
+            "review_summary": {
+                "pros": [
+                    "Advanced Traction Control System (TCS) provides superior safety on slippery roads",
+                    "New Class-D LED headlight offers significantly better illumination than previous versions",
+                    "Y-Connect Bluetooth integration allows for easy call and SMS monitoring",
+                    "Excellent fuel efficiency (up to 50kmpl+) thanks to revised FI mapping",
+                    "Iconic muscular street presence with premium colored wheels (Deluxe version)"
+                ],
+                "cons": [
+                    "Engine power output (12.4 PS) is lower than most competitors in the 150cc-160cc segment",
+                    "Top-end performance feels sluggish; not ideal for high-speed highway overtaking",
+                    "Still features a 5-speed gearbox while some rivals offer 6 gears",
+                    "Price premium is high considering the modest performance figures",
+                    "The pillion seat is relatively narrow for long-distance touring"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fzs-fi-v2",
+            "bike_name": "FZS FI V2",
+            "page_title": "MrBike | Yamaha FZS FI V2 - The Efficient Street Icon with Fuel Injection",
+            "brand": "Yamaha",
+            "model": "FZS FI",
+            "category": "sports",
+            "subcategory": "streetfighter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "v2-double-disc",
+            "current_variant_key": "v2-double-disc"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "50-53 kmpl",
+                "user": "40-45 kmpl",
+                "average": "43 kmpl"
+            },
+            "top_speed": {
+                "company": "120 km/h",
+                "user": "109-114 km/h",
+                "average": "112 km/h"
+            },
+            "transmission": "5 Speed Constant Mesh",
+            "max_power": "13.2 PS @ 8,000 rpm",
+            "max_torque": "12.8 Nm @ 6,000 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "133 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "149 cc",
+                    "max_power": "13.2 PS @ 8,000 rpm",
+                    "max_torque": "12.8 Nm @ 6,000 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.5:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS4"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.2 seconds",
+                    "acceleration_0_100": "16.1 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "1.2 L",
+                    "range_per_tank": "480 - 540 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "282 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Hydraulic Double Disc",
+                        "abs": false,
+                        "abs_type": "N/A",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1990 mm",
+                        "width": "770 mm",
+                        "height": "1050 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "790 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "133 kg",
+                        "dry_weight": "124 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/60-R17 M/C 63P",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (35/35W)",
+                        "tail_light": "Halogen",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "LCD Digital Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Eco Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (Sealed type)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Blue Core Technology",
+                        "Split Seat Design",
+                        "Midship Muffler",
+                        "Eco Indicator",
+                        "Engine Kill Switch"
+                    ]
+                },
+                "launch_date": "2018-03-20 (Double Disc Edition)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,36,500",
+            "unofficial": "N/A",
+            "used_market": "৳1,40,000 - ৳1,95,000",
+            "review_summary": {
+                "pros": [
+                    "Exceptional handling and stability, widely considered the best 'Lord of the Streets' for city maneuvering",
+                    "Blue Core Fuel Injection (FI) provides a very smooth, refined engine performance and linear power delivery",
+                    "Aggressive and muscular design with a split-seat setup that remains stylish and popular",
+                    "Great braking performance with the dual-disc setup (282mm front and 220mm rear)",
+                    "High resale value and widespread availability of spare parts across Bangladesh"
+                ],
+                "cons": [
+                    "Lacks an Anti-lock Braking System (ABS), which is now standard in newer competitors",
+                    "The 13.2 PS power output is modest for high-speed highway cruising and overtaking",
+                    "Halogen headlight setup provides inadequate illumination for night riding on highways",
+                    "Digital instrument cluster lacks essential features like a gear position indicator and a clock",
+                    "Turning radius is relatively large, making tight U-turns difficult in narrow city lanes"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fz-x",
+            "bike_name": "FZ-X",
+            "page_title": "MrBike | Yamaha FZ-X - Neo-Retro Crossover with Modern Tech",
+            "brand": "Yamaha",
+            "model": "FZ-X",
+            "category": "sports",
+            "subcategory": "scrambler",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "fz-x-abs",
+            "current_variant_key": "fz-x-abs"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "45-48 kmpl",
+                "user": "40-45 kmpl",
+                "average": "43 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "105-110 km/h",
+                "average": "108 km/h"
+            },
+            "transmission": "5-Speed Constant Mesh",
+            "max_power": "12.4 PS @ 7,250 rpm",
+            "max_torque": "13.3 Nm @ 5,500 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "139 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "149 cc",
+                    "max_power": "12.4 PS @ 7,250 rpm",
+                    "max_torque": "13.3 Nm @ 5,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6 Phase 2"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.4 seconds",
+                    "acceleration_0_100": "15.8 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "450 - 480 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "282 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Hydraulic Double Disc",
+                        "abs": true,
+                        "abs_type": "Single Channel ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2020 mm",
+                        "width": "785 mm",
+                        "height": "1115 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "810 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "139 kg",
+                        "dry_weight": "130 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/60-R17 M/C 63P",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Bi-Functional LED",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Negative LCD Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Eco Indicator",
+                            "Phone Connectivity Notifications"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (Sealed type)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Traction Control System",
+                        "Y-Connect Bluetooth Connectivity",
+                        "Side Stand Engine Cut-off Switch",
+                        "Under-seat USB Power Socket",
+                        "Neo-Retro Scrambler Styling"
+                    ]
+                },
+                "launch_date": "2021-06-18 (Official Launch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,36,500",
+            "unofficial": "৳1,40,000 - ৳1,95,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Exceptional handling and stability, widely considered the best 'Lord of the Streets' for city maneuvering",
+                    "Blue Core Fuel Injection (FI) provides a very smooth, refined engine performance and linear power delivery",
+                    "Aggressive and muscular design with a split-seat setup that remains stylish and popular",
+                    "Great braking performance with the dual-disc setup (282mm front and 220mm rear)",
+                    "High resale value and widespread availability of spare parts across Bangladesh"
+                ],
+                "cons": [
+                    "Lacks an Anti-lock Braking System (ABS), which is now standard in newer competitors",
+                    "The 13.2 PS power output is modest for high-speed highway cruising and overtaking",
+                    "Halogen headlight setup provides inadequate illumination for night riding on highways",
+                    "Digital instrument cluster lacks essential features like a gear position indicator and a clock",
+                    "Turning radius is relatively large, making tight U-turns difficult in narrow city lanes"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-fz-s-v3-deluxe",
+            "bike_name": "FZ-S V3 Deluxe",
+            "page_title": "MrBike | Yamaha FZ-S V3 Deluxe - Stylish Streetfighter with Modern Features",
+            "brand": "Yamaha",
+            "model": "FZ-S V3 Deluxe",
+            "category": "street",
+            "subcategory": "naked",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "fz-s-v3-deluxe-abs",
+            "current_variant_key": "fz-s-v3-deluxe-abs"
+        },
+
+        
+        
+        "quick_specs": {
+            "engine_capacity": "149 cc",
+            "mileage": {
+                "company": "45-49 kmpl",
+                "user": "40-45 kmpl",
+                "average": "43 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "105-110 km/h",
+                "average": "108 km/h"
+            },
+            "transmission": "5-Speed Constant Mesh",
+            "max_power": "12.4 PS @ 7,250 rpm",
+            "max_torque": "13.3 Nm @ 5,500 rpm",
+            "fuel_tank": "13 L",
+            "kerb_weight": "135 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "149 cc",
+                    "max_power": "12.4 PS @ 7,250 rpm",
+                    "max_torque": "13.3 Nm @ 5,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.9 mm",
+                    "compression_ratio": "9.6:1",
+                    "fuel_system": "Fuel Injection",
+                    "starting": "Electric Start Only",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6 Phase 2"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.4 seconds",
+                    "acceleration_0_100": "15.8 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "13 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "450 - 480 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "282 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Hydraulic Dual Disc",
+                        "abs": true,
+                        "abs_type": "Single Channel ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2020 mm",
+                        "width": "785 mm",
+                        "height": "1115 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "810 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monocross Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "135 kg",
+                        "dry_weight": "130 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 M/C 52P",
+                        "rear": "140/60-R17 M/C 63P",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Bi-Functional LED",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Negative LCD Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Eco Indicator",
+                            "Phone Connectivity Notifications"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (Sealed type)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Side Stand Engine Cut-off Switch",
+                        "Under-seat USB Power Socket"
+                    ]
+                },
+                "launch_date": "2021-06-18 (Official Launch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,36,500",
+            "unofficial": "৳2,10,000 - ৳2,25,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Smooth and fuel-efficient 149cc Blue Core FI engine ideal for city commuting",
+                    "Comfortable upright riding posture with good ergonomics for daily use",
+                    "Stylish streetfighter design with premium matte finishes and LED lighting",
+                    "Reliable build quality and low maintenance costs backed by Yamaha’s service network",
+                    "Decent ground clearance and agile handling suited for urban roads in Bangladesh"
+                ],
+                "cons": [
+                    "No ABS offered even in the Deluxe variant—misses a key safety feature expected in 2026",
+                    "Fuel tank capacity (13L) is smaller than some rivals, limiting touring range",
+                    "Instrument cluster lacks modern features like gear position indicator or Bluetooth connectivity",
+                    "Rear suspension can feel stiff on rough roads despite being adjustable",
+                    "Headlight illumination is adequate but not exceptional for night highway rides"
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "yamaha-saluto-125",
+            "bike_name": "Saluto 125",
+            "page_title": "MrBike | Yamaha Saluto 125 - Efficient & Lightweight Daily Commuter",
+            "brand": "Yamaha",
+            "model": "Saluto 125",
+            "category": "commuter",
+            "subcategory": "standard",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "yamaha-saluto-125-ubm",
+            "current_variant_key": "yamaha-saluto-125-ubm"
+        },
+
+
+        
+        "quick_specs": {
+            "engine_capacity": "125 cc",
+            "mileage": {
+                "company": "78 kmpl",
+                "user": "60-65 kmpl",
+                "average": "64 kmpl"
+            },
+            "top_speed": {
+                "company": "100 km/h",
+                "user": "90-95 km/h",
+                "average": "93 km/h"
+            },
+            "transmission": "4-Speed Constant Mesh",
+            "max_power": "8.3 PS @ 7,000 rpm",
+            "max_torque": "10.1 Nm @ 4,500 rpm",
+            "fuel_tank": "7.6 L",
+            "kerb_weight": "114 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke, SOHC, 2-valve",
+                    "displacement": "125 cc",
+                    "max_power": "8.3 PS @ 7,000 rpm",
+                    "max_torque": "10.1 Nm @ 4,500 rpm",
+                    "bore_stroke": "52.4 mm x 57.9 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Carburetor",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS4 / BS6 (Region Dependent)"
+                },
+                "performance": {
+                    "acceleration_0_60": "6.4 seconds",
+                    "acceleration_0_100": "N/A (Top speed ~98 km/h)",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "7.6 L",
+                    "reserve_fuel": "1.2 L",
+                    "range_per_tank": "450 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "245 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Unified Braking System (UBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2035 mm",
+                        "width": "720 mm",
+                        "height": "1090 mm",
+                        "wheelbase": "1265 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "805 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Swingarm (Dual Shock Absorbers)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "114 kg",
+                        "dry_weight": "108 kg",
+                        "payload_capacity": "150 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 47P",
+                        "rear": "80/100-18 54P",
+                        "type": "Tubeless",
+                        "brand": "CST / MRF"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (12V, 35/35W)",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "Analog Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Fuel Gauge",
+                            "Neutral Indicator",
+                            "Turn Signal Indicators"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 5.0Ah (Sealed type)",
+                        "capacity": "5Ah"
+                    },
+                    "additional_features": [
+                        "Unified Braking System",
+                        "Blue Core Technology",
+                        "Long & Comfortable Seat",
+                        "Large Horn"
+                    ]
+                },
+                "launch_date": "2015-04-17 (Initial Launch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,63,500",
+            "unofficial": "৳1,50,000 - ৳1,58,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Exceptional fuel efficiency from the 125cc Blue Core engine, often reaching 60-65 kmpl in city traffic.",
+                    "Class-leading seat length (680 mm) and plush cushioning ensure superior comfort for both rider and pillion.",
+                    "Impressive ground clearance of 180 mm, making it highly capable on flooded or speed-breaker heavy roads.",
+                    "Extremely lightweight (114 kg) and agile, making it one of the easiest bikes to handle for beginners.",
+                    "Equipped with Unified Braking System (UBS) which provides better stability and safety during sudden braking."
+                ],
+                "cons": [
+                    "The 7.6L fuel tank is quite small for the segment, requiring more frequent trips to the petrol pump.",
+                    "Completely analog instrument cluster feels outdated compared to digital units found in rivals like the SP 125.",
+                    "Stock halogen headlight is relatively dim, often requiring aftermarket upgrades for safe night highway riding.",
+                    "Skinny 80/100-18 tires provide great mileage but can feel less stable during high-speed cornering or wet weather.",
+                    "Lacks a 5th gear; the 4-speed gearbox can lead to engine vibrations when pushed near the top speed of 95+ km/h."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+                        {
+
+    "core_identity": {
+        "slug": "yamaha-ray-zr-113",
+        "bike_name": "Ray-ZR 113",
+        "page_title": "MrBike | Yamaha Ray-ZR 113 - The Sporty Urban Scoot",
+        "brand": "Yamaha",
+        "model": "Ray-ZR",
+        "category": "scooter",
+        "subcategory": "sporty-scooter",
+        "year": 2026,
+        "status": "discontinued",
+        "default_variant_key": "yamaha-ray-zr-113-std",
+        "current_variant_key": "yamaha-ray-zr-113-std"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "113 cc",
+        "mileage": {
+            "company": "66 kmpl",
+            "user": "45-50 kmpl",
+            "average": "52 kmpl"
+        },
+        "top_speed": {
+            "company": "85 km/h",
+            "user": "80-82 km/h",
+            "average": "81 km/h"
+        },
+        "transmission": "V-Belt Automatic",
+        "max_power": "7.1 PS @ 7,500 rpm",
+        "max_torque": "8.1 Nm @ 5,000 rpm",
+        "fuel_tank": "5.2 L",
+        "kerb_weight": "103 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, Air-cooled, SOHC, 2-Valve, Blue Core",
+                "displacement": "113 cc",
+                "max_power": "7.1 PS @ 7,500 rpm",
+                "max_torque": "8.1 Nm @ 5,000 rpm",
+                "bore_stroke": "50.0 mm x 57.8 mm",
+                "compression_ratio": "9.2:1",
+                "fuel_system": "Carburetor",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS4"
+            },
+            "performance": {
+                "acceleration_0_60": "9.2 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "5.2 L",
+                "reserve_fuel": "0.8 L",
+                "range_per_tank": "240 - 270 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Dry, Centrifugal",
+                    "gearbox": "V-Belt Automatic",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "Disc / Drum",
+                    "rear": "Drum",
+                    "system": "Mechanical",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1820 mm",
+                    "width": "700 mm",
+                    "height": "1115 mm",
+                    "wheelbase": "1270 mm",
+                    "ground_clearance": "130 mm",
+                    "seat_height": "775 mm"
+                },
+                "chassis": {
+                    "frame_type": "Underbone",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Unit Swing",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "103 kg",
+                    "dry_weight": "99 kg",
+                    "payload_capacity": "145 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "90/100-10 Tubeless",
+                    "rear": "90/100-10 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "Nylon"
+                },
+                "wheels": {
+                    "front": "10-inch Alloy",
+                    "rear": "10-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Halogen (35/35W)",
+                    "tail_light": "Bulb",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": false
+                },
+                "instrument_cluster": {
+                    "type": "Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Fuel Gauge",
+                        "High Beam Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 5Ah (Maintenance Free)",
+                    "capacity": "5Ah"
+                },
+                "additional_features": [
+                    "Sharp Aerodynamic Design",
+                    "21L Under-seat Storage",
+                    "Front Pocket (Inner Rack)",
+                    "Key Shutter Lock System",
+                    "Two-Level Raised Seat"
+                ]
+            },
+            "launch_date": "2016",
+            "warranty": "Expired/Varies",
+            "service_interval": "2,000 - 2,500 km",
+            "availability": "Used Market / Discontinued"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳1,65,000 (Last Known)",
+        "unofficial": "৳1,50,000 - ৳1,60,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Aggressive and sporty styling attracts younger riders.",
+                "Very lightweight and easy to maneuver in traffic.",
+                "Yamaha Blue Core technology ensures decent fuel efficiency.",
+                "Large under-seat storage for daily essentials.",
+                "Smooth and vibe-free engine at mid-range speeds."
+            ],
+            "cons": [
+                "Low ground clearance (130mm) leads to scraping on bumps.",
+                "Headlight brightness is average compared to LED rivals.",
+                "Lacks modern digital features and connectivity.",
+                "Engine power feels slightly inadequate on highways."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+                        {
+
+    "core_identity": {
+        "slug": "yamaha-ray-zr-125-fi",
+        "bike_name": "Ray-ZR 125 FI",
+        "page_title": "MrBike | Yamaha Ray-ZR 125 FI - The Sporty Hybrid Scooter",
+        "brand": "Yamaha",
+        "model": "Ray-ZR 125 FI",
+        "category": "scooter",
+        "subcategory": "sporty-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "yamaha-ray-zr-125-fi-disc",
+        "current_variant_key": "yamaha-ray-zr-125-fi-disc"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "125 cc",
+        "mileage": {
+            "company": "58 kmpl",
+            "user": "50-55 kmpl",
+            "average": "52 kmpl"
+        },
+        "top_speed": {
+            "company": "95 km/h",
+            "user": "90-94 km/h",
+            "average": "92 km/h"
+        },
+        "transmission": "V-Belt Automatic",
+        "max_power": "8.2 PS @ 6,500 rpm",
+        "max_torque": "10.3 Nm @ 5,000 rpm",
+        "fuel_tank": "5.2 L",
+        "kerb_weight": "99 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Air-cooled, 4-stroke, SOHC, 2-valve",
+                "displacement": "125 cc",
+                "max_power": "8.2 PS @ 6,500 rpm",
+                "max_torque": "10.3 Nm @ 5,000 rpm",
+                "bore_stroke": "52.4 mm x 57.9 mm",
+                "compression_ratio": "10.2:1",
+                "fuel_system": "Fuel Injection (FI)",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "7.2 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "5.2 L",
+                "reserve_fuel": "1.1 L",
+                "range_per_tank": "260 - 280 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Dry, Centrifugal Clutch",
+                    "gearbox": "V-Belt Automatic",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "Disc (190mm)",
+                    "rear": "Drum (130mm)",
+                    "system": "Unified Braking System (UBS)",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1880 mm",
+                    "width": "685 mm",
+                    "height": "1190 mm",
+                    "wheelbase": "1280 mm",
+                    "ground_clearance": "145 mm",
+                    "seat_height": "785 mm"
+                },
+                "chassis": {
+                    "frame_type": "Underbone",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Unit Swing",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "99 kg",
+                    "dry_weight": "94 kg",
+                    "payload_capacity": "155 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "90/90-12 Tubeless",
+                    "rear": "110/90-10 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "MRF / Maxxis"
+                },
+                "wheels": {
+                    "front": "12-inch Alloy",
+                    "rear": "10-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED (on hybrid/higher variants)",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Fully Digital",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Clock",
+                        "Eco Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 5Ah (Maintenance Free)",
+                    "capacity": "5Ah"
+                },
+                "additional_features": [
+                    "Smart Motor Generator (SMG) System",
+                    "Automatic Stop & Start System",
+                    "Side Stand Engine Cut-off Switch",
+                    "21L Under-seat Storage",
+                    "Hybrid Power Assist",
+                    "Tough-looking Brush Guard"
+                ]
+            },
+            "launch_date": "2020 (BS6 Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,500 - 3,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳2,70,000",
+        "unofficial": "৳2,60,000 - ৳2,65,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Extremely lightweight (99kg) making it incredibly easy to handle.",
+                "Hybrid Power Assist provides a punchy initial acceleration.",
+                "Striking, aggressive design that stands out.",
+                "Excellent fuel efficiency thanks to the Start & Stop system.",
+                "Smooth and silent start due to SMG technology."
+            ],
+            "cons": [
+                "Ground clearance (145mm) is slightly low for tall speed bumps.",
+                "Under-seat storage is decent but lacks a light/USB as standard on all trims.",
+                "Rear wheel size (10-inch) limits stability on very rough roads.",
+                "The stiff suspension setup is tuned more for sport than plush comfort."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+                        {
+
+    "core_identity": {
+        "slug": "yamaha-aerox-155-abs",
+        "bike_name": "Aerox 155 ABS",
+        "page_title": "MrBike | Yamaha Aerox 155 ABS - The Ultimate Sports Scooter",
+        "brand": "Yamaha",
+        "model": "Aerox 155",
+        "category": "scooter",
+        "subcategory": "sports-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "yamaha-aerox-155-abs-version",
+        "current_variant_key": "yamaha-aerox-155-abs-version"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "155 cc",
+        "mileage": {
+            "company": "45 kmpl",
+            "user": "38-42 kmpl",
+            "average": "40 kmpl"
+        },
+        "top_speed": {
+            "company": "120 km/h",
+            "user": "115-118 km/h",
+            "average": "117 km/h"
+        },
+        "transmission": "V-Belt Automatic",
+        "max_power": "15 PS @ 8,000 rpm",
+        "max_torque": "13.9 Nm @ 6,500 rpm",
+        "fuel_tank": "5.5 L",
+        "kerb_weight": "126 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Liquid Cooled, 4-stroke, SOHC, 4-Valve, VVA",
+                "displacement": "155 cc",
+                "max_power": "15 PS @ 8,000 rpm",
+                "max_torque": "13.9 Nm @ 6,500 rpm",
+                "bore_stroke": "58.0 mm x 58.7 mm",
+                "compression_ratio": "11.6:1",
+                "fuel_system": "Fuel Injection (FI)",
+                "starting": "Electric Start",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "SOHC, 4-Valve",
+                "emission_standard": "BS6 / Euro 5"
+            },
+            "performance": {
+                "acceleration_0_60": "5.2 seconds",
+                "acceleration_0_100": "15.5 seconds",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "5.5 L",
+                "reserve_fuel": "1.1 L",
+                "range_per_tank": "200 - 230 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Dry, Centrifugal Shoe",
+                    "gearbox": "V-Belt Automatic",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "230mm Disc",
+                    "rear": "130mm Drum",
+                    "system": "Single Channel ABS",
+                    "abs": true,
+                    "abs_type": "Single Channel",
+                    "abs_front": true,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1980 mm",
+                    "width": "700 mm",
+                    "height": "1150 mm",
+                    "wheelbase": "1350 mm",
+                    "ground_clearance": "145 mm",
+                    "seat_height": "790 mm"
+                },
+                "chassis": {
+                    "frame_type": "Underbone",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Unit Swing (Dual Shock)",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "126 kg",
+                    "dry_weight": "122 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "110/80-14 Tubeless",
+                    "rear": "140/70-14 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "IRC / MRF"
+                },
+                "wheels": {
+                    "front": "14-inch Alloy",
+                    "rear": "14-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Full Digital LCD",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "VVA Indicator",
+                        "Odometer",
+                        "Fuel Gauge",
+                        "Bluetooth Connectivity Status",
+                        "Fuel Consumption Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 6Ah (Maintenance Free)",
+                    "capacity": "6Ah"
+                },
+                "additional_features": [
+                    "Variable Valve Actuation (VVA)",
+                    "Y-Connect (Smartphone Connectivity)",
+                    "Smart Motor Generator (SMG) System",
+                    "Automatic Stop & Start System",
+                    "24.5L Under-seat Storage",
+                    "Front Pocket with USB Socket"
+                ]
+            },
+            "launch_date": "2021 (Version 2)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,500 - 3,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳5,30,000",
+        "unofficial": "৳5,10,000 - ৳5,20,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Powerful 155cc engine with VVA technology.",
+                "Stable handling thanks to large 14-inch wheels.",
+                "Aggressive, sporty design language.",
+                "Advanced features like Y-Connect and SMG.",
+                "Large under-seat storage space."
+            ],
+            "cons": [
+                "Small fuel tank capacity for a 155cc scooter.",
+                "Stiff rear suspension setup for pillion riders.",
+                "Rear drum brake instead of a disc.",
+                "High price point compared to standard scooters."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    }
+    
+]

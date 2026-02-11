@@ -1,0 +1,3809 @@
+[
+    {
+        
+        "core_identity": {
+            "slug": "hero-pleasure-plus-xtec",
+            "bike_name": "Pleasure Plus XTEC",
+            "page_title": "MrBike | Hero Pleasure Plus - Light, Stylish, and Smart",
+            "brand": "Hero",
+            "model": "Pleasure Plus",
+            "category": "scooter",
+            "subcategory": "entry-level-scooter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-pleasure-plus-xtec-drum-alloy",
+            "current_variant_key": "hero-pleasure-plus-xtec-drum-alloy"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "110.9 cc",
+            "mileage": {
+                "company": "63 kmpl",
+                "user": "45-50 kmpl",
+                "average": "50 kmpl"
+            },
+            "top_speed": {
+                "company": "75 km/h",
+                "user": "70-75 km/h",
+                "average": "72 km/h"
+            },
+            "transmission": "CVT (Automatic)",
+            "max_power": "8.1 PS @ 7,000 rpm",
+            "max_torque": "8.7 Nm @ 5,500 rpm",
+            "fuel_tank": "4.8 L",
+            "kerb_weight": "104 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air-cooled, 4-stroke Single Cylinder OHC",
+                    "displacement": "110.9 cc",
+                    "max_power": "8.1 PS @ 7,000 rpm",
+                    "max_torque": "8.7 Nm @ 5,500 rpm",
+                    "bore_stroke": "50.0 mm x 56.5 mm",
+                    "compression_ratio": "9.5:1",
+                    "fuel_system": "Programmed Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.2 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "4.8 L",
+                    "reserve_fuel": "1.0 L",
+                    "range_per_tank": "220 - 240 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Dry, Centrifugal",
+                        "gearbox": "Variomatic Drive (CVT)",
+                        "final_drive": "Belt Drive"
+                    },
+                    "brakes": {
+                        "front": "Drum (130 mm)",
+                        "rear": "Drum (130 mm)",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1769 mm",
+                        "width": "704 mm",
+                        "height": "1161 mm",
+                        "wheelbase": "1238 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "765 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "High Rigidity Underbone",
+                        "suspension_front": "Bottom Link with Spring Loaded Hydraulic Damper",
+                        "suspension_rear": "Unit Swing with Spring Loaded Hydraulic Damper",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "104 kg",
+                        "dry_weight": "101 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/100-10 Tubeless",
+                        "rear": "90/100-10 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "TV tyres / MRF"
+                    },
+                    "wheels": {
+                        "front": "10-inch Alloy",
+                        "rear": "10-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED (XTEC Variant)",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital-Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Fuel Gauge",
+                            "Bluetooth Connectivity",
+                            "Call/SMS Alerts",
+                            "Low Fuel Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "XSens Smart Sensor Technology",
+                        "Side Stand Engine Cut-off",
+                        "USB Charging Port",
+                        "Front Storage Glove Box",
+                        "Chrome Accents (Retro Styling)",
+                        "Dual-Tone Seat"
+                    ]
+                },
+                "launch_date": "2021 (XTEC Edition)",
+                "warranty": "5 Years or 50,000 km",
+                "service_interval": "2,000 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,55,000",
+            "unofficial": "৳1,48,000 - ৳1,52,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Extremely lightweight and easy to maneuver in traffic.",
+                    "Retro-modern styling with high-quality chrome finishes.",
+                    "XTEC features like Bluetooth and LED headlamp add modern value.",
+                    "Low seat height makes it very accessible for shorter riders.",
+                    "Competitive pricing for a 110cc fuel-injected scooter."
+                ],
+                "cons": [
+                    "Small 10-inch wheels result in a bumpy ride on bad roads.",
+                    "Small fuel tank (4.8L) requires frequent refills.",
+                    "Rear suspension is a bit soft for heavy pillion riders.",
+                    "Front braking could be sharper compared to disc-brake rivals."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-maestro-edge-125-xtec",
+            "bike_name": "Maestro Edge 125 Xtec",
+            "page_title": "MrBike | Hero Maestro Edge 125 Xtec - Smart Tech & Bold Style",
+            "brand": "Hero",
+            "model": "Maestro Edge 125",
+            "category": "scooter",
+            "subcategory": "tech-scooter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-maestro-edge-125-xtec-disc",
+            "current_variant_key": "hero-maestro-edge-125-xtec-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.6 cc",
+            "mileage": {
+                "company": "50-55 kmpl",
+                "user": "45-48 kmpl",
+                "average": "47 kmpl"
+            },
+            "top_speed": {
+                "company": "95 km/h",
+                "user": "90-93 km/h",
+                "average": "92 km/h"
+            },
+            "transmission": "Variomatic Drive (CVT)",
+            "max_power": "9.1 PS @ 7,000 rpm",
+            "max_torque": "10.4 Nm @ 5,500 rpm",
+            "fuel_tank": "5 L",
+            "kerb_weight": "111 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air Cooled, 4-Stroke, SI Engine",
+                    "displacement": "124.6 cc",
+                    "max_power": "9.1 PS @ 7,000 rpm",
+                    "max_torque": "10.4 Nm @ 5,500 rpm",
+                    "bore_stroke": "52.4 mm x 57.8 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Programmed Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "8.1 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "5 L",
+                    "reserve_fuel": "N/A (Low Fuel Indicator)",
+                    "range_per_tank": "220 - 240 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Dry, Centrifugal",
+                        "gearbox": "Variomatic Drive",
+                        "final_drive": "Belt Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc / Drum",
+                        "rear": "Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1843 mm",
+                        "width": "718 mm",
+                        "height": "1139 mm",
+                        "wheelbase": "1261 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "793 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "High Rigidity Underbone",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "Unit Swing with Spring Loaded Hydraulic Damper",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "111 kg",
+                        "dry_weight": "106 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-12 Tubeless",
+                        "rear": "100/80-10 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / TVS"
+                    },
+                    "wheels": {
+                        "front": "12-inch Alloy",
+                        "rear": "10-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED (Projector Headlamp)",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Bluetooth Connectivity",
+                            "Call & SMS Alerts",
+                            "Turn-by-Turn Navigation",
+                            "Real-time Mileage Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (MF Battery)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Hero Connect (Xtec features)",
+                        "External Fuel Filler",
+                        "Side Stand Engine Cut-off",
+                        "USB Charging Port & Boot Light",
+                        "i3S Technology (Idle Stop Start System)",
+                        "Signature H-shaped Tail Lamp"
+                    ]
+                },
+                "launch_date": "2021 (Xtec Variant)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,65,000",
+            "unofficial": "৳1,55,000 - ৳1,60,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Advanced tech features with Turn-by-Turn navigation.",
+                    "Striking aesthetics with LED projector headlamp.",
+                    "i3S technology for better fuel efficiency in traffic.",
+                    "Reliable engine performance for city commutes.",
+                    "Great warranty package and wide service network."
+                ],
+                "cons": [
+                    "Smaller fuel tank limits long-range touring.",
+                    "Heavier than some competitors like the Access 125.",
+                    "Under-seat storage space is average.",
+                    "Plastic panels can vibrate at higher speeds."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-xoom-110",
+            "bike_name": "Xoom 110",
+            "page_title": "MrBike | Hero Xoom 110 - Go Big, Go Xoom",
+            "brand": "Hero",
+            "model": "Xoom 110",
+            "category": "scooter",
+            "subcategory": "sporty-scooter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-xoom-110-zx",
+            "current_variant_key": "hero-xoom-110-zx"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "110.9 cc",
+            "mileage": {
+                "company": "52 kmpl",
+                "user": "45-48 kmpl",
+                "average": "46 kmpl"
+            },
+            "top_speed": {
+                "company": "87 km/h",
+                "user": "82-85 km/h",
+                "average": "84 km/h"
+            },
+            "transmission": "CVT (Automatic)",
+            "max_power": "8.15 PS @ 7,250 rpm",
+            "max_torque": "8.70 Nm @ 5,750 rpm",
+            "fuel_tank": "5.2 L",
+            "kerb_weight": "109 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air Cooled, 4 Stroke, SI Engine",
+                    "displacement": "110.9 cc",
+                    "max_power": "8.15 PS @ 7,250 rpm",
+                    "max_torque": "8.70 Nm @ 5,750 rpm",
+                    "bore_stroke": "50.0 mm x 56.6 mm",
+                    "compression_ratio": "9.5:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Self & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.35 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "5.2 L",
+                    "reserve_fuel": "0.8 L",
+                    "range_per_tank": "230 - 260 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Dry, Centrifugal",
+                        "gearbox": "Variomatic Drive (CVT)",
+                        "final_drive": "Belt Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc / Drum",
+                        "rear": "Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1881 mm",
+                        "width": "731 mm",
+                        "height": "1118 mm",
+                        "wheelbase": "1300 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "770 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Underbone",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "Unit Swing with Spring Loaded Hydraulic Damper",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "109 kg",
+                        "dry_weight": "104 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-12 Tubeless",
+                        "rear": "100/80-12 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "TVS / CEAT"
+                    },
+                    "wheels": {
+                        "front": "12-inch Alloy",
+                        "rear": "12-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with Projector",
+                        "tail_light": "LED (Signature H-Shape)",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Real-time Mileage Indicator",
+                            "Bluetooth Connectivity Alert"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Industry-first Cornering Lights",
+                        "Diamond Cut Alloy Wheels",
+                        "XSens Smart Sensor Technology",
+                        "USB Charging Port",
+                        "Front Glove Box",
+                        "i3S Technology (Start-Stop System)"
+                    ]
+                },
+                "launch_date": "2023",
+                "warranty": "5 Years or 50,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,55,000",
+            "unofficial": "৳1,48,000 - ৳1,52,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Unique segment-first cornering lamps.",
+                    "Aggressive and futuristic styling.",
+                    "Wide rear tire (100-section) provides excellent stability.",
+                    "Smooth engine with i3S fuel-saving technology.",
+                    "Fully digital console with Bluetooth alerts."
+                ],
+                "cons": [
+                    "Under-seat storage is slightly shallow.",
+                    "Rear suspension feels a bit firm on sharp bumps.",
+                    "Braking bite could be sharper for a sporty scooter.",
+                    "Plastic panels on the apron vibrate at high speeds."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-xtreme-160r-4v",
+            "bike_name": "Xtreme 160R 4V",
+            "page_title": "MrBike | Hero Xtreme 160R 4V - The Ultimate Dragster",
+            "brand": "Hero",
+            "model": "Xtreme 160R 4V",
+            "category": "motorcycle",
+            "subcategory": "naked-sports",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-xtreme-160r-4v-pro",
+            "current_variant_key": "hero-xtreme-160r-4v-pro"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "163.2 cc",
+            "mileage": {
+                "company": "55 kmpl",
+                "user": "40-45 kmpl",
+                "average": "43 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "110-120 km/h",
+                "average": "115 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "16.9 PS @ 8,500 rpm",
+            "max_torque": "14.6 Nm @ 6,500 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "144 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 4-Valve, Single Cylinder, Oil Cooled, SOHC",
+                    "displacement": "163.2 cc",
+                    "max_power": "16.9 PS @ 8,500 rpm",
+                    "max_torque": "14.6 Nm @ 6,500 rpm",
+                    "bore_stroke": "66.5 mm x 47 mm",
+                    "compression_ratio": "10.1:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Oil Cooled",
+                    "valve_train": "SOHC, 4-Valve",
+                    "emission_standard": "BS6 Phase 2 (OBD-II)"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.41 seconds",
+                    "acceleration_0_100": "14.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Petal Disc",
+                        "rear": "220 mm Petal Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2029 mm",
+                        "width": "793 mm",
+                        "height": "1052 mm",
+                        "wheelbase": "1327 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Diamond",
+                        "suspension_front": "KYB USD Forks (Gold Finish)",
+                        "suspension_rear": "7-step Adjustable Monoshock",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "144 kg",
+                        "dry_weight": "138 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 Tubeless",
+                        "rear": "130/70-R17 Radial Tubeless",
+                        "type": "Tubeless / Radial Rear",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with DRL",
+                        "tail_light": "LED (Signature H-Shape)",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Inverted Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Gear Position Indicator",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Bluetooth Connectivity Alerts"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Hero Connect (Bluetooth)",
+                        "KYB Upside Down (USD) Forks",
+                        "Split Seat Option",
+                        "Hazard Light Switch",
+                        "XSens Technology",
+                        "Auto Sail Technology"
+                    ]
+                },
+                "launch_date": "2023 (4V Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "3,000 - 5,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,95,000",
+            "unofficial": "N/A",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Class-leading USD forks provide excellent handling and stability.",
+                    "4-valve engine offers much better top-end performance than the 2V.",
+                    "Aggressive, muscular design with premium LED lighting.",
+                    "Very lightweight and agile in city traffic.",
+                    "Competitive pricing for the features offered."
+                ],
+                "cons": [
+                    "Instrument cluster visibility can be low in direct sunlight.",
+                    "Pillion seat comfort is limited for long rides.",
+                    "Switchgear quality feels slightly plasticky compared to rivals.",
+                    "The 5-speed gearbox feels like it needs a 6th gear on highways."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-hf-deluxe",
+            "bike_name": "HF Deluxe",
+            "page_title": "MrBike | Hero HF Deluxe - The Reliable Commuter King",
+            "brand": "Hero",
+            "model": "HF Deluxe",
+            "category": "commuter",
+            "subcategory": "entry-level-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-hf-deluxe-self-start-alloy",
+            "current_variant_key": "hero-hf-deluxe-self-start-alloy"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "97.2 cc",
+            "mileage": {
+                "company": "70 kmpl",
+                "user": "60-65 kmpl",
+                "average": "63 kmpl"
+            },
+            "top_speed": {
+                "company": "87 km/h",
+                "user": "82-85 km/h",
+                "average": "84 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "8.02 PS @ 8,000 rpm",
+            "max_torque": "8.05 Nm @ 6,000 rpm",
+            "fuel_tank": "9.6 L",
+            "kerb_weight": "112 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "97.2 cc",
+                    "max_power": "8.02 PS @ 8,000 rpm",
+                    "max_torque": "8.05 Nm @ 6,000 rpm",
+                    "bore_stroke": "50.0 mm x 49.5 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Advanced Programmed Fuel Injection (Fi)",
+                    "starting": "Kick Start / Self Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.0 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.6 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "580 - 620 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "130 mm Drum",
+                        "rear": "130 mm Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1965 mm",
+                        "width": "720 mm",
+                        "height": "1045 mm",
+                        "wheelbase": "1235 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "805 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Double Cradle",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "2-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "112 kg",
+                        "dry_weight": "109 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "2.75 x 18 - 4PR",
+                        "rear": "2.75 x 18 - 6PR",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (Multi-Reflector)",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Fuel Gauge",
+                            "Side Stand Indicator",
+                            "Neutral Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S Technology (Idle Stop-Start System)",
+                        "Side Stand Engine Cut-off",
+                        "Maintenance Free Battery",
+                        "Longer Seat for Comfort",
+                        "High Ground Clearance",
+                        "Low Maintenance Cost"
+                    ]
+                },
+                "launch_date": "2020 (BS6 Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,10,000",
+            "unofficial": "৳1,05,000 - ৳1,08,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Outstanding fuel efficiency for daily commuting.",
+                    "Extremely low maintenance and service costs.",
+                    "Widespread availability of spare parts.",
+                    "Comfortable upright seating position.",
+                    "Durable build quality suited for rough roads."
+                ],
+                "cons": [
+                    "Basic analog instrument cluster looks dated.",
+                    "Lack of Disc brake option.",
+                    "Lightweight feel can be unstable at high speeds.",
+                    "Vibrations felt at the footpegs after 70 km/h."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-passion-xpro",
+            "bike_name": "Passion Xpro",
+            "page_title": "MrBike | Hero Passion Xpro - The Stylish City Commuter",
+            "brand": "Hero",
+            "model": "Passion Xpro",
+            "category": "motorcycle",
+            "subcategory": "commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-passion-xpro-disc",
+            "current_variant_key": "hero-passion-xpro-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "109.15 cc",
+            "mileage": {
+                "company": "60 kmpl",
+                "user": "50-55 kmpl",
+                "average": "52 kmpl"
+            },
+            "top_speed": {
+                "company": "90 km/h",
+                "user": "85-88 km/h",
+                "average": "87 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "9.3 BHP @ 7,500 rpm",
+            "max_torque": "9.0 Nm @ 5,500 rpm",
+            "fuel_tank": "9.2 L",
+            "kerb_weight": "119 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "109.15 cc",
+                    "max_power": "9.3 BHP @ 7,500 rpm",
+                    "max_torque": "9.0 Nm @ 5,500 rpm",
+                    "bore_stroke": "53.0 mm x 49.5 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Carburetor",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS4 / BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "8.2 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.2 L",
+                    "reserve_fuel": "1.3 L",
+                    "range_per_tank": "450 - 500 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-Plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc / Drum",
+                        "rear": "Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1967 mm",
+                        "width": "768 mm",
+                        "height": "1080 mm",
+                        "wheelbase": "1249 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "798 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Double Cradle",
+                        "suspension_front": "Telescopic Hydraulic",
+                        "suspension_rear": "5-Step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "119 kg",
+                        "dry_weight": "114 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "90/90-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital-Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Service Reminder",
+                            "Side Stand Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S (Idle Stop-Start System)",
+                        "XSens Technology",
+                        "Sporty Tank Shrouds",
+                        "Stylish Graphics",
+                        "Pass Switch",
+                        "Maintenance Free Battery"
+                    ]
+                },
+                "launch_date": "2018 (Original Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,18,000 - ৳1,41,000",
+            "unofficial": "৳1,15,000 - ৳1,35,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Stylish and sporty design for a 110cc commuter.",
+                    "i3S technology helps in saving fuel during traffic.",
+                    "Smooth and refined engine performance.",
+                    "Low maintenance cost and easy availability of parts.",
+                    "Comfortable seating position for daily city rides."
+                ],
+                "cons": [
+                    "Halogen headlight is weak for high-speed night riding.",
+                    "Thin rear tire lacks grip during aggressive cornering.",
+                    "Noticeable vibrations at speeds above 80 km/h.",
+                    "Lack of modern features like full LED lighting or Bluetooth."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-splendor-plus-se",
+            "bike_name": "Splendor+ SE",
+            "page_title": "MrBike | Hero Splendor+ SE - The Special Edition Icon",
+            "brand": "Hero",
+            "model": "Splendor+",
+            "category": "commuter",
+            "subcategory": "entry-level-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-splendor-plus-se-i3s",
+            "current_variant_key": "hero-splendor-plus-se-i3s"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "97.2 cc",
+            "mileage": {
+                "company": "70 kmpl",
+                "user": "60-65 kmpl",
+                "average": "63 kmpl"
+            },
+            "top_speed": {
+                "company": "87 km/h",
+                "user": "80-85 km/h",
+                "average": "82 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "8.02 PS @ 8,000 rpm",
+            "max_torque": "8.05 Nm @ 6,000 rpm",
+            "fuel_tank": "9.8 L",
+            "kerb_weight": "112 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air-cooled, 4-stroke, Single cylinder, OHC",
+                    "displacement": "97.2 cc",
+                    "max_power": "8.02 PS @ 8,000 rpm",
+                    "max_torque": "8.05 Nm @ 6,000 rpm",
+                    "bore_stroke": "50.0 mm x 49.5 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Advanced Programmed Fuel Injection (FI)",
+                    "starting": "Kick & Self Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.5 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.8 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "580 - 620 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "130 mm Drum",
+                        "rear": "130 mm Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2000 mm",
+                        "width": "720 mm",
+                        "height": "1052 mm",
+                        "wheelbase": "1236 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "785 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Double Cradle",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "5-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "112 kg",
+                        "dry_weight": "109 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "80/100-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "Ceat / MRF"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (Multi-Reflector)",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Fuel Gauge",
+                            "Side Stand Indicator",
+                            "i3S Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S (Idle Stop-Start System)",
+                        "Side-Stand Engine Cut-off",
+                        "Special Edition Graphics",
+                        "Blacked-out Engine Theme",
+                        "Maintenance Free Battery",
+                        "High Ground Clearance"
+                    ]
+                },
+                "launch_date": "2021 (SE FI Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,19,000",
+            "unofficial": "৳1,15,000 - ৳1,17,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Unmatched fuel efficiency for daily commuting.",
+                    "Bulletproof engine reliability and low maintenance costs.",
+                    "Excellent resale value in the local market.",
+                    "Lightweight and very easy to maneuver in traffic.",
+                    "Comfortable upright riding posture."
+                ],
+                "cons": [
+                    "Lacks modern features like LED headlights or digital console.",
+                    "Braking performance is average due to lack of disc option.",
+                    "Narrow tires limit high-speed stability.",
+                    "Basic design remains largely unchanged for decades."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-splendor-plus-sports",
+            "bike_name": "Splendor+ Sports",
+            "page_title": "MrBike | Hero Splendor+ Sports - The Iconic High-Mileage Commuter",
+            "brand": "Hero",
+            "model": "Splendor+",
+            "category": "commuter",
+            "subcategory": "entry-level-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-splendor-plus-sports-drum",
+            "current_variant_key": "hero-splendor-plus-sports-drum"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "97.2 cc",
+            "mileage": {
+                "company": "70 kmpl",
+                "user": "60-65 kmpl",
+                "average": "63 kmpl"
+            },
+            "top_speed": {
+                "company": "87 km/h",
+                "user": "80-85 km/h",
+                "average": "83 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "8.36 PS @ 8,000 rpm",
+            "max_torque": "8.05 Nm @ 5,000 rpm",
+            "fuel_tank": "9.8 L",
+            "kerb_weight": "112.3 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air-cooled, 4-stroke, Single cylinder, OHC",
+                    "displacement": "97.2 cc",
+                    "max_power": "8.36 PS @ 8,000 rpm",
+                    "max_torque": "8.05 Nm @ 5,000 rpm",
+                    "bore_stroke": "50.0 mm x 49.5 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Carburetor / Fuel Injection (Variant Dependent)",
+                    "starting": "Kick & Electric Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6 / Euro 3"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.5 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.8 L",
+                    "reserve_fuel": "1.1 L",
+                    "range_per_tank": "550 - 600 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Drum (130 mm) / Disc (Optional)",
+                        "rear": "Drum (130 mm)",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2000 mm",
+                        "width": "720 mm",
+                        "height": "1040 mm",
+                        "wheelbase": "1230 mm",
+                        "ground_clearance": "159 mm",
+                        "seat_height": "785 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Double Cradle",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "Swing Arm with 5-Step Adjustable Hydraulic Shock Absorber",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "112.3 kg",
+                        "dry_weight": "107 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "80/100-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (Multi-Reflector)",
+                        "tail_light": "Bulb / LED (Variant Dependent)",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Fuel Gauge",
+                            "Side Stand Indicator",
+                            "i3s Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S (Idle Stop-Start System)",
+                        "APDV Engine Technology",
+                        "Built-in USB Charging Port",
+                        "Long Comfortable Seat",
+                        "Side Stand Engine Cut-off",
+                        "Sporty Body Graphics"
+                    ]
+                },
+                "launch_date": "2024 (Sports Edition)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,25,500",
+            "unofficial": "৳1,22,000 - ৳1,24,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Exceptional fuel efficiency, ideal for daily commuting.",
+                    "Legendary reliability and very low maintenance costs.",
+                    "Lightweight and extremely easy to handle in heavy traffic.",
+                    "Widespread availability of spare parts and service centers.",
+                    "Comfortable upright riding posture for long hours."
+                ],
+                "cons": [
+                    "Lacks modern features like a digital console or LED headlight.",
+                    "Engine feels strained at speeds above 80 km/h.",
+                    "Braking performance is basic (lacks ABS).",
+                    "Thin tires provide limited grip on wet or slippery surfaces."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-splendor-plus-xtec",
+            "bike_name": "Splendor+ XTEC",
+            "page_title": "MrBike | Hero Splendor+ XTEC - The Digital Commuter Icon",
+            "brand": "Hero",
+            "model": "Splendor+",
+            "category": "commuter",
+            "subcategory": "executive-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-splendor-plus-xtec-drum-alloy",
+            "current_variant_key": "hero-splendor-plus-xtec-drum-alloy"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "97.2 cc",
+            "mileage": {
+                "company": "70 kmpl",
+                "user": "60-65 kmpl",
+                "average": "63 kmpl"
+            },
+            "top_speed": {
+                "company": "87 km/h",
+                "user": "82-85 km/h",
+                "average": "83 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "8.02 PS @ 8,000 rpm",
+            "max_torque": "8.05 Nm @ 6,000 rpm",
+            "fuel_tank": "9.8 L",
+            "kerb_weight": "112 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air-cooled, 4-stroke, Single Cylinder, OHC",
+                    "displacement": "97.2 cc",
+                    "max_power": "8.02 PS @ 8,000 rpm",
+                    "max_torque": "8.05 Nm @ 6,000 rpm",
+                    "bore_stroke": "50.0 mm x 49.5 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Advanced Programmed Fuel Injection (XSens)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6 Phase 2"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.2 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.8 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "580 - 620 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "130 mm Drum",
+                        "rear": "130 mm Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2000 mm",
+                        "width": "720 mm",
+                        "height": "1052 mm",
+                        "wheelbase": "1236 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "785 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Double Cradle",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "5-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "112 kg",
+                        "dry_weight": "107 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "80/100-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "CEAT / MRF"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen with LED High Intensity Position Lamp",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Real-time Mileage Indicator",
+                            "Bluetooth Connectivity (Calls/SMS Alerts)",
+                            "Low Fuel Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S Technology (Idle Stop-Start System)",
+                        "Bluetooth Connectivity with Call/SMS Alerts",
+                        "USB Charging Port",
+                        "Side Stand Engine Cut-off",
+                        "XSens Technology with 10 Sensors",
+                        "New Graphics and Colors"
+                    ]
+                },
+                "launch_date": "2022 (XTEC Launch)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,65,000",
+            "unofficial": "৳1,58,000 - ৳1,62,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Unmatched fuel efficiency in the 100cc segment.",
+                    "High resale value and widespread service network.",
+                    "New digital console with Bluetooth is a segment-first.",
+                    "Very low maintenance cost and easy availability of parts.",
+                    "Comfortable upright riding posture for city commuting."
+                ],
+                "cons": [
+                    "Basic braking performance (No Disc option).",
+                    "Lightweight build can feel unstable at high speeds.",
+                    "Dated suspension setup compared to modern 110cc rivals.",
+                    "Halogen headlight is weak for highway night riding."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-passion-xpro-xtec",
+            "bike_name": "Passion Xpro Xtec",
+            "page_title": "MrBike | Hero Passion Xpro Xtec - Smart Tech & Stylish Commuting",
+            "brand": "Hero",
+            "model": "Passion Xpro",
+            "category": "bike",
+            "subcategory": "commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-passion-xpro-xtec-disc",
+            "current_variant_key": "hero-passion-xpro-xtec-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "110 cc",
+            "mileage": {
+                "company": "60 kmpl",
+                "user": "50-55 kmpl",
+                "average": "53 kmpl"
+            },
+            "top_speed": {
+                "company": "90 km/h",
+                "user": "85-88 km/h",
+                "average": "87 km/h"
+            },
+            "transmission": "4-Speed Manual",
+            "max_power": "9.1 PS @ 7,500 rpm",
+            "max_torque": "9.79 Nm @ 5,000 rpm",
+            "fuel_tank": "9.2 L",
+            "kerb_weight": "118 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "110 cc",
+                    "max_power": "9.1 PS @ 7,500 rpm",
+                    "max_torque": "9.79 Nm @ 5,000 rpm",
+                    "bore_stroke": "50.0 mm x 55.6 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "8.5 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "9.2 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "4-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc / Drum",
+                        "rear": "Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1966 mm",
+                        "width": "774 mm",
+                        "height": "1087 mm",
+                        "wheelbase": "1273 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "799 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Conventional Telescopic Fork",
+                        "suspension_rear": "Twin Glow Five-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "118 kg",
+                        "dry_weight": "112 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "80/100-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "CEAT / MRF"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with H-shaped LED DRL",
+                        "tail_light": "Bulb",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Real-time Mileage",
+                            "Call/SMS Alerts",
+                            "Low Fuel Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "Bluetooth Connectivity",
+                        "Projector LED Headlamp",
+                        "Side-stand Engine Cut-off",
+                        "USB Charging Port",
+                        "i3S Technology (Idle Stop-Start System)",
+                        "XSens Smart Sensor Technology"
+                    ]
+                },
+                "launch_date": "2022 (Xtec Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,15,000",
+            "unofficial": "৳1,08,000 - ৳1,12,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Advanced digital console with Bluetooth alerts.",
+                    "LED projector headlamp offers great night visibility.",
+                    "i3S technology helps in saving fuel in city traffic.",
+                    "Stylish design with modern graphics and DRL.",
+                    "Low maintenance cost and widely available spare parts."
+                ],
+                "cons": [
+                    "4-speed gearbox feels limited on highways.",
+                    "Engine can feel strained at high speeds (above 80 km/h).",
+                    "Rear tyre is relatively narrow.",
+                    "Plastic body panels may vibrate after long-term use."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-glamour-125-fi",
+            "bike_name": "Glamour XTEC",
+            "page_title": "MrBike | Hero Glamour 125 - Style Meets Technology",
+            "brand": "Hero",
+            "model": "Glamour",
+            "category": "commuter",
+            "subcategory": "premium-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-glamour-xtec-disc",
+            "current_variant_key": "hero-glamour-xtec-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.7 cc",
+            "mileage": {
+                "company": "60 kmpl",
+                "user": "50-55 kmpl",
+                "average": "53 kmpl"
+            },
+            "top_speed": {
+                "company": "100 km/h",
+                "user": "95-97 km/h",
+                "average": "96 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "10.7 BHP @ 7,500 rpm",
+            "max_torque": "10.6 Nm @ 6,000 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "123 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air cooled, 4-stroke",
+                    "displacement": "124.7 cc",
+                    "max_power": "10.7 BHP @ 7,500 rpm",
+                    "max_torque": "10.6 Nm @ 6,000 rpm",
+                    "bore_stroke": "52.4 mm x 57.8 mm",
+                    "compression_ratio": "9.9:1",
+                    "fuel_system": "Advanced Programmed Fuel Injection (FI)",
+                    "starting": "Self & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "6.8 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "500 - 550 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "240 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2051 mm",
+                        "width": "743 mm",
+                        "height": "1074 mm",
+                        "wheelbase": "1273 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "798 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond",
+                        "suspension_front": "Telescopic Front Forks",
+                        "suspension_rear": "5-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "123 kg",
+                        "dry_weight": "118 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "100/80-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "CEAT / MRF"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED",
+                        "tail_light": "LED Guide",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Real-time Mileage Indicator",
+                            "Gear Position Indicator",
+                            "Eco Mode"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (MF Battery)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Bluetooth Connectivity with Navigation",
+                        "Side Stand Engine Cut-off",
+                        "USB Charging Port",
+                        "i3S Technology (Auto Start-Stop)",
+                        "Bank Angle Sensor",
+                        "Signature H-shaped Tail Lamp"
+                    ]
+                },
+                "launch_date": "2021 (XTEC Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,85,000",
+            "unofficial": "৳1,75,000 - ৳1,80,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Excellent fuel efficiency with i3S technology.",
+                    "Smooth 5-speed gearbox for highway cruising.",
+                    "High ground clearance (180mm) ideal for bumpy roads.",
+                    "Modern features like Navigation and Bluetooth.",
+                    "Widespread service network and easy spare parts availability."
+                ],
+                "cons": [
+                    "Vibrations felt at higher RPMs (above 80 km/h).",
+                    "Headlight throw could be stronger for night riding.",
+                    "Plastic quality on switches feels basic.",
+                    "Rear tire grip could be improved for wet conditions."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-ignitor-techno",
+            "bike_name": "Ignitor Techno",
+            "page_title": "MrBike | Hero Ignitor Techno - Smart Commuting with i3S Technology",
+            "brand": "Hero",
+            "model": "Ignitor Techno",
+            "category": "commuter",
+            "subcategory": "executive-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-ignitor-techno-disc",
+            "current_variant_key": "hero-ignitor-techno-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.7 cc",
+            "mileage": {
+                "company": "60 kmpl",
+                "user": "50-55 kmpl",
+                "average": "53 kmpl"
+            },
+            "top_speed": {
+                "company": "100 km/h",
+                "user": "95-98 km/h",
+                "average": "96 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "11.1 PS @ 7,500 rpm",
+            "max_torque": "11.0 Nm @ 6,500 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "127 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "124.7 cc",
+                    "max_power": "11.1 PS @ 7,500 rpm",
+                    "max_torque": "11.0 Nm @ 6,500 rpm",
+                    "bore_stroke": "52.4 mm x 57.8 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Carburetor / CV Type",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS4 / Euro 3 equivalent"
+                },
+                "performance": {
+                    "acceleration_0_60": "6.2 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "1.4 L",
+                    "range_per_tank": "550 - 600 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "240 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2023 mm",
+                        "width": "766 mm",
+                        "height": "1091 mm",
+                        "wheelbase": "1262 mm",
+                        "ground_clearance": "159 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Diamond",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "Swing Arm with 5-step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "127 kg",
+                        "dry_weight": "121 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "90/90-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (Multi-Reflector)",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital-Analog",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Service Reminder",
+                            "i3S Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "i3S (Idle Stop-Start System)",
+                        "X-Sens Technology",
+                        "Integrated Braking System (IBS)",
+                        "Split Grab Rails",
+                        "Stylish Body Graphics",
+                        "Maintenance Free Battery"
+                    ]
+                },
+                "launch_date": "2019",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,60,000",
+            "unofficial": "N/A",
+            "discounted": "৳1,55,000",
+            "review_summary": {
+                "pros": [
+                    "Excellent fuel efficiency thanks to i3S technology.",
+                    "Stylish and sporty design for a 125cc commuter.",
+                    "Low maintenance cost and widely available spare parts.",
+                    "Comfortable upright riding posture for city traffic.",
+                    "Reliable engine performance for daily commuting."
+                ],
+                "cons": [
+                    "Headlight illumination could be stronger for highway use.",
+                    "Lacks a 6th gear for smoother high-speed cruising.",
+                    "Vibrations can be felt at high RPMs.",
+                    "No full LED lighting setup."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-ignitor-xtec",
+            "bike_name": "Ignitor Xtec",
+            "page_title": "MrBike | Hero Ignitor Xtec - Smart Tech & Sporty Commuting",
+            "brand": "Hero",
+            "model": "Ignitor Xtec",
+            "category": "motorcycle",
+            "subcategory": "commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-ignitor-xtec-disc",
+            "current_variant_key": "hero-ignitor-xtec-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.7 cc",
+            "mileage": {
+                "company": "60 kmpl",
+                "user": "50-55 kmpl",
+                "average": "52 kmpl"
+            },
+            "top_speed": {
+                "company": "100 km/h",
+                "user": "95-98 km/h",
+                "average": "96 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "10.7 BHP @ 7,500 rpm",
+            "max_torque": "10.6 Nm @ 6,000 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "127 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled",
+                    "displacement": "124.7 cc",
+                    "max_power": "10.7 BHP @ 7,500 rpm",
+                    "max_torque": "10.6 Nm @ 6,000 rpm",
+                    "bore_stroke": "52.4 mm x 57.8 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "6.2 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "550 - 600 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc (240 mm)",
+                        "rear": "Drum (130 mm)",
+                        "system": "Integrated Braking System (IBS)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2021 mm",
+                        "width": "770 mm",
+                        "height": "1095 mm",
+                        "wheelbase": "1273 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "798 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "5-Step Adjustable Hydraulic Shock Absorbers",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "127 kg",
+                        "dry_weight": "122 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "90/90-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with LED DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Real-time Mileage Indicator",
+                            "Call/SMS Alerts",
+                            "Gear Position Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Bluetooth Connectivity (Xtec)",
+                        "USB Charging Port",
+                        "i3S Technology (Idle Stop Start System)",
+                        "Side-Stand Engine Cut-off",
+                        "Auto Sail Technology",
+                        "Navigation Assist"
+                    ]
+                },
+                "launch_date": "2023 (Xtec Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,60,000",
+            "unofficial": "৳1,55,000 - ৳1,58,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Advanced digital console with Bluetooth and navigation assist.",
+                    "Excellent fuel efficiency with i3S technology.",
+                    "Comfortable upright riding posture for city commuting.",
+                    "Low maintenance cost and widely available spare parts.",
+                    "Sporty graphics and premium LED lighting."
+                ],
+                "cons": [
+                    "Engine can feel strained at high speeds (above 90 km/h).",
+                    "Vibrations noticeable through footpegs at high RPM.",
+                    "Rear tyre could have been wider for better grip.",
+                    "Build quality of plastics is average."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-xtreme-125r",
+            "bike_name": "Xtreme 125R",
+            "page_title": "MrBike | Hero Xtreme 125R - Challenging the 125cc Segment",
+            "brand": "Hero",
+            "model": "Xtreme 125R",
+            "category": "motorcycle",
+            "subcategory": "sports-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-xtreme-125r-abs",
+            "current_variant_key": "hero-xtreme-125r-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.7 cc",
+            "mileage": {
+                "company": "66 kmpl",
+                "user": "55-60 kmpl",
+                "average": "58 kmpl"
+            },
+            "top_speed": {
+                "company": "95 km/h",
+                "user": "100-105 km/h",
+                "average": "103 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "11.55 PS @ 8,250 rpm",
+            "max_torque": "10.5 Nm @ 6,000 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "136 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air Cooled, 4 Stroke, SOHC",
+                    "displacement": "124.7 cc",
+                    "max_power": "11.55 PS @ 8,250 rpm",
+                    "max_torque": "10.5 Nm @ 6,000 rpm",
+                    "bore_stroke": "52.4 mm x 57.8 mm",
+                    "compression_ratio": "10:1",
+                    "fuel_system": "Fuel Injection (XSens Technology)",
+                    "starting": "Self & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "2-Valve",
+                    "emission_standard": "BS6 Phase 2"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.9 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.5 L",
+                    "range_per_tank": "550 - 600 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multi-plate",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "IBS / Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2009 mm",
+                        "width": "760 mm",
+                        "height": "1087 mm",
+                        "wheelbase": "1319 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "794 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond",
+                        "suspension_front": "Conventional Telescopic (37mm)",
+                        "suspension_rear": "Hydraulic Shock Absorbers (Monoshock by Showa)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "136 kg",
+                        "dry_weight": "131 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-17 Tubeless",
+                        "rear": "120/80-17 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Full LED with Projector",
+                        "tail_light": "LED",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Gear Position Indicator",
+                            "Bluetooth Connectivity (SMS/Call Alerts)"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Hero Connect (Optional)",
+                        "Side Stand Engine Cut-off",
+                        "i3S Technology",
+                        "GTT (Glide Through Technology)",
+                        "Showa Monoshock Suspension",
+                        "Widest rear tyre in segment"
+                    ]
+                },
+                "launch_date": "2024 (Global Launch)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "3,000 - 4,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,85,000",
+            "unofficial": "৳1,75,000 - ৳1,80,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Stunning aggressive design inspired by larger streetfighters.",
+                    "First-in-segment single-channel ABS availability.",
+                    "Excellent fuel efficiency despite the sporty performance.",
+                    "Showa monoshock provides superior ride quality.",
+                    "Full LED lighting setup is premium and effective."
+                ],
+                "cons": [
+                    "Pillion seat is a bit small and uncomfortable for long rides.",
+                    "Instrument cluster visibility can be low in direct sunlight.",
+                    "Top-end performance is limited compared to 150cc bikes.",
+                    "Build quality of some plastic panels feels average."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-hunk-150r",
+            "bike_name": "Hunk 150R",
+            "page_title": "MrBike | Hero Hunk 150R - The Aggressive Street Fighter",
+            "brand": "Hero",
+            "model": "Hunk 150R",
+            "category": "motorcycle",
+            "subcategory": "street-naked",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-hunk-150r-abs",
+            "current_variant_key": "hero-hunk-150r-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "149.2 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "108-112 km/h",
+                "average": "110 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "14.4 PS @ 8,500 rpm",
+            "max_torque": "14.0 Nm @ 6,500 rpm",
+            "fuel_tank": "12.4 L",
+            "kerb_weight": "148 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled",
+                    "displacement": "149.2 cc",
+                    "max_power": "14.4 PS @ 8,500 rpm",
+                    "max_torque": "14.0 Nm @ 6,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.8 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.1 seconds",
+                    "acceleration_0_100": "15.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12.4 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "450 - 500 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2062 mm",
+                        "width": "778 mm",
+                        "height": "1072 mm",
+                        "wheelbase": "1338 mm",
+                        "ground_clearance": "167 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic (37 mm)",
+                        "suspension_rear": "7-step Adjustable Monoshock",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "148 kg",
+                        "dry_weight": "141 kg",
+                        "payload_capacity": "170 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 Tubeless",
+                        "rear": "130/70-R17 Tubeless (Radial)",
+                        "type": "Tubeless",
+                        "brand": "MRF / Ceat"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen with LED DRLs",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital-Analog",
+                        "display_items": [
+                            "Analog Tachometer",
+                            "Digital Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Clock",
+                            "ABS Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Side Stand Engine Cut-off",
+                        "AutoSail Technology",
+                        "Muscular Fuel Tank Design",
+                        "X-Sens Technology with 10 Sensors",
+                        "Dual Disc Brakes",
+                        "Radial Rear Tyre"
+                    ]
+                },
+                "launch_date": "2020",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,93,500",
+            "unofficial": "৳1,88,000 - ৳1,91,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Modern design with a very aggressive, muscular stance.",
+                    "Rear Monoshock and Radial tyre provide excellent stability.",
+                    "Equipped with Single Channel ABS for safety.",
+                    "AutoSail technology helps in smooth low-speed city crawling.",
+                    "Comfortable upright riding posture for daily commuting."
+                ],
+                "cons": [
+                    "Halogen headlight feels outdated compared to LED rivals.",
+                    "Engine refinement is lower at high RPMs compared to Japanese peers.",
+                    "Instrument cluster lacks Gear Position Indicator.",
+                    "The 150cc performance is adequate but not class-leading."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-hunk-150-single-disc",
+            "bike_name": "Hunk 150",
+            "page_title": "MrBike | Hero Hunk 150 - The Muscle Bike Legend",
+            "brand": "Hero",
+            "model": "Hunk",
+            "category": "motorcycle",
+            "subcategory": "commuter-sports",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-hunk-150-single-disc",
+            "current_variant_key": "hero-hunk-150-single-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "149.2 cc",
+            "mileage": {
+                "company": "50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "110 km/h",
+                "user": "105-108 km/h",
+                "average": "107 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "14.4 PS @ 8,500 rpm",
+            "max_torque": "12.8 Nm @ 6,500 rpm",
+            "fuel_tank": "12.4 L",
+            "kerb_weight": "145 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "149.2 cc",
+                    "max_power": "14.4 PS @ 8,500 rpm",
+                    "max_torque": "12.8 Nm @ 6,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.8 mm",
+                    "compression_ratio": "9.1:1",
+                    "fuel_system": "Carburetor / Fuel Injection (Variant Dependent)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC",
+                    "emission_standard": "BS4 / BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.1 seconds",
+                    "acceleration_0_100": "15.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12.4 L",
+                    "reserve_fuel": "2.2 L",
+                    "range_per_tank": "500 - 550 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "240 mm Disc",
+                        "rear": "130 mm Drum / 220 mm Disc",
+                        "system": "Integrated Braking System",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2080 mm",
+                        "width": "765 mm",
+                        "height": "1095 mm",
+                        "wheelbase": "1325 mm",
+                        "ground_clearance": "163 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Diamond",
+                        "suspension_front": "Telescopic Hydraulic Shock Absorbers",
+                        "suspension_rear": "Swing Arm with 5-step Adjustable Inverted Gas Reservoir",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "145 kg",
+                        "dry_weight": "138 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "100/90-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen (Multi-Reflector)",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital-Analog",
+                        "display_items": [
+                            "Analog Tachometer",
+                            "Digital Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Clock"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Muscle Tank Shrouds",
+                        "Nitrox GRS Suspension",
+                        "Maintenance Free Battery",
+                        "Contoured Visor",
+                        "Tubeless Tires"
+                    ]
+                },
+                "launch_date": "2007 (Original) / 2021 (Refreshed)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,90,000",
+            "unofficial": "৳1,82,000 - ৳1,85,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Iconic muscular styling and road presence.",
+                    "Comfortable upright riding posture for commuting.",
+                    "Proven and reliable engine longevity.",
+                    "Excellent suspension setup with GRS technology.",
+                    "Widely available spare parts and service centers."
+                ],
+                "cons": [
+                    "Outdated dashboard and lighting technology compared to peers.",
+                    "Rear tire is relatively narrow for a 150cc bike.",
+                    "Vibrations felt at higher RPMs.",
+                    "Lack of ABS options in the standard version."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-hunk-150-xtec",
+            "bike_name": "Hunk 150 XTEC",
+            "page_title": "MrBike | Hero Hunk 150 XTEC - Advanced Performance & Tech",
+            "brand": "Hero",
+            "model": "Hunk 150 XTEC",
+            "category": "motorcycle",
+            "subcategory": "commuter-sports",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-hunk-150-xtec-abs",
+            "current_variant_key": "hero-hunk-150-xtec-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "149.2 cc",
+            "mileage": {
+                "company": "50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "108-112 km/h",
+                "average": "110 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "14.4 PS @ 8,500 rpm",
+            "max_torque": "12.8 Nm @ 6,500 rpm",
+            "fuel_tank": "12.4 L",
+            "kerb_weight": "148 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "149.2 cc",
+                    "max_power": "14.4 PS @ 8,500 rpm",
+                    "max_torque": "12.8 Nm @ 6,500 rpm",
+                    "bore_stroke": "57.3 mm x 57.8 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "OHC, 2-Valve",
+                    "emission_standard": "BS6 / Euro 4"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.2 seconds",
+                    "acceleration_0_100": "15.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12.4 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "500 - 550 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2062 mm",
+                        "width": "778 mm",
+                        "height": "1072 mm",
+                        "wheelbase": "1338 mm",
+                        "ground_clearance": "163 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "7-Step Adjustable Monoshock",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "148 kg",
+                        "dry_weight": "142 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-18 Tubeless",
+                        "rear": "100/90-18 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "18-inch Alloy",
+                        "rear": "18-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital (XTEC)",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Gear Position Indicator",
+                            "Bluetooth Connectivity (Call/SMS Alerts)",
+                            "Side Stand Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (MF)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Bluetooth Smartphone Connectivity",
+                        "Side-stand Engine Cut-off",
+                        "USB Charging Port",
+                        "XSens Technology with 10 Sensors",
+                        "Revised Tank Shrouds",
+                        "Inverted GRS Suspension"
+                    ]
+                },
+                "launch_date": "2024 (XTEC Edition)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,95,000",
+            "unofficial": "৳1,85,000 - ৳1,90,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Updated digital console with Bluetooth connectivity.",
+                    "Proven and reliable 150cc engine refined for XTEC.",
+                    "Comfortable upright riding posture for long commutes.",
+                    "Good resale value and easy spare parts availability.",
+                    "Muscular design with modern LED lighting."
+                ],
+                "cons": [
+                    "Rear tyre is relatively narrow compared to modern competitors.",
+                    "5-speed gearbox feels limited on long highway stretches.",
+                    "Vibrations can be felt at high RPMs.",
+                    "Basic braking hardware compared to premium 150cc bikes."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-thriller-160r-fi-abs",
+            "bike_name": "Thriller 160R",
+            "page_title": "MrBike | Hero Thriller 160R - The Leanest & Meanest Streetfighter",
+            "brand": "Hero",
+            "model": "Thriller 160R",
+            "category": "motorcycle",
+            "subcategory": "naked-sports",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-thriller-160r-double-disc-abs",
+            "current_variant_key": "hero-thriller-160r-double-disc-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "163 cc",
+            "mileage": {
+                "company": "50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "110-112 km/h",
+                "average": "111 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "15.2 PS @ 8,500 rpm",
+            "max_torque": "14.0 Nm @ 6,500 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "139.5 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air-cooled, OHC",
+                    "displacement": "163 cc",
+                    "max_power": "15.2 PS @ 8,500 rpm",
+                    "max_torque": "14.0 Nm @ 6,500 rpm",
+                    "bore_stroke": "66.5 mm x 47 mm",
+                    "compression_ratio": "9.8:1",
+                    "fuel_system": "Advanced Programmed Fuel Injection (FI)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.7 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Petal Disc",
+                        "rear": "220 mm Petal Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2029 mm",
+                        "width": "793 mm",
+                        "height": "1052 mm",
+                        "wheelbase": "1327 mm",
+                        "ground_clearance": "167 mm",
+                        "seat_height": "790 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Diamond",
+                        "suspension_front": "Telescopic (37 mm Dia) with Anti-friction Bush",
+                        "suspension_rear": "7-step Adjustable Monoshock",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "139.5 kg",
+                        "dry_weight": "N/A",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 Tubeless",
+                        "rear": "130/70-R17 Tubeless (Radial)",
+                        "type": "Tubeless",
+                        "brand": "MRF / Ceat"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Full LED",
+                        "tail_light": "LED Guide Light",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Inverted LCD Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Service Reminder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "XSens Technology with 14 Sensors",
+                        "Side Stand Engine Cut-off",
+                        "Auto Sail Technology",
+                        "Hazard Light Switch",
+                        "Rear Radial Tyre",
+                        "Inverted LCD Console with Brightness Control"
+                    ]
+                },
+                "launch_date": "2021 (Bangladesh)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,10,000",
+            "unofficial": "৳2,05,000 - ৳2,08,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Exceptional power-to-weight ratio for quick city flicking.",
+                    "Full LED lighting package looks premium and modern.",
+                    "Rear radial tyre provides excellent cornering grip.",
+                    "Auto Sail technology makes riding in traffic effortless.",
+                    "Competitive pricing for a 160cc FI ABS machine."
+                ],
+                "cons": [
+                    "Pillion seat is quite small and uncomfortable for long rides.",
+                    "Top-end performance is slightly lower than some 4-valve rivals.",
+                    "Instrument cluster visibility can be tough under direct harsh sunlight.",
+                    "Small fuel tank compared to touring-focused naked bikes."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-thriller-160r-4v",
+            "bike_name": "Thriller 160R 4V",
+            "page_title": "MrBike | Hero Thriller 160R 4V - Precision and Power",
+            "brand": "Hero",
+            "model": "Thriller 160R 4V",
+            "category": "naked-sport",
+            "subcategory": "street-fighter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-thriller-160r-4v-double-disc-abs",
+            "current_variant_key": "hero-thriller-160r-4v-double-disc-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "163.2 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "115 km/h",
+                "user": "118-122 km/h",
+                "average": "120 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "16.9 PS @ 8,500 rpm",
+            "max_torque": "14.6 Nm @ 6,500 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "144 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Air-Oil Cooled, 4-Valve, Single Cylinder",
+                    "displacement": "163.2 cc",
+                    "max_power": "16.9 PS @ 8,500 rpm",
+                    "max_torque": "14.6 Nm @ 6,500 rpm",
+                    "bore_stroke": "66.5 mm x 47.0 mm",
+                    "compression_ratio": "10.1:1",
+                    "fuel_system": "Fuel Injection (XSens Technology)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air-Oil Cooled",
+                    "valve_train": "4-Valve",
+                    "emission_standard": "BS6 Phase 2"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.41 seconds",
+                    "acceleration_0_100": "12.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "450 - 500 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Multi-plate Wet Clutch",
+                        "gearbox": "5-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "276 mm Petal Disc",
+                        "rear": "220 mm Petal Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2029 mm",
+                        "width": "793 mm",
+                        "height": "1052 mm",
+                        "wheelbase": "1327 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Tubular Diamond",
+                        "suspension_front": "37mm KYB USD Forks (Gold Finish)",
+                        "suspension_rear": "7-step Adjustable Monoshock",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "144 kg",
+                        "dry_weight": "136 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 Tubeless",
+                        "rear": "130/70-17 Radial Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Class-D LED Projector",
+                        "tail_light": "LED (H-Signature)",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Inverted LCD Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Bluetooth Connectivity Status"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Hero Connect (App-based features)",
+                        "Split Seat with Better Padding",
+                        "Muscular Tank Design",
+                        "USD Gold Finished Forks",
+                        "Side Stand Engine Cut-off",
+                        "Backlit Switchgear"
+                    ]
+                },
+                "launch_date": "2023 (4V Version)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "5,000 - 6,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,60,000",
+            "unofficial": "N/A",
+            "discounted": "৳2,55,000",
+            "review_summary": {
+                "pros": [
+                    "Segment-first KYB USD forks offer great stability.",
+                    "Powerful 4-valve engine with improved top-end performance.",
+                    "Aggressive, street-fighter styling with premium finish.",
+                    "Excellent braking performance with petal discs.",
+                    "Very lightweight and flickable in city traffic."
+                ],
+                "cons": [
+                    "No dual-channel ABS option available in this market.",
+                    "Pillion seat is a bit narrow for long rides.",
+                    "Instrument cluster visibility can be low in direct sunlight.",
+                    "Small fuel tank compared to some competitors."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "hero-karizma-xmr-210",
+            "bike_name": "Karizma XMR 210",
+            "page_title": "MrBike | Hero Karizma XMR - The Legend Reborn",
+            "brand": "Hero",
+            "model": "Karizma XMR",
+            "category": "motorcycle",
+            "subcategory": "sports-bike",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "hero-karizma-xmr-dual-channel-abs",
+            "current_variant_key": "hero-karizma-xmr-dual-channel-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "210 cc",
+            "mileage": {
+                "company": "41.55 kmpl",
+                "user": "32-38 kmpl",
+                "average": "35 kmpl"
+            },
+            "top_speed": {
+                "company": "149 km/h",
+                "user": "130-140 km/h",
+                "average": "135 km/h"
+            },
+            "transmission": "6-Speed Manual",
+            "max_power": "25.5 PS @ 9,250 rpm",
+            "max_torque": "20.4 Nm @ 7,250 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "163.5 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-Stroke, 4-Valve, Single Cylinder, Liquid Cooled, DOHC",
+                    "displacement": "210 cc",
+                    "max_power": "25.5 PS @ 9,250 rpm",
+                    "max_torque": "20.4 Nm @ 7,250 rpm",
+                    "bore_stroke": "73.0 mm x 50.0 mm",
+                    "compression_ratio": "12.0:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Self Start Only",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "DOHC, 4-Valve",
+                    "emission_standard": "BS6 (Phase 2)"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.8 seconds",
+                    "acceleration_0_100": "10.2 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "2.2 L",
+                    "range_per_tank": "380 - 420 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multi-plate, Slip & Assist Clutch",
+                        "gearbox": "6-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "300 mm Petal Disc",
+                        "rear": "230 mm Petal Disc",
+                        "system": "Dual Channel ABS",
+                        "abs": true,
+                        "abs_type": "Dual Channel",
+                        "abs_front": true,
+                        "abs_rear": true
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2068 mm",
+                        "width": "760 mm",
+                        "height": "1110 mm",
+                        "wheelbase": "1351 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "810 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Steel Trellis Frame",
+                        "suspension_front": "37 mm Telescopic Fork with Anti-Friction Bush",
+                        "suspension_rear": "Gas Charged Mono Shock, 6-Step Pre-load Adjustable",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "163.5 kg",
+                        "dry_weight": "N/A",
+                        "payload_capacity": "150 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 TL",
+                        "rear": "140/70-17 TL",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED Projector (Class-D) with Intelligent Illumination",
+                        "tail_light": "Signature H-Shaped LED",
+                        "turn_signals": "LED",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Gear Position Indicator",
+                            "Turn-by-Turn Navigation",
+                            "Bluetooth Connectivity",
+                            "Real-time Mileage Indicator",
+                            "Distance to Empty"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 6Ah (Maintenance Free)",
+                        "capacity": "6Ah"
+                    },
+                    "additional_features": [
+                        "Segment-first Tool-less Adjustable Windshield",
+                        "Bluetooth Connectivity with Call/SMS Alerts",
+                        "USB Fast Charging Port",
+                        "Side-stand Engine Cut-off",
+                        "Hazard Light Switch",
+                        "Clip-on Handlebars"
+                    ]
+                },
+                "launch_date": "2023 (Bangladesh Debut)",
+                "warranty": "5 Years or 70,000 km",
+                "service_interval": "2,000 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳3,99,990",
+            "unofficial": "৳3,80,000 - ৳3,90,000",
+            "discounted": "৳3,75,000 (Promotional Offer)",
+            "review_summary": {
+                "pros": [
+                    "Most powerful engine in the 210cc segment.",
+                    "Premium features like adjustable windshield and DOHC liquid-cooled engine.",
+                    "Excellent high-speed stability and aerodynamic design.",
+                    "Modern tech suite including turn-by-turn navigation.",
+                    "Competitive pricing compared to entry-level premium sports rivals."
+                ],
+                "cons": [
+                    "Small fuel tank capacity (11L) for a touring-capable bike.",
+                    "Lacks USD (Upside Down) front forks which competitors offer.",
+                    "Relatively high seat height (810mm) might be tricky for shorter riders.",
+                    "Rear-view mirrors could offer better visibility."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    }
+]

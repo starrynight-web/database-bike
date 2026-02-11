@@ -1,0 +1,1527 @@
+[
+    {
+
+   
+    "core_identity": {
+        "slug": "voge-300sr",
+        "bike_name": "300SR",
+        "page_title": "MrBike | Voge 300SR - The Agile Entry-Level Supersport",
+        "brand": "Voge",
+        "model": "300SR",
+        "category": "motorcycle",
+        "subcategory": "sportbike",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "voge-300sr-std",
+        "current_variant_key": "voge-300sr-std"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "292.4 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "150 km/h",
+            "user": "140-145 km/h",
+            "average": "142 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "28.5 HP @ 8,500 rpm",
+        "max_torque": "25.0 Nm @ 7,000 rpm",
+        "fuel_tank": "15 L",
+        "kerb_weight": "165 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, 4-stroke, Liquid-cooled, DOHC",
+                "displacement": "292.4 cc",
+                "max_power": "28.5 HP @ 8,500 rpm",
+                "max_torque": "25.0 Nm @ 7,000 rpm",
+                "bore_stroke": "78.0 mm x 61.2 mm",
+                "compression_ratio": "11.0:1",
+                "fuel_system": "Bosch Fuel Injection (FI)",
+                "starting": "Electric Start",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "DOHC, 4-Valve",
+                "emission_standard": "Euro 5"
+            },
+            "performance": {
+                "acceleration_0_60": "3.2 seconds",
+                "acceleration_0_100": "8.5 seconds",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "15 L",
+                "reserve_fuel": "2.5 L",
+                "range_per_tank": "400 - 450 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Slipper Clutch (Multi-disc)",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "300mm Single Disc (Radial Caliper)",
+                    "rear": "220mm Single Disc",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Bosch Dual-Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2020 mm",
+                    "width": "740 mm",
+                    "height": "1135 mm",
+                    "wheelbase": "1360 mm",
+                    "ground_clearance": "165 mm",
+                    "seat_height": "780 mm"
+                },
+                "chassis": {
+                    "frame_type": "Trellis Steel Frame",
+                    "suspension_front": "35mm Inverted Fork (USD)",
+                    "suspension_rear": "Mono-shock (Linkage)",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "165 kg",
+                    "dry_weight": "150 kg",
+                    "payload_capacity": "155 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "110/70-17 Tubeless",
+                    "rear": "150/60-17 Tubeless",
+                    "type": "Radial Tubeless",
+                    "brand": "Pirelli / Cordial"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Aluminum Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with Projector",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Full Digital TFT",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Position Indicator",
+                        "Fuel Gauge",
+                        "Coolant Temperature",
+                        "Bluetooth Connectivity"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 7Ah (Maintenance Free)",
+                    "capacity": "7Ah"
+                },
+                "additional_features": [
+                    "Slipper Clutch",
+                    "Emergency Stop Signal (ESS)",
+                    "USB Charging Port",
+                    "Adjustable Brake/Clutch Levers",
+                    "Aerodynamic Winglets",
+                    "Backlit Switchgear"
+                ]
+            },
+            "launch_date": "2021",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳4,85,000",
+        "unofficial": "৳4,70,000 - ৳4,80,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Sharp, aggressive supersport styling.",
+                "Excellent handling and cornering stability.",
+                "Modern features including TFT display and Slipper Clutch.",
+                "Friendly seat height for shorter riders.",
+                "Responsive Bosch Fuel Injection system."
+            ],
+            "cons": [
+                "Single-cylinder vibration at high RPMs.",
+                "Firm suspension setup can be harsh on bumpy roads.",
+                "Limited pillion comfort (typical for sportbikes).",
+                "Service network is still growing compared to major brands."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+       
+    "core_identity": {
+        "slug": "cfmoto-250sr",
+        "bike_name": "250SR",
+        "page_title": "MrBike | CFMOTO 250SR - The Ultimate Entry-Level Sportbike",
+        "brand": "CFMOTO",
+        "model": "250SR",
+        "category": "motorcycle",
+        "subcategory": "sportbike",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-250sr-abs",
+        "current_variant_key": "cfmoto-250sr-abs"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "249.2 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "150 km/h",
+            "user": "142-145 km/h",
+            "average": "144 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "27.5 HP @ 9,750 rpm",
+        "max_torque": "22.0 Nm @ 7,500 rpm",
+        "fuel_tank": "12 L",
+        "kerb_weight": "165 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, Liquid-cooled, DOHC, 4-Valve",
+                "displacement": "249.2 cc",
+                "max_power": "27.5 HP @ 9,750 rpm",
+                "max_torque": "22.0 Nm @ 7,500 rpm",
+                "bore_stroke": "72.0 mm x 61.2 mm",
+                "compression_ratio": "11.3:1",
+                "fuel_system": "Bosch EFI",
+                "starting": "Electric Start",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "DOHC",
+                "emission_standard": "Euro 5 / BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "3.5 seconds",
+                "acceleration_0_100": "7.8 seconds",
+                "fuel_type": "Octane",
+                "fuel_tank_capacity": "12 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "350 - 380 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "292mm Single Disc, Opposed 4-piston Caliper",
+                    "rear": "220mm Single Disc, Single-piston Floating Caliper",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Continental AG",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2010 mm",
+                    "width": "750 mm",
+                    "height": "1080 mm",
+                    "wheelbase": "1360 mm",
+                    "ground_clearance": "135 mm",
+                    "seat_height": "780 mm"
+                },
+                "chassis": {
+                    "frame_type": "Steel Trellis Frame",
+                    "suspension_front": "37mm Upside Down (USD) Fork",
+                    "suspension_rear": "Mono-suspension, Center Aligned",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "165 kg",
+                    "dry_weight": "151 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "110/70 R17 Radial",
+                    "rear": "140/60 R17 Radial",
+                    "type": "Tubeless",
+                    "brand": "CST"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with Dual Eagle-eye DRL",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "5-inch TFT Color Display",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Indicator",
+                        "Fuel Gauge",
+                        "Clock",
+                        "Phone Connectivity",
+                        "Eco & Sport Riding Modes"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 9Ah (Maintenance Free)",
+                    "capacity": "9Ah"
+                },
+                "additional_features": [
+                    "T-Box (Smart Connectivity)",
+                    "Slipper Clutch as standard",
+                    "Aggressive Aerodynamic Fairings",
+                    "Clip-on handlebars",
+                    "Underbelly Exhaust"
+                ]
+            },
+            "launch_date": "2020 (Global)",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳4,95,000",
+        "unofficial": "N/A",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Stunning aggressive design and aesthetics.",
+                "High-quality TFT display with mobile connectivity.",
+                "Smooth gear shifts with the slipper clutch.",
+                "Excellent handling and cornering stability.",
+                "Very competitive seat height for shorter riders."
+            ],
+            "cons": [
+                "Low ground clearance makes it difficult on high speed bumps.",
+                "Pillion seat is very small and uncomfortable.",
+                "Engine vibration felt at very high RPMs.",
+                "Limited service network compared to Japanese brands."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+       
+    "core_identity": {
+        "slug": "cfmoto-230-dual",
+        "bike_name": "230 Dual",
+        "page_title": "MrBike | CFMOTO 230 Dual - Versatile Dual-Sport Performance",
+        "brand": "CFMOTO",
+        "model": "230 Dual",
+        "category": "motorcycle",
+        "subcategory": "dual-sport",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-230-dual-std",
+        "current_variant_key": "cfmoto-230-dual-std"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "229 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "115 km/h",
+            "user": "105-110 km/h",
+            "average": "108 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "17.4 HP @ 8,500 rpm",
+        "max_torque": "17.0 Nm @ 6,500 rpm",
+        "fuel_tank": "12.5 L",
+        "kerb_weight": "145 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC",
+                "displacement": "229 cc",
+                "max_power": "17.4 HP @ 8,500 rpm",
+                "max_torque": "17.0 Nm @ 6,500 rpm",
+                "bore_stroke": "67.0 mm x 65.0 mm",
+                "compression_ratio": "9.2:1",
+                "fuel_system": "Electronic Fuel Injection (EFI)",
+                "starting": "Electric Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "Euro 5 / BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "4.8 seconds",
+                "acceleration_0_100": "13.5 seconds",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "12.5 L",
+                "reserve_fuel": "2.5 L",
+                "range_per_tank": "350 - 400 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multi-plate",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "Hydraulic Disc",
+                    "rear": "Hydraulic Disc",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Dual Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2100 mm",
+                    "width": "820 mm",
+                    "height": "1180 mm",
+                    "wheelbase": "1380 mm",
+                    "ground_clearance": "230 mm",
+                    "seat_height": "860 mm"
+                },
+                "chassis": {
+                    "frame_type": "Steel Trellis",
+                    "suspension_front": "Upside Down (USD) Forks",
+                    "suspension_rear": "Multi-link Mono-shock",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "145 kg",
+                    "dry_weight": "134 kg",
+                    "payload_capacity": "165 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "90/90-21 Dual Purpose",
+                    "rear": "120/90-18 Dual Purpose",
+                    "type": "Tube-type (Spoked Wheels)",
+                    "brand": "CST / Cordial"
+                },
+                "wheels": {
+                    "front": "21-inch Spoked",
+                    "rear": "18-inch Spoked",
+                    "material": "Steel/Aluminum Rim"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with DRL",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Full LCD Digital",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Position Indicator",
+                        "Fuel Gauge",
+                        "Clock",
+                        "ABS Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 7Ah (Maintenance Free)",
+                    "capacity": "7Ah"
+                },
+                "additional_features": [
+                    "Sump Guard / Skid Plate",
+                    "Hand Guards",
+                    "Detachable Pillion Footpegs",
+                    "High-Mounted Exhaust",
+                    "Off-road Serrated Footpegs"
+                ]
+            },
+            "launch_date": "2024 (Global Rollout)",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "3,000 - 5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳3,15,000",
+        "unofficial": "৳2,95,000 - ৳3,05,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Excellent ground clearance for off-road trails.",
+                "Robust USD front forks and mono-shock setup.",
+                "Lightweight chassis makes it easy to flick in traffic.",
+                "Modern LED lighting and digital console.",
+                "Dual-purpose tires offer decent grip on and off-road."
+            ],
+            "cons": [
+                "Tall seat height may be challenging for shorter riders.",
+                "Air-cooled engine may struggle with heat in heavy traffic.",
+                "Vibrations noticeable at higher RPMs.",
+                "Limited pillion comfort due to slim seat design."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+      
+    "core_identity": {
+        "slug": "cfmoto-250-nk",
+        "bike_name": "250 NK",
+        "page_title": "MrBike | CFMoto 250 NK - The Urban Streetfighter",
+        "brand": "CFMoto",
+        "model": "250 NK",
+        "category": "motorcycle",
+        "subcategory": "naked-sport",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-250-nk-abs",
+        "current_variant_key": "cfmoto-250-nk-abs"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "249.2 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "140 km/h",
+            "user": "130-135 km/h",
+            "average": "132 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "26.5 PS @ 9,200 rpm",
+        "max_torque": "22.0 Nm @ 7,300 rpm",
+        "fuel_tank": "12.5 L",
+        "kerb_weight": "151 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, 4-stroke, Liquid-cooled, DOHC, 4-Valve",
+                "displacement": "249.2 cc",
+                "max_power": "26.5 PS @ 9,200 rpm",
+                "max_torque": "22.0 Nm @ 7,300 rpm",
+                "bore_stroke": "72.0 mm x 61.2 mm",
+                "compression_ratio": "11.3:1",
+                "fuel_system": "Bosch Fuel Injection (EFI)",
+                "starting": "Electric Start Only",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "DOHC, 4-Valve",
+                "emission_standard": "Euro 5 / BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "3.2 seconds",
+                "acceleration_0_100": "8.1 seconds",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "12.5 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "350 - 380 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "292mm Single Disc, Opposed 4-piston Caliper",
+                    "rear": "220mm Single Disc, Single-piston Floating Caliper",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Continental Dual-Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "780 mm",
+                    "height": "1070 mm",
+                    "wheelbase": "1360 mm",
+                    "ground_clearance": "150 mm",
+                    "seat_height": "795 mm"
+                },
+                "chassis": {
+                    "frame_type": "Steel Trellis Frame",
+                    "suspension_front": "Upside Down (USD) Telescopic Fork",
+                    "suspension_rear": "Cantilever Mono-shock",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "151 kg",
+                    "dry_weight": "142 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "110/70 R17 Radial",
+                    "rear": "140/60 R17 Radial",
+                    "type": "Tubeless",
+                    "brand": "CST / Premium Radial"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED (Projector)",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "5-inch TFT Color Display",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Position Indicator",
+                        "Fuel Gauge",
+                        "Coolant Temperature",
+                        "Riding Modes (Eco/Sport)"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 9Ah (Maintenance Free)",
+                    "capacity": "9Ah"
+                },
+                "additional_features": [
+                    "Smartphone Connectivity",
+                    "Bosch EFI System",
+                    "Aggressive KISKA Design",
+                    "Lightweight Trellis Frame",
+                    "Underbelly Exhaust",
+                    "Selectable Riding Modes"
+                ]
+            },
+            "launch_date": "2019 (Global)",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳3,50,000",
+        "unofficial": "৳3,20,000 - ৳3,40,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Exceptional power-to-weight ratio for quick acceleration.",
+                "High-end features like TFT display and USD forks.",
+                "Stunning modern aesthetics designed by KISKA.",
+                "Standard Slipper Clutch makes downshifts very smooth.",
+                "Reliable Bosch EFI and Continental ABS systems."
+            ],
+            "cons": [
+                "The pillion seat is very small and uncomfortable for long rides.",
+                "Relatively low ground clearance for bumpy roads.",
+                "Small fuel tank capacity for a 250cc bike.",
+                "Service network is limited compared to Japanese brands."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+    "core_identity": {
+        "slug": "cfmoto-300nk",
+        "bike_name": "300NK",
+        "page_title": "MrBike | CFMoto 300NK - The Lightweight Urban Streetfighter",
+        "brand": "CFMoto",
+        "model": "300NK",
+        "category": "motorcycle",
+        "subcategory": "naked-sport",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-300nk-abs",
+        "current_variant_key": "cfmoto-300nk-abs"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "292.4 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "139 km/h",
+            "user": "135-142 km/h",
+            "average": "138 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "28 PS @ 8,750 rpm",
+        "max_torque": "25.0 Nm @ 7,000 rpm",
+        "fuel_tank": "12.5 L",
+        "kerb_weight": "151 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, 4-stroke, Liquid-cooled, DOHC, 4-Valve",
+                "displacement": "292.4 cc",
+                "max_power": "28 PS @ 8,750 rpm",
+                "max_torque": "25.0 Nm @ 7,000 rpm",
+                "bore_stroke": "78 mm x 61.2 mm",
+                "compression_ratio": "11.3:1",
+                "fuel_system": "BOSCH Fuel Injection (EFI)",
+                "starting": "Electric Start Only",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "DOHC, 4-Valve",
+                "emission_standard": "Euro 5 / BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "3.2 seconds",
+                "acceleration_0_100": "7.5 seconds",
+                "fuel_type": "Octane",
+                "fuel_tank_capacity": "12.5 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "350 - 380 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Slipper Clutch (Wet Multi-plate)",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "292mm Single Disc, 4-piston Caliper",
+                    "rear": "220mm Single Disc, Single-piston Caliper",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Continental Dual-Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "780 mm",
+                    "height": "1070 mm",
+                    "wheelbase": "1360 mm",
+                    "ground_clearance": "150 mm",
+                    "seat_height": "795 mm"
+                },
+                "chassis": {
+                    "frame_type": "Steel Trellis Frame",
+                    "suspension_front": "Upside Down (USD) Telescopic Fork",
+                    "suspension_rear": "Cantilever Mono-shock",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "151 kg",
+                    "dry_weight": "142 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "110/70-R17",
+                    "rear": "140/60-R17",
+                    "type": "Radial Tubeless",
+                    "brand": "CST / Michelin (Region Dependent)"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Aluminum Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with Auto-on",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "5-inch TFT Color Display",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Position Indicator",
+                        "Fuel Gauge",
+                        "Engine Temperature",
+                        "Clock",
+                        "Ride Modes (Eco/Sport)"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 9Ah (Maintenance Free)",
+                    "capacity": "9Ah"
+                },
+                "additional_features": [
+                    "Ride-by-Wire Throttle",
+                    "Slipper Clutch",
+                    "Eco and Sport Riding Modes",
+                    "Smartphone Connectivity",
+                    "Aggressive Kiska Design Aesthetics",
+                    "Underbelly Exhaust System"
+                ]
+            },
+            "launch_date": "2019 (Global Release)",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳4,85,000",
+        "unofficial": "N/A",
+        "discounted": "৳4,50,000",
+        "review_summary": {
+            "pros": [
+                "Extremely lightweight and agile for city traffic.",
+                "Premium TFT display with rich information.",
+                "Striking modern design by Kiska (who designs for KTM).",
+                "Standard slipper clutch and Dual-channel ABS.",
+                "Smooth power delivery from the Bosch EFI."
+            ],
+            "cons": [
+                "Small pillion seat area is uncomfortable for passengers.",
+                "Relatively low ground clearance for tall speed bumps.",
+                "Single-cylinder vibrations felt at very high RPMs.",
+                "After-sales service network is limited in some regions."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+      
+    "core_identity": {
+        "slug": "cfmoto-150-sc",
+        "bike_name": "150SC",
+        "page_title": "MrBike | CFMOTO 150SC - The Modern Urban Maxi-Scooter",
+        "brand": "CFMOTO",
+        "model": "150SC",
+        "category": "scooter",
+        "subcategory": "maxi-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-150sc-abs",
+        "current_variant_key": "cfmoto-150sc-abs"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "149.3 cc",
+        "mileage": {
+            "company": "45 kmpl",
+            "user": "38-42 kmpl",
+            "average": "40 kmpl"
+        },
+        "top_speed": {
+            "company": "105 km/h",
+            "user": "98-102 km/h",
+            "average": "100 km/h"
+        },
+        "transmission": "CVT (Automatic)",
+        "max_power": "14.3 HP @ 8,250 rpm",
+        "max_torque": "14.2 Nm @ 6,500 rpm",
+        "fuel_tank": "8.5 L",
+        "kerb_weight": "135 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, Liquid-cooled, SOHC, 4-Valve",
+                "displacement": "149.3 cc",
+                "max_power": "14.3 HP @ 8,250 rpm",
+                "max_torque": "14.2 Nm @ 6,500 rpm",
+                "bore_stroke": "57.4 mm x 57.8 mm",
+                "compression_ratio": "11.5:1",
+                "fuel_system": "Electronic Fuel Injection (EFI)",
+                "starting": "Electric Start",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "SOHC, 4-Valve",
+                "emission_standard": "Euro 5"
+            },
+            "performance": {
+                "acceleration_0_60": "5.8 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "8.5 L",
+                "reserve_fuel": "1.5 L",
+                "range_per_tank": "340 - 380 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Automatic Centrifugal Clutch",
+                    "gearbox": "CVT",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "230mm Single Disc",
+                    "rear": "220mm Single Disc",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Dual-Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1910 mm",
+                    "width": "740 mm",
+                    "height": "1120 mm",
+                    "wheelbase": "1315 mm",
+                    "ground_clearance": "135 mm",
+                    "seat_height": "765 mm"
+                },
+                "chassis": {
+                    "frame_type": "Tubular Steel Frame",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Dual Rear Shock Absorbers",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "135 kg",
+                    "dry_weight": "128 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-14 Tubeless",
+                    "rear": "120/70-13 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "CST"
+                },
+                "wheels": {
+                    "front": "14-inch Aluminum Alloy",
+                    "rear": "13-inch Aluminum Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with Projector",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "5-inch TFT Display",
+                    "display_items": [
+                        "Digital Speedometer",
+                        "Tachometer",
+                        "Odometer",
+                        "Clock",
+                        "Fuel Gauge",
+                        "Temperature Gauge",
+                        "Bluetooth Connectivity (T-Box)"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 7Ah (Maintenance Free)",
+                    "capacity": "7Ah"
+                },
+                "additional_features": [
+                    "Keyless Ignition",
+                    "Smart Connectivity (CFMOTO Ride App)",
+                    "Type-A & Type-C USB Charging Ports",
+                    "Large Under-seat Storage (Fits 1 Full-Face Helmet)",
+                    "Traction Control System (TCS)",
+                    "Side Stand Engine Cut-off"
+                ]
+            },
+            "launch_date": "2024",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "3,000 - 5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳2,85,000",
+        "unofficial": "৳2,70,000 - ৳2,80,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Modern maxi-scooter styling with premium build quality.",
+                "Feature-rich with TFT display, Keyless start, and TCS.",
+                "Safety focused with Dual-Channel ABS as standard.",
+                "Liquid-cooled engine offers better long-distance performance.",
+                "Excellent ergonomics for both city and highway cruising."
+            ],
+            "cons": [
+                "Lower ground clearance (135mm) requires caution on speed bumps.",
+                "Heavier kerb weight compared to standard 125-150cc scooters.",
+                "Service network may be limited compared to mainstream brands.",
+                "Premium pricing puts it in the range of entry-level motorcycles."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+        {
+     
+    
+    
+    "core_identity": {
+        "slug": "cfmoto-250-cl-c",
+        "bike_name": "250 CL-C",
+        "page_title": "MrBike | CFMOTO 250 CL-C - Modern Classic Cruiser",
+        "brand": "CFMOTO",
+        "model": "250 CL-C",
+        "category": "motorcycle",
+        "subcategory": "cruiser",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-250-cl-c-standard",
+        "current_variant_key": "cfmoto-250-cl-c-standard"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "249 cc",
+        "mileage": {
+            "company": "35 kmpl",
+            "user": "28-32 kmpl",
+            "average": "30 kmpl"
+        },
+        "top_speed": {
+            "company": "128 km/h",
+            "user": "120-125 km/h",
+            "average": "122 km/h"
+        },
+        "transmission": "6-Speed Manual",
+        "max_power": "24.8 HP @ 9,800 rpm",
+        "max_torque": "20.5 Nm @ 7,000 rpm",
+        "fuel_tank": "13.5 L",
+        "kerb_weight": "165 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Single-cylinder, 4-stroke, Liquid-cooled, DOHC",
+                "displacement": "249 cc",
+                "max_power": "24.8 HP @ 9,800 rpm",
+                "max_torque": "20.5 Nm @ 7,000 rpm",
+                "bore_stroke": "72.0 mm x 61.2 mm",
+                "compression_ratio": "11.3:1",
+                "fuel_system": "Electronic Fuel Injection (EFI)",
+                "starting": "Electric Start",
+                "cooling_system": "Liquid Cooled",
+                "valve_train": "DOHC, 4-Valve",
+                "emission_standard": "Euro 5 / BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "3.8 seconds",
+                "acceleration_0_100": "9.5 seconds",
+                "fuel_type": "Octane",
+                "fuel_tank_capacity": "13.5 L",
+                "reserve_fuel": "2.5 L",
+                "range_per_tank": "380 - 410 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Slipper Clutch",
+                    "gearbox": "6-Speed",
+                    "final_drive": "Gates Belt Drive"
+                },
+                "brakes": {
+                    "front": "300mm Single Disc, 4-piston Caliper",
+                    "rear": "220mm Single Disc",
+                    "system": "Dual-Channel ABS",
+                    "abs": true,
+                    "abs_type": "Dual-Channel",
+                    "abs_front": true,
+                    "abs_rear": true
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "2210 mm",
+                    "width": "805 mm",
+                    "height": "1075 mm",
+                    "wheelbase": "1470 mm",
+                    "ground_clearance": "160 mm",
+                    "seat_height": "690 mm"
+                },
+                "chassis": {
+                    "frame_type": "Steel Tube Frame",
+                    "suspension_front": "37mm Inverted Telescopic Fork",
+                    "suspension_rear": "Centrally Mounted Mono-shock",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "165 kg",
+                    "dry_weight": "155 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "130/90-R16",
+                    "rear": "150/80-R16",
+                    "type": "Tubeless",
+                    "brand": "CST"
+                },
+                "wheels": {
+                    "front": "16-inch Multi-spoke Alloy",
+                    "rear": "16-inch Multi-spoke Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED (Retro Round)",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "3.5-inch TFT Color Display",
+                    "display_items": [
+                        "Speedometer",
+                        "Tachometer",
+                        "Gear Indicator",
+                        "Fuel Gauge",
+                        "Clock",
+                        "Bluetooth Connectivity"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 9Ah",
+                    "capacity": "9Ah"
+                },
+                "additional_features": [
+                    "Traction Control System (TCS)",
+                    "Belt Drive System for Smoothness",
+                    "CFMOTO Ride App Support",
+                    "Premium Vegan Leather Seat",
+                    "Classic Round Bar-end Mirrors",
+                    "Floating Instrument Console"
+                ]
+            },
+            "launch_date": "2024 (Global)",
+            "warranty": "2 Years or 20,000 km",
+            "service_interval": "5,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳4,20,000",
+        "unofficial": "৳4,00,000 - ৳4,15,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Stunning neo-retro cruiser aesthetics.",
+                "Incredibly low seat height (690mm), perfect for shorter riders.",
+                "Belt drive system ensures a quiet and low-maintenance ride.",
+                "Equipped with both ABS and Traction Control for safety.",
+                "Smooth power delivery from the liquid-cooled engine."
+            ],
+            "cons": [
+                "Single-cylinder engine lacks the 'v-twin' sound traditionalists crave.",
+                "Rear suspension can feel stiff on bumpy roads.",
+                "Limited pillion comfort due to the compact rear seat.",
+                "Ground clearance is lower than standard street bikes."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+        {
+     
+    "core_identity": {
+        "slug": "cfmoto-ae8-se",
+        "bike_name": "AE8 SE",
+        "page_title": "MrBike | CFMOTO AE8 SE - The High-Performance Smart Electric Scooter",
+        "brand": "CFMOTO",
+        "model": "AE8 SE",
+        "category": "scooter",
+        "subcategory": "electric-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "cfmoto-ae8-se-standard",
+        "current_variant_key": "cfmoto-ae8-se-standard"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "5kW (Mid-drive Motor)",
+        "mileage": {
+            "company": "190 km per charge",
+            "user": "140-160 km per charge",
+            "average": "150 km per charge"
+        },
+        "top_speed": {
+            "company": "100 km/h",
+            "user": "95-98 km/h",
+            "average": "96 km/h"
+        },
+        "transmission": "Automatic",
+        "max_power": "12.5 kW (Peak Power)",
+        "max_torque": "218 Nm (Wheel Torque)",
+        "fuel_tank": "Dual Lithium Battery",
+        "kerb_weight": "133 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "Mid-drive Liquid-cooled Electric Motor",
+                "displacement": "N/A (Electric)",
+                "max_power": "12.5 kW @ Peak",
+                "max_torque": "218 Nm",
+                "bore_stroke": "N/A",
+                "compression_ratio": "N/A",
+                "fuel_system": "69V 32Ah Dual Lithium Batteries",
+                "starting": "Electric / Keyless Go",
+                "cooling_system": "Liquid Cooled Motor",
+                "valve_train": "N/A",
+                "emission_standard": "Zero Emission"
+            },
+            "performance": {
+                "acceleration_0_50": "2.6 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Electric",
+                "fuel_tank_capacity": "4.4 kWh (Total)",
+                "reserve_fuel": "Low Battery Limp Mode",
+                "range_per_tank": "150 - 190 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "None",
+                    "gearbox": "Single Speed",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "210mm Disc (Brembo Caliper)",
+                    "rear": "190mm Disc",
+                    "system": "Combined Braking System (CBS)",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1900 mm",
+                    "width": "735 mm",
+                    "height": "1090 mm",
+                    "wheelbase": "1380 mm",
+                    "ground_clearance": "130 mm",
+                    "seat_height": "735 mm"
+                },
+                "chassis": {
+                    "frame_type": "High-strength Steel Tube",
+                    "suspension_front": "Telescopic Fork",
+                    "suspension_rear": "Preload Adjustable Dual Shock",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "133 kg",
+                    "dry_weight": "110 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "100/80-12 Tubeless",
+                    "rear": "120/70-12 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "CST"
+                },
+                "wheels": {
+                    "front": "12-inch Alloy",
+                    "rear": "12-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED with Adaptive Sensitivity",
+                    "tail_light": "LED",
+                    "turn_signals": "LED",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "5-inch Curved LCD",
+                    "display_items": [
+                        "Speedometer",
+                        "Battery Percentage",
+                        "Range Estimator",
+                        "Riding Modes (Eco/Street/Sport)",
+                        "Clock",
+                        "Bluetooth Status"
+                    ]
+                },
+                "battery": {
+                    "type": "Lithium-ion (NCM)",
+                    "capacity": "69V 32Ah x 2"
+                },
+                "additional_features": [
+                    "NFC Keyless Start",
+                    "OTA Software Updates",
+                    "Brembo Front Brake Calipers",
+                    "Regenerative Braking",
+                    "Mobile App Connectivity",
+                    "Anti-theft GPS Tracking"
+                ]
+            },
+            "launch_date": "2023 (Global)",
+            "warranty": "2 Years or 20,000 km (Battery/Motor)",
+            "service_interval": "5,000 km (General Inspection)",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳3,20,000",
+        "unofficial": "৳3,10,000 - ৳3,15,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Exceptional acceleration for an electric scooter.",
+                "High-quality Brembo braking components.",
+                "Futuristic design with excellent fit and finish.",
+                "Smart features including NFC and App integration.",
+                "Liquid-cooled motor ensures consistent performance."
+            ],
+            "cons": [
+                "Relatively high initial purchase price.",
+                "Charging infrastructure dependence for long trips.",
+                "Heavier than entry-level petrol scooters.",
+                "Low ground clearance requires care on speed bumps."
+            ]
+            },
+            
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    }
+       
+]

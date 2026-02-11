@@ -1,0 +1,1147 @@
+[
+    {
+        
+        "core_identity": {
+            "slug": "tvs-apache-rtr-160-2v-fi",
+            "bike_name": "Apache RTR 160 2V",
+            "page_title": "MrBike | TVS Apache RTR 160 2V - The Racing DNA",
+            "brand": "TVS",
+            "model": "Apache RTR 160",
+            "category": "motorcycle",
+            "subcategory": "sports-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-apache-rtr-160-2v-single-disc",
+            "current_variant_key": "tvs-apache-rtr-160-2v-single-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "159.7 cc",
+            "mileage": {
+                "company": "50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "114 km/h",
+                "user": "110-118 km/h",
+                "average": "114 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "16.04 PS @ 8,750 rpm",
+            "max_torque": "13.85 Nm @ 7,000 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "139 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "SI, 4-stroke, Air-Cooled, SOHC, 2-Valve",
+                    "displacement": "159.7 cc",
+                    "max_power": "16.04 PS @ 8,750 rpm",
+                    "max_torque": "13.85 Nm @ 7,000 rpm",
+                    "bore_stroke": "62 mm x 52.9 mm",
+                    "compression_ratio": "9.5:1",
+                    "fuel_system": "Fuel Injection (RT-Fi)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.8 seconds",
+                    "acceleration_0_100": "15.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.5 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multi-plate Clutch",
+                        "gearbox": "5-Speed",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "270mm Petal Disc",
+                        "rear": "130mm Drum / 200mm Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Super-Moto ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2085 mm",
+                        "width": "730 mm",
+                        "height": "1105 mm",
+                        "wheelbase": "1300 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "790 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Double Cradle Split Synchro Stiff Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Monotube Inverted Gas-filled Shox (MIG) with Spring",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "139 kg",
+                        "dry_weight": "134 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-17 Tubeless",
+                        "rear": "110/80-17 Tubeless (Remora)",
+                        "type": "Tubeless",
+                        "brand": "TVS Eurogrip"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with LED DRLs",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Gear Position Indicator",
+                            "Clock",
+                            "Top Speed & 0-60 Recording"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 8Ah (Maintenance Free)",
+                        "capacity": "8Ah"
+                    },
+                    "additional_features": [
+                        "SmartXonnect Bluetooth Connectivity",
+                        "Ride Modes (Urban, Rain, Sport)",
+                        "GTT (Glide Through Technology)",
+                        "Roto-Petal Disc Brakes",
+                        "Engine Kill Switch",
+                        "AHO (Automatic Headlamp On)"
+                    ]
+                },
+                "launch_date": "2022 (Updated Refresh)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,90,000",
+            "unofficial": "৳1,85,000 - ৳1,88,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Class-leading performance and throttle response.",
+                    "Equipped with Glide Through Technology for easy traffic riding.",
+                    "Digital console with SmartXonnect provides great data.",
+                    "Lightweight and very agile handling.",
+                    "Iconic racing exhaust note."
+                ],
+                "cons": [
+                    "Slight vibrations felt at higher RPMs.",
+                    "Rear tyre could have been wider for better high-speed stability.",
+                    "Simple 2-valve engine feels dated compared to the 4V version.",
+                    "Seat can be a bit stiff for very long tours."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "tvs-raider-125",
+            "bike_name": "Raider 125",
+            "page_title": "MrBike | TVS Raider 125 - The Wicked Ride",
+            "brand": "TVS",
+            "model": "Raider 125",
+            "category": "motorcycle",
+            "subcategory": "sporty-commuter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-raider-125-disc-split-seat",
+            "current_variant_key": "tvs-raider-125-disc-split-seat"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.8 cc",
+            "mileage": {
+                "company": "67 kmpl",
+                "user": "50-55 kmpl",
+                "average": "53 kmpl"
+            },
+            "top_speed": {
+                "company": "110 km/h",
+                "user": "105-108 km/h",
+                "average": "107 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "11.38 PS @ 7,500 rpm",
+            "max_torque": "11.2 Nm @ 6,000 rpm",
+            "fuel_tank": "10 L",
+            "kerb_weight": "123 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Air & Oil Cooled, Single Cylinder, SI, 3-Valve",
+                    "displacement": "124.8 cc",
+                    "max_power": "11.38 PS @ 7,500 rpm",
+                    "max_torque": "11.2 Nm @ 6,000 rpm",
+                    "bore_stroke": "53.5 mm x 55.5 mm",
+                    "compression_ratio": "10.3:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Air & Oil Cooled",
+                    "valve_train": "3-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "5.9 seconds",
+                    "acceleration_0_100": "22.04 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "10 L",
+                    "reserve_fuel": "1.6 L",
+                    "range_per_tank": "500 - 550 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate",
+                        "gearbox": "5-Speed Manual",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "240mm Disc",
+                        "rear": "130mm Drum",
+                        "system": "Synchronized Braking Technology (SBT)",
+                        "abs": false,
+                        "abs_type": "None (Optional on high-end variants)",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2070 mm",
+                        "width": "785 mm",
+                        "height": "1028 mm",
+                        "wheelbase": "1326 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "780 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Single Cradle Tubular",
+                        "suspension_front": "Telescopic",
+                        "suspension_rear": "Monoshock, 5-step adjustable, Gas charged",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "123 kg",
+                        "dry_weight": "118 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "80/100-17 Tubeless",
+                        "rear": "100/90-17 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "TVSR / MRF"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital TFT/LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Gear Position Indicator",
+                            "Eco/Power Ride Modes",
+                            "Service Due Indicator",
+                            "Real-time Mileage"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Intelli-Go (Idle Start/Stop)",
+                        "Under-seat Storage (Small Items)",
+                        "USB Charging Port",
+                        "SmartXonnect Bluetooth (Navigation/Alerts)",
+                        "Side-stand Engine Cut-off",
+                        "GTT (Glide Through Technology)"
+                    ]
+                },
+                "launch_date": "2022 (Current FI Model)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,69,900",
+            "unofficial": "৳1,65,000 - ৳1,68,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Segment-leading acceleration and peppy 3-valve engine.",
+                    "Stunning 'Naked Sport' design with premium LED DRLs.",
+                    "First-in-class features like ride modes and under-seat storage.",
+                    "Very comfortable seat and balanced monoshock suspension.",
+                    "Excellent fuel efficiency despite the sporty performance."
+                ],
+                "cons": [
+                    "Lack of Single Channel ABS in base disc variant.",
+                    "Thin front tyre (80/100) can feel less confident during hard braking.",
+                    "Switchgear quality is decent but feels slightly plastic-heavy.",
+                    "No kick-start option (self-start only)."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "tvs-apache-rtr-160-4v-abs",
+            "bike_name": "Apache RTR 160 4V",
+            "page_title": "MrBike | TVS Apache RTR 160 4V - The Racing DNA Unleased",
+            "brand": "TVS",
+            "model": "Apache RTR 160 4V",
+            "category": "motorcycle",
+            "subcategory": "naked-sport",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-apache-rtr-160-4v-single-abs",
+            "current_variant_key": "tvs-apache-rtr-160-4v-single-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "159.7 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "114 km/h",
+                "user": "115-120 km/h",
+                "average": "117 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "17.55 PS @ 9,250 rpm",
+            "max_torque": "14.73 Nm @ 7,250 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "145 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "SI, 4-stroke, Oil-cooled, SOHC, 4-Valve",
+                    "displacement": "159.7 cc",
+                    "max_power": "17.55 PS @ 9,250 rpm",
+                    "max_torque": "14.73 Nm @ 7,250 rpm",
+                    "bore_stroke": "62 mm x 52.9 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Fuel Injection (RT-Fi)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Oil Cooled",
+                    "valve_train": "SOHC, 4-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.73 seconds",
+                    "acceleration_0_100": "15.9 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.5 L",
+                    "range_per_tank": "450 - 500 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multi-plate",
+                        "gearbox": "5-Speed",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "270mm Petal Disc",
+                        "rear": "200mm Petal Disc / 130mm Drum",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Super-MOTO ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2035 mm",
+                        "width": "790 mm",
+                        "height": "1050 mm",
+                        "wheelbase": "1357 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "800 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Double Cradle Split Synchro Stiff Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Mono Shock (Showa)",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "145 kg",
+                        "dry_weight": "139 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-17 49P Tubeless",
+                        "rear": "130/70-17 62P Tubeless (Radial)",
+                        "type": "Tubeless",
+                        "brand": "TVS Eurogrip"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Gear Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Lap Timer / Top Speed Recorder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 8Ah (Maintenance Free)",
+                        "capacity": "8Ah"
+                    },
+                    "additional_features": [
+                        "SmartXonnect Bluetooth Connectivity",
+                        "Glide Through Technology (GTT)",
+                        "Riding Modes (Urban, Rain, Sport)",
+                        "Adjustable Levers (Special Edition)",
+                        "Aggressive LED Headlamp Design",
+                        "Race-tuned Fuel Injection"
+                    ]
+                },
+                "launch_date": "2021 (Refresh)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,69,990",
+            "unofficial": "৳2,60,000 - ৳2,65,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Most powerful engine in its segment (160cc).",
+                    "Advanced 4-valve technology offers great top-end performance.",
+                    "Riding modes (Urban/Rain/Sport) are unique for this class.",
+                    "Excellent handling and stability thanks to the Showa suspension.",
+                    "Loaded with tech like Bluetooth and GTT."
+                ],
+                "cons": [
+                    "Single-channel ABS only (Dual-channel not available in base).",
+                    "Turn indicators are still bulb-type, not LED.",
+                    "The seat might feel a bit stiff for very long tours.",
+                    "Engine vibration felt at very high RPMs."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "tvs-ntorq-125-race-edition",
+            "bike_name": "Ntorq 125 Race Edition",
+            "page_title": "MrBike | TVS Ntorq 125 RE - The Performance Scoot-ET",
+            "brand": "TVS",
+            "model": "Ntorq 125",
+            "category": "scooter",
+            "subcategory": "performance-scooter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-ntorq-125-re-disc",
+            "current_variant_key": "tvs-ntorq-125-re-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.8 cc",
+            "mileage": {
+                "company": "47 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "95 km/h",
+                "user": "95-101 km/h",
+                "average": "98 km/h"
+            },
+            "transmission": "CVT (Automatic)",
+            "max_power": "9.38 PS @ 7,000 rpm",
+            "max_torque": "10.5 Nm @ 5,500 rpm",
+            "fuel_tank": "5.8 L",
+            "kerb_weight": "116 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, Single Cylinder, Air Cooled, Fuel Injected, 3-Valve",
+                    "displacement": "124.8 cc",
+                    "max_power": "9.38 PS @ 7,000 rpm",
+                    "max_torque": "10.5 Nm @ 5,500 rpm",
+                    "bore_stroke": "53.5 mm x 55.5 mm",
+                    "compression_ratio": "10.3:1",
+                    "fuel_system": "Fuel Injection (RT-Fi)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 3-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "9.0 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "5.8 L",
+                    "reserve_fuel": "1.2 L",
+                    "range_per_tank": "230 - 250 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Centrifugal Clutch",
+                        "gearbox": "CVT",
+                        "final_drive": "Belt Drive"
+                    },
+                    "brakes": {
+                        "front": "220 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Synchronized Braking Technology (SBT)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1861 mm",
+                        "width": "710 mm",
+                        "height": "1164 mm",
+                        "wheelbase": "1285 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "770 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "High Rigidity Underbone",
+                        "suspension_front": "Telescopic Suspension",
+                        "suspension_rear": "Coil spring with Hydraulic Dampers",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "116 kg",
+                        "dry_weight": "110 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-12 Tubeless",
+                        "rear": "110/80-12 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "TVS Eurogrip"
+                    },
+                    "wheels": {
+                        "front": "12-inch Alloy",
+                        "rear": "12-inch Alloy",
+                        "material": "Diamond Cut Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Signature LED Headlamp",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital (SmartXonnect)",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Lap Timer",
+                            "Top Speed Recorder",
+                            "Navigation Assist"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (MF)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "SmartXonnect Bluetooth Connectivity",
+                        "Engine Kill Switch",
+                        "External Fuel Fill",
+                        "22L Under-seat Storage with Light",
+                        "USB Charging Port",
+                        "Race-inspired Graphics"
+                    ]
+                },
+                "launch_date": "2021 (Race Edition FI)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,95,900",
+            "unofficial": "N/A",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Segment-leading technology with SmartXonnect Bluetooth.",
+                    "Excellent mid-range performance and exhaust note.",
+                    "Striking design with T-shaped LED DRLs.",
+                    "Stable handling due to 12-inch wheels front and back.",
+                    "Highly informative digital console with navigation."
+                ],
+                "cons": [
+                    "Fuel efficiency is lower compared to conservative 125cc rivals.",
+                    "Heavier kerb weight makes it slightly harder to maneuver manually.",
+                    "Plastic panels can develop rattles over time.",
+                    "The floorboard space is somewhat cramped."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "tvs-apache-rtr-160-4v-abs",
+            "bike_name": "Apache RTR 160 4V",
+            "page_title": "MrBike | TVS Apache RTR 160 4V - The Racing DNA Unleased",
+            "brand": "TVS",
+            "model": "Apache RTR 160 4V",
+            "category": "motorcycle",
+            "subcategory": "naked-sport",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-apache-rtr-160-4v-single-abs",
+            "current_variant_key": "tvs-apache-rtr-160-4v-single-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "159.7 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "114 km/h",
+                "user": "115-120 km/h",
+                "average": "117 km/h"
+            },
+            "transmission": "5-Speed Manual",
+            "max_power": "17.55 PS @ 9,250 rpm",
+            "max_torque": "14.73 Nm @ 7,250 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "145 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "SI, 4-stroke, Oil-cooled, SOHC, 4-Valve",
+                    "displacement": "159.7 cc",
+                    "max_power": "17.55 PS @ 9,250 rpm",
+                    "max_torque": "14.73 Nm @ 7,250 rpm",
+                    "bore_stroke": "62 mm x 52.9 mm",
+                    "compression_ratio": "10.0:1",
+                    "fuel_system": "Fuel Injection (RT-Fi)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Oil Cooled",
+                    "valve_train": "SOHC, 4-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.73 seconds",
+                    "acceleration_0_100": "15.9 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.5 L",
+                    "range_per_tank": "450 - 500 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multi-plate",
+                        "gearbox": "5-Speed",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "270mm Petal Disc",
+                        "rear": "200mm Petal Disc / 130mm Drum",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Super-MOTO ABS",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2035 mm",
+                        "width": "790 mm",
+                        "height": "1050 mm",
+                        "wheelbase": "1357 mm",
+                        "ground_clearance": "180 mm",
+                        "seat_height": "800 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Double Cradle Split Synchro Stiff Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Mono Shock (Showa)",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "145 kg",
+                        "dry_weight": "139 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/90-17 49P Tubeless",
+                        "rear": "130/70-17 62P Tubeless (Radial)",
+                        "type": "Tubeless",
+                        "brand": "TVS Eurogrip"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Gear Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Lap Timer / Top Speed Recorder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 8Ah (Maintenance Free)",
+                        "capacity": "8Ah"
+                    },
+                    "additional_features": [
+                        "SmartXonnect Bluetooth Connectivity",
+                        "Glide Through Technology (GTT)",
+                        "Riding Modes (Urban, Rain, Sport)",
+                        "Adjustable Levers (Special Edition)",
+                        "Aggressive LED Headlamp Design",
+                        "Race-tuned Fuel Injection"
+                    ]
+                },
+                "launch_date": "2021 (Refresh)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,69,990",
+            "unofficial": "৳2,60,000 - ৳2,65,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Most powerful engine in its segment (160cc).",
+                    "Advanced 4-valve technology offers great top-end performance.",
+                    "Riding modes (Urban/Rain/Sport) are unique for this class.",
+                    "Excellent handling and stability thanks to the Showa suspension.",
+                    "Loaded with tech like Bluetooth and GTT."
+                ],
+                "cons": [
+                    "Single-channel ABS only (Dual-channel not available in base).",
+                    "Turn indicators are still bulb-type, not LED.",
+                    "The seat might feel a bit stiff for very long tours.",
+                    "Engine vibration felt at very high RPMs."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "tvs-ntorq-125-xp",
+            "bike_name": "Ntorq 125 XP",
+            "page_title": "MrBike | TVS Ntorq 125 XP - The Most Powerful 125cc Scooter",
+            "brand": "TVS",
+            "model": "Ntorq 125",
+            "category": "scooter",
+            "subcategory": "performance-scooter",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "tvs-ntorq-125-xp-disc",
+            "current_variant_key": "tvs-ntorq-125-xp-disc"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "124.8 cc",
+            "mileage": {
+                "company": "50 kmpl",
+                "user": "40-45 kmpl",
+                "average": "42 kmpl"
+            },
+            "top_speed": {
+                "company": "98 km/h",
+                "user": "95-102 km/h",
+                "average": "98 km/h"
+            },
+            "transmission": "CVT (Automatic)",
+            "max_power": "10.2 PS @ 7,000 rpm",
+            "max_torque": "10.8 Nm @ 5,500 rpm",
+            "fuel_tank": "5.8 L",
+            "kerb_weight": "116 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "Single Cylinder, 4-Stroke, SI, Air Cooled, Fuel Injected",
+                    "displacement": "124.8 cc",
+                    "max_power": "10.2 PS @ 7,000 rpm",
+                    "max_torque": "10.8 Nm @ 5,500 rpm",
+                    "bore_stroke": "53.5 mm x 55.5 mm",
+                    "compression_ratio": "10.3:1",
+                    "fuel_system": "Fuel Injection (RT-Fi)",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "3-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "8.3 seconds",
+                    "acceleration_0_100": "N/A",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "5.8 L",
+                    "reserve_fuel": "1.2 L",
+                    "range_per_tank": "230 - 260 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Centrifugal Clutch",
+                        "gearbox": "CVT",
+                        "final_drive": "Belt Drive"
+                    },
+                    "brakes": {
+                        "front": "220 mm Disc",
+                        "rear": "130 mm Drum",
+                        "system": "Synchronized Braking Technology (SBT)",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "1861 mm",
+                        "width": "710 mm",
+                        "height": "1164 mm",
+                        "wheelbase": "1285 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "770 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "High Rigidity Underbone",
+                        "suspension_front": "Telescopic with Hydraulic Dampers",
+                        "suspension_rear": "Toggle Link, Gas Filled Hydraulic Damper",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "116 kg",
+                        "dry_weight": "110 kg",
+                        "payload_capacity": "130 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-12 Tubeless",
+                        "rear": "110/80-12 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "TVS Eurogrip"
+                    },
+                    "wheels": {
+                        "front": "12-inch Alloy",
+                        "rear": "12-inch Alloy",
+                        "material": "Diamond Cut Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED with Signature T-Design DRL",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Fully Digital (SmartXonnect)",
+                        "display_items": [
+                            "Speedometer",
+                            "Odometer",
+                            "Lap Timer",
+                            "0-60 Timer",
+                            "Navigation Assist",
+                            "Phone Notification Alerts",
+                            "Ride Mode Indicator"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Dual Riding Modes (Race & Street)",
+                        "Voice Assist Feature",
+                        "SmartXonnect Bluetooth Connectivity",
+                        "External Fuel Filler Cap",
+                        "USB Charging Port with Light",
+                        "22L Under-seat Storage",
+                        "Engine Kill Switch"
+                    ]
+                },
+                "launch_date": "2021 (XP Variant)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,15,000",
+            "unofficial": "৳2,05,000 - ৳2,10,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Highest power output in the 125cc segment.",
+                    "Industry-first riding modes (Race & Street) in a scooter.",
+                    "Advanced digital console with turn-by-turn navigation.",
+                    "Excellent handling and high-speed stability.",
+                    "Aggressive, stealth-aircraft inspired design."
+                ],
+                "cons": [
+                    "Lower fuel efficiency compared to commuter-focused scooters.",
+                    "Slightly heavier kerb weight makes it less nimble in tight traffic.",
+                    "Firm suspension setup can feel stiff on bumpy roads.",
+                    "Under-seat storage space is shallow."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    }
+]

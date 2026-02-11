@@ -1,0 +1,1904 @@
+[
+    {
+        
+        "core_identity": {
+            "slug": "suzuki-gixxer-250",
+            "bike_name": "Gixxer 250",
+            "page_title": "MrBike | Suzuki Gixxer 250 - Bold Styling & Dominant Performance",
+            "brand": "Suzuki",
+            "model": "Gixxer 250",
+            "category": "sports",
+            "subcategory": "naked",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "suzuki-gixxer-250-abs",
+            "current_variant_key": "suzuki-gixxer-250-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "249 cc",
+            "mileage": {
+                "company": "38.5 kmpl",
+                "user": "30-35 kmpl",
+                "average": "32 kmpl"
+            },
+            "top_speed": {
+                "company": "154 km/h",
+                "user": "145-150 km/h",
+                "average": "148 km/h"
+            },
+            "transmission": "6-Speed Constant Mesh",
+            "max_power": "26.5 PS @ 9,300 rpm",
+            "max_torque": "22.2 Nm @ 7,300 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "156 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 1-cylinder, Oil-cooled, SOHC",
+                    "displacement": "249 cc",
+                    "max_power": "26.5 PS @ 9,300 rpm",
+                    "max_torque": "22.2 Nm @ 7,300 rpm",
+                    "bore_stroke": "76.0 mm x 54.9 mm",
+                    "compression_ratio": "10.7:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Suzuki Oil Cooling System (SOCS)",
+                    "valve_train": "SOHC, 4-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.5 seconds",
+                    "acceleration_0_100": "9.2 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.4 L",
+                    "range_per_tank": "360 - 400 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "6-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "300 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Dual Channel ABS",
+                        "abs": true,
+                        "abs_type": "Bosch Dual-Channel",
+                        "abs_front": true,
+                        "abs_rear": true
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2010 mm",
+                        "width": "805 mm",
+                        "height": "1035 mm",
+                        "wheelbase": "1340 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "800 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Swingarm (Mono Suspension)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "156 kg",
+                        "dry_weight": "148 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "110/70R17 M/C 54H",
+                        "rear": "150/60R17 M/C 66H",
+                        "type": "Tubeless Radial",
+                        "brand": "MRF Revz / Dunlop"
+                    },
+                    "wheels": {
+                        "front": "17-inch Cast Alloy",
+                        "rear": "17-inch Cast Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital LCD Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Oil Change Reminder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 6.0Ah (Maintenance Free)",
+                        "capacity": "6Ah"
+                    },
+                    "additional_features": [
+                        "Suzuki Easy Start System",
+                        "SOCS (Suzuki Oil Cooling System)",
+                        "Split Seat & Grab Rails",
+                        "Twin-muffler Exhaust"
+                    ]
+                },
+                "launch_date": "2019-05-20 (Global Launch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "3,500 - 5,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳4,50,000",
+            "unofficial": "৳4,35,000 - ৳4,45,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "The 249cc oil-cooled engine offers a very smooth and linear power delivery, perfect for both city and highway.",
+                    "Suzuki Oil Cooling System (SOCS) makes the engine light and compact while maintaining high cooling efficiency.",
+                    "Dual-channel ABS provides excellent braking confidence and safety on varied road surfaces.",
+                    "Premium build quality with a muscular 'European' naked bike aesthetic that stands out.",
+                    "Wide 150-section radial rear tire offers exceptional grip and stability during cornering."
+                ],
+                "cons": [
+                    "The stiff suspension setup is great for handling but can feel a bit harsh on broken city roads.",
+                    "The pillion seat is quite small and elevated, which isn't ideal for long-distance two-up riding.",
+                    "Lacks some modern features found in competitors, such as a slipper clutch or Bluetooth connectivity.",
+                    "The lighting from the LED headlight, while stylish, could have a wider throw for dark highway stretches.",
+                    "Parts and maintenance are significantly more expensive than the 150cc Gixxer variants."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "suzuki-gixxer-sf-250",
+            "bike_name": "Gixxer SF 250",
+            "page_title": "MrBike | Suzuki Gixxer SF 250 - Racing Heritage & Precision Performance",
+            "brand": "Suzuki",
+            "model": "Gixxer SF 250",
+            "category": "sports",
+            "subcategory": "fully-faired",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "suzuki-gixxer-sf-250-abs",
+            "current_variant_key": "suzuki-gixxer-sf-250-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "249 cc",
+            "mileage": {
+                "company": "38.5 kmpl",
+                "user": "30-35 kmpl",
+                "average": "32 kmpl"
+            },
+            "top_speed": {
+                "company": "156 km/h",
+                "user": "148-152 km/h",
+                "average": "150 km/h"
+            },
+            "transmission": "6-Speed Constant Mesh",
+            "max_power": "26.5 PS @ 9,300 rpm",
+            "max_torque": "22.2 Nm @ 7,300 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "161 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 1-cylinder, Oil-cooled, SOHC",
+                    "displacement": "249 cc",
+                    "max_power": "26.5 PS @ 9,300 rpm",
+                    "max_torque": "22.2 Nm @ 7,300 rpm",
+                    "bore_stroke": "76.0 mm x 54.9 mm",
+                    "compression_ratio": "10.7:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Suzuki Oil Cooling System (SOCS)",
+                    "valve_train": "SOHC, 4-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.4 seconds",
+                    "acceleration_0_100": "9.0 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.4 L",
+                    "range_per_tank": "360 - 390 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "6-Speed Constant Mesh",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "300 mm Disc",
+                        "rear": "220 mm Disc",
+                        "system": "Dual Channel ABS",
+                        "abs": true,
+                        "abs_type": "Bosch Dual-Channel",
+                        "abs_front": true,
+                        "abs_rear": true
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2010 mm",
+                        "width": "740 mm",
+                        "height": "1035 mm",
+                        "wheelbase": "1345 mm",
+                        "ground_clearance": "165 mm",
+                        "seat_height": "800 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Swingarm (Mono Suspension)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "161 kg",
+                        "dry_weight": "153 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "110/70R17 M/C 54H",
+                        "rear": "150/60R17 M/C 66H",
+                        "type": "Tubeless Radial",
+                        "brand": "MRF Revz / Dunlop"
+                    },
+                    "wheels": {
+                        "front": "17-inch Cast Alloy",
+                        "rear": "17-inch Cast Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED (Full Fairing Integrated)",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital LCD Display",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Oil Change Reminder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 6.0Ah (Maintenance Free)",
+                        "capacity": "6Ah"
+                    },
+                    "additional_features": [
+                        "Suzuki Easy Start System",
+                        "SOCS (Suzuki Oil Cooling System)",
+                        "Aerodynamic Full Fairing",
+                        "Clip-on Handlebars",
+                        "Twin-muffler Exhaust"
+                    ]
+                },
+                "launch_date": "2019-05-20 (Global Launch)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "3,500 - 5,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳4,95,000",
+            "unofficial": "৳4,75,000 - ৳4,85,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Superior aerodynamic efficiency compared to the naked version, offering better wind protection at high speeds.",
+                    "Suzuki Oil Cooling System (SOCS) allows for a slim, light engine design with high-performance reliability.",
+                    "Refined 249cc engine provides a vibration-free experience even near the redline.",
+                    "Aggressive 'MotoGP' inspired styling that looks premium and sporty.",
+                    "Radial tires and dual-channel ABS offer top-tier handling and safety."
+                ],
+                "cons": [
+                    "The clip-on handlebars create a slightly more committed riding posture than the naked 250, which may fatigue wrists in heavy traffic.",
+                    "The full fairing increases the weight by 5kg over the naked version.",
+                    "The LED headlight has a focused beam but lacks sufficient spread for cornering on dark roads.",
+                    "Pillion comfort is limited due to the split-seat design and high tail section.",
+                    "Lacks modern tech like a slipper clutch or smartphone integration which competitors offer."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "suzuki-gsx-r150",
+            "bike_name": "GSX-R150",
+            "page_title": "MrBike | Suzuki GSX-R150 - The Lightweight King of Speed",
+            "brand": "Suzuki",
+            "model": "GSX-R150",
+            "category": "sports",
+            "subcategory": "fully-faired",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "suzuki-gsx-r150-abs",
+            "current_variant_key": "suzuki-gsx-r150-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "147.3 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "35-40 kmpl",
+                "average": "38 kmpl"
+            },
+            "top_speed": {
+                "company": "145 km/h",
+                "user": "140-143 km/h",
+                "average": "142 km/h"
+            },
+            "transmission": "6-Speed Return",
+            "max_power": "18.9 PS @ 10,500 rpm",
+            "max_torque": "14.0 Nm @ 9,000 rpm",
+            "fuel_tank": "11 L",
+            "kerb_weight": "131 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 1-cylinder, Liquid-cooled, DOHC, 4-Valve",
+                    "displacement": "147.3 cc",
+                    "max_power": "18.9 PS @ 10,500 rpm",
+                    "max_torque": "14.0 Nm @ 9,000 rpm",
+                    "bore_stroke": "62.0 mm x 48.8 mm",
+                    "compression_ratio": "11.5:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Liquid Cooled",
+                    "valve_train": "DOHC, 4-Valve",
+                    "emission_standard": "BS6 / Euro 4"
+                },
+                "performance": {
+                    "acceleration_0_60": "3.2 seconds",
+                    "acceleration_0_100": "9.8 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "11 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "400 - 440 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "6-Speed Return",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "290 mm Petal Disc",
+                        "rear": "187 mm Petal Disc",
+                        "system": "Dual Channel ABS",
+                        "abs": true,
+                        "abs_type": "Dual-Channel",
+                        "abs_front": true,
+                        "abs_rear": true
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2000 mm",
+                        "width": "700 mm",
+                        "height": "1070 mm",
+                        "wheelbase": "1300 mm",
+                        "ground_clearance": "155 mm",
+                        "seat_height": "785 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Mono Suspension",
+                        "adjustable_suspension": false
+                    },
+                    "weight": {
+                        "kerb_weight": "131 kg",
+                        "dry_weight": "126 kg",
+                        "payload_capacity": "150 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "90/80-17M/C 46P",
+                        "rear": "130/70-17M/C 62P",
+                        "type": "Tubeless",
+                        "brand": "IRC / MRF"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED (Stacked Design)",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Shift Light"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 5.0Ah (Maintenance Free)",
+                        "capacity": "5Ah"
+                    },
+                    "additional_features": [
+                        "Keyless Ignition System",
+                        "Suzuki Easy Start System",
+                        "Answer Back Function",
+                        "Petal Disc Brakes",
+                        "Compact & Aerodynamic Body"
+                    ]
+                },
+                "launch_date": "2017 (Global), 2021 (Current Gen)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,500 - 3,000 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳4,65,000",
+            "unofficial": "৳4,40,000 - ৳4,55,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Best-in-class power-to-weight ratio making it incredibly agile and fast.",
+                    "High-revving DOHC engine offers a true supersport experience.",
+                    "Keyless ignition provides premium convenience and security.",
+                    "Low seat height (785mm) makes it accessible for shorter riders.",
+                    "Aggressive aerodynamics inspired by the GSX-R1000."
+                ],
+                "cons": [
+                    "Extremely committed riding posture can cause wrist and back pain during long rides.",
+                    "Pillion seat is virtually unusable for long distances due to its size and height.",
+                    "The lean tire profile (130-section rear) feels less planted compared to competitors like the R15.",
+                    "Build quality of some plastic panels feels a bit flimsy to save weight.",
+                    "Ground clearance is relatively low for bumpy roads."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "suzuki-gixxer-fi-abs",
+            "bike_name": "Gixxer",
+            "page_title": "MrBike | Suzuki Gixxer - The Street Sport Icon",
+            "brand": "Suzuki",
+            "model": "Gixxer",
+            "category": "sports",
+            "subcategory": "naked-street",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "suzuki-gixxer-fi-abs",
+            "current_variant_key": "suzuki-gixxer-fi-abs"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "40-42 kmpl",
+                "average": "41 kmpl"
+            },
+            "top_speed": {
+                "company": "125 km/h",
+                "user": "115-120 km/h",
+                "average": "118 km/h"
+            },
+            "transmission": "5-Speed MT",
+            "max_power": "13.6 PS @ 8,000 rpm",
+            "max_torque": "13.8 Nm @ 6,000 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "141 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC, 2-Valve",
+                    "displacement": "155 cc",
+                    "max_power": "13.6 PS @ 8,000 rpm",
+                    "max_torque": "13.8 Nm @ 6,000 rpm",
+                    "bore_stroke": "56.0 mm x 62.9 mm",
+                    "compression_ratio": "9.8:1",
+                    "fuel_system": "Fuel Injection (FI)",
+                    "starting": "Electric Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS6"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.4 seconds",
+                    "acceleration_0_100": "15.5 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.1 L",
+                    "range_per_tank": "480 - 520 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed MT",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc with ABS",
+                        "rear": "Disc",
+                        "system": "Single Channel ABS",
+                        "abs": true,
+                        "abs_type": "Single-Channel",
+                        "abs_front": true,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2020 mm",
+                        "width": "800 mm",
+                        "height": "1035 mm",
+                        "wheelbase": "1335 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "795 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Mono Suspension (7-step adjustable)",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "141 kg",
+                        "dry_weight": "135 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17M/C 52P",
+                        "rear": "140/60R-17M/C 63P (Radial)",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "LED",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": true
+                    },
+                    "instrument_cluster": {
+                        "type": "Full Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Gear Position Indicator",
+                            "Fuel Gauge",
+                            "Clock",
+                            "Service Reminder"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 4.0Ah (Maintenance Free)",
+                        "capacity": "4Ah"
+                    },
+                    "additional_features": [
+                        "Suzuki Easy Start System",
+                        "Muscular Street-Fighter Design",
+                        "Upright Street Handlebars",
+                        "Split Seat",
+                        "Twin-Muffler Exhaust"
+                    ]
+                },
+                "launch_date": "2019 (Current Gen Update)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,000 - 2,500 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳2,05,950",
+            "unofficial": "৳1,95,000 - ৳2,00,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Lightweight and extremely agile for city traffic.",
+                    "Muscular and aggressive street-fighter styling.",
+                    "Excellent mid-range torque for quick urban commuting.",
+                    "Radial rear tire offers superior cornering confidence.",
+                    "Refined engine performance with very low vibrations."
+                ],
+                "cons": [
+                    "Lack of 6th gear makes highway cruising feel strained.",
+                    "Headlight illumination is average for high-speed night riding.",
+                    "Pillion seat comfort is limited for long durations.",
+                    "Instrument cluster lacks Bluetooth connectivity features.",
+                    "On-paper power figures are lower than 4-valve competitors."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+        "core_identity": {
+            "slug": "suzuki-gixxer-classic-matt",
+            "bike_name": "Gixxer Classic Matt",
+            "page_title": "MrBike | Suzuki Gixxer Classic Matt - The Timeless Street Sport",
+            "brand": "Suzuki",
+            "model": "Gixxer Classic",
+            "category": "sports",
+            "subcategory": "naked-street",
+            "year": 2026,
+            "status": "available",
+            "default_variant_key": "suzuki-gixxer-classic-matt",
+            "current_variant_key": "suzuki-gixxer-classic-matt"
+        },
+        
+        "quick_specs": {
+            "engine_capacity": "155 cc",
+            "mileage": {
+                "company": "45 kmpl",
+                "user": "38-42 kmpl",
+                "average": "40 kmpl"
+            },
+            "top_speed": {
+                "company": "120 km/h",
+                "user": "110-115 km/h",
+                "average": "112 km/h"
+            },
+            "transmission": "5-Speed MT",
+            "max_power": "14.1 PS @ 8,000 rpm",
+            "max_torque": "14.0 Nm @ 6,000 rpm",
+            "fuel_tank": "12 L",
+            "kerb_weight": "135 kg",
+            "spec_type": "company"
+        },
+        
+        "detailed_specs": {
+            "engine_transmission": {
+                "engine": {
+                    "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC, 2-Valve",
+                    "displacement": "155 cc",
+                    "max_power": "14.1 PS @ 8,000 rpm",
+                    "max_torque": "14.0 Nm @ 6,000 rpm",
+                    "bore_stroke": "56.0 mm x 62.9 mm",
+                    "compression_ratio": "9.8:1",
+                    "fuel_system": "Carburetor",
+                    "starting": "Electric & Kick Start",
+                    "cooling_system": "Air Cooled",
+                    "valve_train": "SOHC, 2-Valve",
+                    "emission_standard": "BS4 / BS6 Ready"
+                },
+                "performance": {
+                    "acceleration_0_60": "4.2 seconds",
+                    "acceleration_0_100": "16.0 seconds",
+                    "fuel_type": "Petrol/Octane",
+                    "fuel_tank_capacity": "12 L",
+                    "reserve_fuel": "2.0 L",
+                    "range_per_tank": "450 - 480 km"
+                },
+                "transmission_braking": {
+                    "transmission": {
+                        "clutch": "Wet Multiplate Clutch",
+                        "gearbox": "5-Speed MT",
+                        "final_drive": "Chain Drive"
+                    },
+                    "brakes": {
+                        "front": "Disc",
+                        "rear": "Drum / Disc (Optional)",
+                        "system": "Standard Braking",
+                        "abs": false,
+                        "abs_type": "None",
+                        "abs_front": false,
+                        "abs_rear": false
+                    }
+                },
+                "dimensions_chassis": {
+                    "dimensions": {
+                        "length": "2050 mm",
+                        "width": "785 mm",
+                        "height": "1030 mm",
+                        "wheelbase": "1330 mm",
+                        "ground_clearance": "160 mm",
+                        "seat_height": "780 mm"
+                    },
+                    "chassis": {
+                        "frame_type": "Diamond Frame",
+                        "suspension_front": "Telescopic Fork",
+                        "suspension_rear": "Mono Suspension",
+                        "adjustable_suspension": true
+                    },
+                    "weight": {
+                        "kerb_weight": "135 kg",
+                        "dry_weight": "129 kg",
+                        "payload_capacity": "160 kg"
+                    }
+                },
+                "wheels_tyres": {
+                    "tyres": {
+                        "front": "100/80-17 Tubeless",
+                        "rear": "140/60R-17 Tubeless",
+                        "type": "Tubeless",
+                        "brand": "MRF / CEAT"
+                    },
+                    "wheels": {
+                        "front": "17-inch Alloy",
+                        "rear": "17-inch Alloy",
+                        "material": "Alloy"
+                    }
+                },
+                "electrical_features": {
+                    "lighting": {
+                        "headlight": "Halogen",
+                        "tail_light": "LED",
+                        "turn_signals": "Bulb",
+                        "daytime_running_lights": false
+                    },
+                    "instrument_cluster": {
+                        "type": "Digital LCD",
+                        "display_items": [
+                            "Speedometer",
+                            "Tachometer",
+                            "Odometer",
+                            "Trip Meter",
+                            "Fuel Gauge",
+                            "Clock"
+                        ]
+                    },
+                    "battery": {
+                        "type": "12V, 3.0Ah (Maintenance Free)",
+                        "capacity": "3Ah"
+                    },
+                    "additional_features": [
+                        "Matt Finish Paint Scheme",
+                        "Classic Body Decals",
+                        "Single Seat Setup",
+                        "Chrome Finished Exhaust Cover",
+                        "Lightweight Chassis"
+                    ]
+                },
+                "launch_date": "2021 (Classic Edition)",
+                "warranty": "2 Years or 30,000 km",
+                "service_interval": "2,000 - 2,500 km",
+                "availability": "Available"
+            }
+        },
+        
+        "pricing_financial": {
+            "official": "৳1,92,950",
+            "unofficial": "৳1,85,000 - ৳1,90,000",
+            "discounted": null,
+            "review_summary": {
+                "pros": [
+                    "Premium Matt finish gives it a unique, stealthy look.",
+                    "Better initial acceleration compared to the newer FI model.",
+                    "Lower maintenance cost due to Carburetor system.",
+                    "Very lightweight and easy to handle for beginners.",
+                    "Comfortable single-seat design for rider and pillion."
+                ],
+                "cons": [
+                    "Lacks ABS, which is a safety concern at this price point.",
+                    "Halogen headlight feels outdated compared to LED rivals.",
+                    "Carburetor requires periodic tuning for optimal performance.",
+                    "Resale value is slightly lower than the FI ABS variant."
+                ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+    {
+        
+    "core_identity": {
+        "slug": "suzuki-access-125-fi",
+        "bike_name": "Access 125 FI",
+        "page_title": "MrBike | Suzuki Access 125 - The Premium Family Scooter",
+        "brand": "Suzuki",
+        "model": "Access 125",
+        "category": "scooter",
+        "subcategory": "premium-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "suzuki-access-125-disc-alloy",
+        "current_variant_key": "suzuki-access-125-disc-alloy"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "124 cc",
+        "mileage": {
+            "company": "55 kmpl",
+            "user": "45-50 kmpl",
+            "average": "48 kmpl"
+        },
+        "top_speed": {
+            "company": "95 km/h",
+            "user": "90-92 km/h",
+            "average": "91 km/h"
+        },
+        "transmission": "CVT (Automatic)",
+        "max_power": "8.7 PS @ 6,750 rpm",
+        "max_torque": "10.0 Nm @ 5,500 rpm",
+        "fuel_tank": "5 L",
+        "kerb_weight": "103 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC, 2-Valve",
+                "displacement": "124 cc",
+                "max_power": "8.7 PS @ 6,750 rpm",
+                "max_torque": "10.0 Nm @ 5,500 rpm",
+                "bore_stroke": "52.5 mm x 57.4 mm",
+                "compression_ratio": "10.3:1",
+                "fuel_system": "Fuel Injection (FI)",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "7.5 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "5 L",
+                "reserve_fuel": "1.0 L",
+                "range_per_tank": "225 - 250 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Centrifugal Clutch",
+                    "gearbox": "CVT",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "Disc / Drum",
+                    "rear": "Drum",
+                    "system": "Combined Braking System (CBS)",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1870 mm",
+                    "width": "690 mm",
+                    "height": "1160 mm",
+                    "wheelbase": "1265 mm",
+                    "ground_clearance": "160 mm",
+                    "seat_height": "773 mm"
+                },
+                "chassis": {
+                    "frame_type": "Underbone",
+                    "suspension_front": "Telescopic",
+                    "suspension_rear": "Swing Arm",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "103 kg",
+                    "dry_weight": "98 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "90/90-12 Tubeless",
+                    "rear": "90/100-10 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "JK / MRF"
+                },
+                "wheels": {
+                    "front": "12-inch Alloy",
+                    "rear": "10-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Digital-Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Voltage Meter",
+                        "Eco Assist Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 3Ah (Maintenance Free)",
+                    "capacity": "3Ah"
+                },
+                "additional_features": [
+                    "Integrated Bluetooth Connectivity",
+                    "External Fuel Filler Cap",
+                    "USB Charging Port",
+                    "21.8L Under-seat Storage",
+                    "Suzuki Easy Start System",
+                    "Chrome Finish Muffler Cover"
+                ]
+            },
+            "launch_date": "2020 (BS6 FI Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,000 - 3,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳2,05,000",
+        "unofficial": "৳1,95,000 - ৳2,00,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Exceptional engine refinement and smoothness.",
+                "Best-in-class power-to-weight ratio makes it very zippy.",
+                "Premium retro-modern aesthetics with chrome accents.",
+                "Comfortable, long seat suitable for family use.",
+                "External fuel filling is very convenient."
+            ],
+            "cons": [
+                "Fuel tank capacity (5L) is smaller than some competitors.",
+                "Small rear wheel (10-inch) can feel less stable on large potholes.",
+                "Under-seat storage cannot fit all full-face helmets.",
+                "Plastic quality in the glovebox area could be better."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": 85,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+        {
+        
+    "core_identity": {
+        "slug": "suzuki-access-125-fi",
+        "bike_name": "Access 125 FI",
+        "page_title": "MrBike | Suzuki Access 125 - The Premium Family Scooter",
+        "brand": "Suzuki",
+        "model": "Access 125",
+        "category": "scooter",
+        "subcategory": "premium-scooter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "suzuki-access-125-disc-alloy",
+        "current_variant_key": "suzuki-access-125-disc-alloy"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "124 cc",
+        "mileage": {
+            "company": "55 kmpl",
+            "user": "45-50 kmpl",
+            "average": "48 kmpl"
+        },
+        "top_speed": {
+            "company": "95 km/h",
+            "user": "90-92 km/h",
+            "average": "91 km/h"
+        },
+        "transmission": "CVT (Automatic)",
+        "max_power": "8.7 PS @ 6,750 rpm",
+        "max_torque": "10.0 Nm @ 5,500 rpm",
+        "fuel_tank": "5 L",
+        "kerb_weight": "103 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC, 2-Valve",
+                "displacement": "124 cc",
+                "max_power": "8.7 PS @ 6,750 rpm",
+                "max_torque": "10.0 Nm @ 5,500 rpm",
+                "bore_stroke": "52.5 mm x 57.4 mm",
+                "compression_ratio": "10.3:1",
+                "fuel_system": "Fuel Injection (FI)",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS6"
+            },
+            "performance": {
+                "acceleration_0_60": "7.5 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "5 L",
+                "reserve_fuel": "1.0 L",
+                "range_per_tank": "225 - 250 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Centrifugal Clutch",
+                    "gearbox": "CVT",
+                    "final_drive": "Belt Drive"
+                },
+                "brakes": {
+                    "front": "Disc / Drum",
+                    "rear": "Drum",
+                    "system": "Combined Braking System (CBS)",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1870 mm",
+                    "width": "690 mm",
+                    "height": "1160 mm",
+                    "wheelbase": "1265 mm",
+                    "ground_clearance": "160 mm",
+                    "seat_height": "773 mm"
+                },
+                "chassis": {
+                    "frame_type": "Underbone",
+                    "suspension_front": "Telescopic",
+                    "suspension_rear": "Swing Arm",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "103 kg",
+                    "dry_weight": "98 kg",
+                    "payload_capacity": "150 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "90/90-12 Tubeless",
+                    "rear": "90/100-10 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "JK / MRF"
+                },
+                "wheels": {
+                    "front": "12-inch Alloy",
+                    "rear": "10-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "LED",
+                    "tail_light": "LED",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": true
+                },
+                "instrument_cluster": {
+                    "type": "Digital-Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Trip Meter",
+                        "Fuel Gauge",
+                        "Voltage Meter",
+                        "Eco Assist Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 3Ah (Maintenance Free)",
+                    "capacity": "3Ah"
+                },
+                "additional_features": [
+                    "Integrated Bluetooth Connectivity",
+                    "External Fuel Filler Cap",
+                    "USB Charging Port",
+                    "21.8L Under-seat Storage",
+                    "Suzuki Easy Start System",
+                    "Chrome Finish Muffler Cover"
+                ]
+            },
+            "launch_date": "2020 (BS6 FI Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,000 - 3,000 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳2,05,000",
+        "unofficial": "৳1,95,000 - ৳2,00,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Exceptional engine refinement and smoothness.",
+                "Best-in-class power-to-weight ratio makes it very zippy.",
+                "Premium retro-modern aesthetics with chrome accents.",
+                "Comfortable, long seat suitable for family use.",
+                "External fuel filling is very convenient."
+            ],
+            "cons": [
+                "Fuel tank capacity (5L) is smaller than some competitors.",
+                "Small rear wheel (10-inch) can feel less stable on large potholes.",
+                "Under-seat storage cannot fit all full-face helmets.",
+                "Plastic quality in the glovebox area could be better."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+            {
+        
+    "core_identity": {
+        "slug": "suzuki-hayate-ep",
+        "bike_name": "Hayate EP",
+        "page_title": "MrBike | Suzuki Hayate EP - The Efficient Commuter",
+        "brand": "Suzuki",
+        "model": "Hayate EP",
+        "category": "motorcycle",
+        "subcategory": "commuter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "suzuki-hayate-ep-standard",
+        "current_variant_key": "suzuki-hayate-ep-standard"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "113 cc",
+        "mileage": {
+            "company": "60-65 kmpl",
+            "user": "55-60 kmpl",
+            "average": "58 kmpl"
+        },
+        "top_speed": {
+            "company": "90 km/h",
+            "user": "85-88 km/h",
+            "average": "86 km/h"
+        },
+        "transmission": "4-Speed Manual",
+        "max_power": "8.7 PS @ 7,500 rpm",
+        "max_torque": "9.3 Nm @ 5,000 rpm",
+        "fuel_tank": "10 L",
+        "kerb_weight": "107 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC",
+                "displacement": "113 cc",
+                "max_power": "8.7 PS @ 7,500 rpm",
+                "max_torque": "9.3 Nm @ 5,000 rpm",
+                "bore_stroke": "51.0 mm x 55.2 mm",
+                "compression_ratio": "9.1:1",
+                "fuel_system": "Carburetor / SEP (Suzuki Eco Performance)",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS4 / Stage 2"
+            },
+            "performance": {
+                "acceleration_0_60": "8.2 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "10 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "550 - 600 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multi-plate",
+                    "gearbox": "4-Speed Manual",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "Drum (130 mm)",
+                    "rear": "Drum (130 mm)",
+                    "system": "Mechanical Drum",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "725 mm",
+                    "height": "1060 mm",
+                    "wheelbase": "1305 mm",
+                    "ground_clearance": "165 mm",
+                    "seat_height": "795 mm"
+                },
+                "chassis": {
+                    "frame_type": "Tubular",
+                    "suspension_front": "Telescopic",
+                    "suspension_rear": "5-step Adjustable Rear Shock Absorber",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "107 kg",
+                    "dry_weight": "102 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "70/100-17 Tubeless",
+                    "rear": "80/100-17 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "MRF / Ceat"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Halogen (Multi-reflector)",
+                    "tail_light": "Bulb",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": false
+                },
+                "instrument_cluster": {
+                    "type": "Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Fuel Gauge",
+                        "Neutral Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 3Ah (Maintenance Free)",
+                    "capacity": "3Ah"
+                },
+                "additional_features": [
+                    "Suzuki Eco Performance (SEP) Technology",
+                    "Long and Comfortable Seat",
+                    "Maintenance Free Battery",
+                    "5-Step Adjustable Rear Suspension",
+                    "Stylish Graphics"
+                ]
+            },
+            "launch_date": "2016 (EP Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,000 - 2,500 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳1,15,000",
+        "unofficial": "৳1,10,000 - ৳1,12,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Excellent fuel efficiency for daily commuting.",
+                "Very lightweight and easy to maneuver in traffic.",
+                "Comfortable seating position for rider and pillion.",
+                "Low maintenance cost and reliable engine.",
+                "Adjustable rear suspension is rare in this segment."
+            ],
+            "cons": [
+                "Lacks a front disc brake option.",
+                "Analog instrument cluster feels dated.",
+                "Headlight brightness is average for highway riding.",
+                "Narrow tyres might feel less confident at top speeds."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+                {
+        
+    "core_identity": {
+        "slug": "suzuki-hayate-ep",
+        "bike_name": "Hayate EP",
+        "page_title": "MrBike | Suzuki Hayate EP - The Efficient Commuter",
+        "brand": "Suzuki",
+        "model": "Hayate EP",
+        "category": "motorcycle",
+        "subcategory": "commuter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "suzuki-hayate-ep-standard",
+        "current_variant_key": "suzuki-hayate-ep-standard"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "113 cc",
+        "mileage": {
+            "company": "60-65 kmpl",
+            "user": "55-60 kmpl",
+            "average": "58 kmpl"
+        },
+        "top_speed": {
+            "company": "90 km/h",
+            "user": "85-88 km/h",
+            "average": "86 km/h"
+        },
+        "transmission": "4-Speed Manual",
+        "max_power": "8.7 PS @ 7,500 rpm",
+        "max_torque": "9.3 Nm @ 5,000 rpm",
+        "fuel_tank": "10 L",
+        "kerb_weight": "107 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC",
+                "displacement": "113 cc",
+                "max_power": "8.7 PS @ 7,500 rpm",
+                "max_torque": "9.3 Nm @ 5,000 rpm",
+                "bore_stroke": "51.0 mm x 55.2 mm",
+                "compression_ratio": "9.1:1",
+                "fuel_system": "Carburetor / SEP (Suzuki Eco Performance)",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "BS4 / Stage 2"
+            },
+            "performance": {
+                "acceleration_0_60": "8.2 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "10 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "550 - 600 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multi-plate",
+                    "gearbox": "4-Speed Manual",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "Drum (130 mm)",
+                    "rear": "Drum (130 mm)",
+                    "system": "Mechanical Drum",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "725 mm",
+                    "height": "1060 mm",
+                    "wheelbase": "1305 mm",
+                    "ground_clearance": "165 mm",
+                    "seat_height": "795 mm"
+                },
+                "chassis": {
+                    "frame_type": "Tubular",
+                    "suspension_front": "Telescopic",
+                    "suspension_rear": "5-step Adjustable Rear Shock Absorber",
+                    "adjustable_suspension": true
+                },
+                "weight": {
+                    "kerb_weight": "107 kg",
+                    "dry_weight": "102 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "70/100-17 Tubeless",
+                    "rear": "80/100-17 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "MRF / Ceat"
+                },
+                "wheels": {
+                    "front": "17-inch Alloy",
+                    "rear": "17-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Halogen (Multi-reflector)",
+                    "tail_light": "Bulb",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": false
+                },
+                "instrument_cluster": {
+                    "type": "Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Fuel Gauge",
+                        "Neutral Indicator"
+                    ]
+                },
+                "battery": {
+                    "type": "12V, 3Ah (Maintenance Free)",
+                    "capacity": "3Ah"
+                },
+                "additional_features": [
+                    "Suzuki Eco Performance (SEP) Technology",
+                    "Long and Comfortable Seat",
+                    "Maintenance Free Battery",
+                    "5-Step Adjustable Rear Suspension",
+                    "Stylish Graphics"
+                ]
+            },
+            "launch_date": "2016 (EP Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,000 - 2,500 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳1,15,000",
+        "unofficial": "৳1,10,000 - ৳1,12,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Excellent fuel efficiency for daily commuting.",
+                "Very lightweight and easy to maneuver in traffic.",
+                "Comfortable seating position for rider and pillion.",
+                "Low maintenance cost and reliable engine.",
+                "Adjustable rear suspension is rare in this segment."
+            ],
+            "cons": [
+                "Lacks a front disc brake option.",
+                "Analog instrument cluster feels dated.",
+                "Headlight brightness is average for highway riding.",
+                "Narrow tyres might feel less confident at top speeds."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    },
+
+                    {
+
+    "core_identity": {
+        "slug": "suzuki-gsx-125",
+        "bike_name": "GSX 125",
+        "page_title": "MrBike | Suzuki GSX 125 - The Stylish Commuter",
+        "brand": "Suzuki",
+        "model": "GSX 125",
+        "category": "motorcycle",
+        "subcategory": "commuter",
+        "year": 2026,
+        "status": "available",
+        "default_variant_key": "suzuki-gsx-125-standard",
+        "current_variant_key": "suzuki-gsx-125-standard"
+    },
+    
+    "quick_specs": {
+        "engine_capacity": "125 cc",
+        "mileage": {
+            "company": "55 kmpl",
+            "user": "45-50 kmpl",
+            "average": "48 kmpl"
+        },
+        "top_speed": {
+            "company": "110 km/h",
+            "user": "100-105 km/h",
+            "average": "102 km/h"
+        },
+        "transmission": "5-Speed Manual",
+        "max_power": "10.6 PS @ 9,000 rpm",
+        "max_torque": "9.2 Nm @ 7,000 rpm",
+        "fuel_tank": "14.2 L",
+        "kerb_weight": "126 kg",
+        "spec_type": "company"
+    },
+    
+    "detailed_specs": {
+        "engine_transmission": {
+            "engine": {
+                "engine_type": "4-stroke, 1-cylinder, Air-cooled, SOHC",
+                "displacement": "125 cc",
+                "max_power": "10.6 PS @ 9,000 rpm",
+                "max_torque": "9.2 Nm @ 7,000 rpm",
+                "bore_stroke": "57.0 mm x 48.8 mm",
+                "compression_ratio": "9.2:1",
+                "fuel_system": "Carburetor",
+                "starting": "Electric & Kick Start",
+                "cooling_system": "Air Cooled",
+                "valve_train": "SOHC, 2-Valve",
+                "emission_standard": "Euro 3"
+            },
+            "performance": {
+                "acceleration_0_60": "6.5 seconds",
+                "acceleration_0_100": "N/A",
+                "fuel_type": "Petrol/Octane",
+                "fuel_tank_capacity": "14.2 L",
+                "reserve_fuel": "2.0 L",
+                "range_per_tank": "650 - 700 km"
+            },
+            "transmission_braking": {
+                "transmission": {
+                    "clutch": "Wet Multi-plate",
+                    "gearbox": "5-Speed",
+                    "final_drive": "Chain Drive"
+                },
+                "brakes": {
+                    "front": "Hydraulic Disc",
+                    "rear": "Drum",
+                    "system": "Standard",
+                    "abs": false,
+                    "abs_type": "None",
+                    "abs_front": false,
+                    "abs_rear": false
+                }
+            },
+            "dimensions_chassis": {
+                "dimensions": {
+                    "length": "1990 mm",
+                    "width": "755 mm",
+                    "height": "1075 mm",
+                    "wheelbase": "1270 mm",
+                    "ground_clearance": "167 mm",
+                    "seat_height": "770 mm"
+                },
+                "chassis": {
+                    "frame_type": "Diamond",
+                    "suspension_front": "Telescopic, Coil Spring, Oil Damped",
+                    "suspension_rear": "Swing Arm, Coil Spring, Oil Damped",
+                    "adjustable_suspension": false
+                },
+                "weight": {
+                    "kerb_weight": "126 kg",
+                    "dry_weight": "115 kg",
+                    "payload_capacity": "160 kg"
+                }
+            },
+            "wheels_tyres": {
+                "tyres": {
+                    "front": "2.75-18 Tubeless",
+                    "rear": "90/90-18 Tubeless",
+                    "type": "Tubeless",
+                    "brand": "CST / Stock"
+                },
+                "wheels": {
+                    "front": "18-inch Alloy",
+                    "rear": "18-inch Alloy",
+                    "material": "Alloy"
+                }
+            },
+            "electrical_features": {
+                "lighting": {
+                    "headlight": "Halogen",
+                    "tail_light": "Bulb",
+                    "turn_signals": "Bulb",
+                    "daytime_running_lights": false
+                },
+                "instrument_cluster": {
+                    "type": "Analog",
+                    "display_items": [
+                        "Speedometer",
+                        "Odometer",
+                        "Gear Indicator",
+                        "Fuel Gauge",
+                        "RPM Meter"
+                    ]
+                },
+                "battery": {
+                    "type": "12V (Maintenance Free)",
+                    "capacity": "5Ah"
+                },
+                "additional_features": [
+                    "Sporty Graphics",
+                    "Long Comfortable Seat",
+                    "Gear Position Indicator",
+                    "Chrome Heat Shield on Exhaust",
+                    "Large Fuel Tank for Long Tours"
+                ]
+            },
+            "launch_date": "2022 (Current Version)",
+            "warranty": "2 Years or 30,000 km",
+            "service_interval": "2,000 - 2,500 km",
+            "availability": "Available"
+        }
+    },
+    
+    "pricing_financial": {
+        "official": "৳1,63,900",
+        "unofficial": "৳1,58,000 - ৳1,60,000",
+        "discounted": null,
+        "review_summary": {
+            "pros": [
+                "Sporty design inspired by the GSX series.",
+                "Large 14.2L fuel tank is excellent for long-distance riding.",
+                "Smooth 5-speed gearbox with gear indicator.",
+                "Excellent ground clearance for rough roads.",
+                "Proven Suzuki engine reliability."
+            ],
+            "cons": [
+                "Lacks LED lighting (still uses halogen).",
+                "Analog instrument cluster feels dated compared to competitors.",
+                "Thin rear tyre (90/90) affects high-speed confidence.",
+                "No CBS or ABS braking system."
+            ]
+            },
+            "Type7": "CATEGORY 11: ADDITIONAL METADATA",
+            "metadata": {
+                "popularity_score": null,
+                "search_keywords": [
+                    "Honda CB150R",
+                    "150cc sports bike",
+                    "Honda sports bike",
+                    "CB150R price",
+                    "Honda bike Bangladesh"
+                ],
+                "tags": [
+                    "sports",
+                    "150cc",
+                    "Honda",
+                    "premium",
+                    "ABS"
+                ],
+                "created_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-02-01T00:00:00Z",
+                "is_featured": true,
+                "is_new_launch": false
+            }
+        }
+    }
+]
